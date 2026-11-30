@@ -8703,6 +8703,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-6900-series/series.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-6900-series-series-html-914ccb6b2b",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:05:31.930644+00:00",
+      "last_seen": "2026-11-30T16:05:31.930644+00:00",
+      "next_check": "2026-12-02T16:05:31.930644+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-6900-series/tsd-products-support-series-home.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-6900-series-tsd-products-support-series-home-html-83762e548e",
@@ -102074,6 +102084,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9_4_1/english/releasenotes/IP05_BK_3FA956FD_00_3905-release-notes-9_4_1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-english-releasenotes-ip05-bk-3fa956fd-00-3905-rel-ba0f3b56aa",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:20.918965+00:00",
+      "last_seen": "2026-11-30T16:05:20.918976+00:00",
+      "next_check": "2026-12-01T16:05:20.918978+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9_4_1/english/releasenotes/IP05_BK_3FA956FD_00_3905-release-notes-9_4_1.html": {
       "content_sha": "9aa57ad881d7064b333f4ceed86f48f59b7d891277000155a98166e3dbe1ea74",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-english-releasenotes-ip05-bk-3fa956fd-00-3905-rel-0e46af2cdf",
@@ -102086,6 +102106,16 @@
       "next_check": "2026-10-08T19:07:33.582936+00:00",
       "status": "active",
       "unchanged_runs": 3
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9_4_1/english/releasenotes/IP05_BK_3FA956FD_00_3905-release-notes-9_4_1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-english-releasenotes-ip05-bk-3fa956fd-00-3905-rel-34f96fca63",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:24.038574+00:00",
+      "last_seen": "2026-11-30T16:05:24.038586+00:00",
+      "next_check": "2026-12-01T16:05:24.038590+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9_4_1/english/releasenotes/IP05_BK_3FA956FD_00_3905-release-notes-9_4_1/IP05_BK_3FA956FD_00_3905-release-notes-9_4_1_chapter_00.html": {
       "content_sha": "9ee875ce43561b5585847112472f67e956392911d3834a4646c32c7baef56376",
@@ -102165,6 +102195,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/931/6900_931.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6900-series-firmware-931-6900-931-epub-014e6d5a3a",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:32.630484+00:00",
+      "last_seen": "2026-11-30T16:05:32.630493+00:00",
+      "next_check": "2026-12-01T16:05:32.630496+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/931/6900_931.html": {
       "content_sha": "ecb7b0fe71ed5a7b00127ad20d564faf26aecd70568cf86c97e55275a5645332",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6900-series-firmware-931-6900-931-html-a8d869e9be",
@@ -102177,6 +102217,16 @@
       "next_check": "2026-10-08T19:08:02.591597+00:00",
       "status": "active",
       "unchanged_runs": 3
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/931/6900_931.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6900-series-firmware-931-6900-931-mobi-da4d481be0",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:37.119871+00:00",
+      "last_seen": "2026-11-30T16:05:37.119882+00:00",
+      "next_check": "2026-12-01T16:05:37.119885+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/931/6900_931/6900_931_chapter_00.html": {
       "content_sha": "f73911fd3ec22c9bda42dcf27970dfb9217802a473fa6bcecb674c1582f096c8",
@@ -102204,6 +102254,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/9_3_1SR1/release_notes/P069_BK_RF63D36F_00_rn-9_3_1_sr1-6900-series.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6900-series-firmware-9-3-1sr1-release-notes-p069-bk-rf63d36f-00-rn-9--520bd38d2a",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:41.393196+00:00",
+      "last_seen": "2026-11-30T16:05:41.393206+00:00",
+      "next_check": "2026-12-01T16:05:41.393209+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/9_3_1SR1/release_notes/P069_BK_RF63D36F_00_rn-9_3_1_sr1-6900-series.html": {
       "content_sha": "f9c125823e125470d81f93b088c881a9400e6dbb5ba05df807c3da841b96952d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6900-series-firmware-9-3-1sr1-release-notes-p069-bk-rf63d36f-00-rn-9--df36590a05",
@@ -102216,6 +102276,16 @@
       "next_check": "2026-10-08T19:08:15.471986+00:00",
       "status": "active",
       "unchanged_runs": 3
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/9_3_1SR1/release_notes/P069_BK_RF63D36F_00_rn-9_3_1_sr1-6900-series.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6900-series-firmware-9-3-1sr1-release-notes-p069-bk-rf63d36f-00-rn-9--fc5f07b734",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:45.352593+00:00",
+      "last_seen": "2026-11-30T16:05:45.352607+00:00",
+      "next_check": "2026-12-01T16:05:45.352610+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6900_series/firmware/9_3_1SR1/release_notes/P069_BK_RF63D36F_00_rn-9_3_1_sr1-6900-series/P069_BK_RF63D36F_00_rn-9_3_1_sr1-6900-series_chapter_00.html": {
       "content_sha": null,
@@ -102240,6 +102310,36 @@
       "last_seen": "2026-09-30T19:08:20.004727+00:00",
       "next_check": "2026-10-01T19:08:20.004727+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6901_6911/10_0/english/admin_guide/P691_BK_AF85A164_00_admin-guide-6901-6911-10_0.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6901-6911-10-0-english-admin-guide-p691-bk-af85a164-00-admin-guide-69-59857630a5",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:54.156353+00:00",
+      "last_seen": "2026-11-30T16:05:54.156363+00:00",
+      "next_check": "2026-12-01T16:05:54.156366+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6901_6911/10_0/english/admin_guide/P691_BK_AF85A164_00_admin-guide-6901-6911-10_0.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6901-6911-10-0-english-admin-guide-p691-bk-af85a164-00-admin-guide-69-ecea5dffc3",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:05:52.728452+00:00",
+      "last_seen": "2026-11-30T16:05:52.728452+00:00",
+      "next_check": "2026-12-02T16:05:52.728452+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6901_6911/10_0/english/admin_guide/P691_BK_AF85A164_00_admin-guide-6901-6911-10_0.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-6901-6911-10-0-english-admin-guide-p691-bk-af85a164-00-admin-guide-69-842fb15c67",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:05:58.033455+00:00",
+      "last_seen": "2026-11-30T16:05:58.033466+00:00",
+      "next_check": "2026-12-01T16:05:58.033468+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/6901_6911/10_0/english/admin_guide/P691_BK_AF85A164_00_admin-guide-6901-6911-10_0/P691_BK_AF85A164_00_admin-guide-6901-6911-10_0_appendix_01001.html": {
@@ -187517,5 +187617,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-30T16:03:42.881896+00:00"
+  "updated_at": "2026-11-30T16:05:58.100358+00:00"
 }
