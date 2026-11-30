@@ -32299,6 +32299,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-0SR3/releasenotes/at92_b_ata-191-and-192-release.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-0sr3-releasenotes-at92-b-ata-191-and-192-release-db9e7181fe",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:28.629193+00:00",
+      "last_seen": "2026-11-30T15:25:28.629204+00:00",
+      "next_check": "2026-12-01T15:25:28.629207+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-0SR4/releasenotes/at92_b_ata-191_192_rn-1110msr4.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-0sr4-releasenotes-at92-b-ata-191-192-rn-1110msr4-7b95ca2c87",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:32.558280+00:00",
+      "last_seen": "2026-11-30T15:25:32.558290+00:00",
+      "next_check": "2026-12-01T15:25:32.558294+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-0SR4/releasenotes/at92_b_ata-191_192_rn-1110msr4.html": {
       "content_sha": "bc09dc79ec907db2714864ca28c7a85d5bb85580942a4dc777d0d573e063c971",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-0sr4-releasenotes-at92-b-ata-191-192-rn-1110msr4-c7df130ac2",
@@ -32310,6 +32330,26 @@
       "last_seen": "2026-09-28T11:04:51.930587+00:00",
       "next_check": "2026-09-29T11:04:51.930587+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-0SR4/releasenotes/at92_b_ata-191_192_rn-1110msr4.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-0sr4-releasenotes-at92-b-ata-191-192-rn-1110msr4-0a0154814f",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:36.884132+00:00",
+      "last_seen": "2026-11-30T15:25:36.884145+00:00",
+      "next_check": "2026-12-01T15:25:36.884148+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-1/release_notes/at92_b_cisco-ata-191-and-192.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-1-release-notes-at92-b-cisco-ata-191-and-192-epu-024c677e8a",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:40.968919+00:00",
+      "last_seen": "2026-11-30T15:25:40.968930+00:00",
+      "next_check": "2026-12-01T15:25:40.968933+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-1/release_notes/at92_b_cisco-ata-191-and-192.html": {
@@ -32325,6 +32365,26 @@
       "status": "active",
       "unchanged_runs": 3
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-1/release_notes/at92_b_cisco-ata-191-and-192.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-1-release-notes-at92-b-cisco-ata-191-and-192-mob-c89182a3a4",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:45.058330+00:00",
+      "last_seen": "2026-11-30T15:25:45.058340+00:00",
+      "next_check": "2026-12-01T15:25:45.058344+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-1SR1/releasenotes/at92_b_mpp-release-1110sr1-ata-191.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-1sr1-releasenotes-at92-b-mpp-release-1110sr1-ata-8466f709bd",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:49.213169+00:00",
+      "last_seen": "2026-11-30T15:25:49.213180+00:00",
+      "next_check": "2026-12-01T15:25:49.213183+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-1SR1/releasenotes/at92_b_mpp-release-1110sr1-ata-191.html": {
       "content_sha": "f0b08cf414afd059ff0ad8d656fe51b2526e42d86b4f4bd56038b8ca5f04a633",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-1sr1-releasenotes-at92-b-mpp-release-1110sr1-ata-4f46149834",
@@ -32338,6 +32398,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-1-1SR1/releasenotes/at92_b_mpp-release-1110sr1-ata-191.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-1-1sr1-releasenotes-at92-b-mpp-release-1110sr1-ata-32f1929b9c",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:53.250267+00:00",
+      "last_seen": "2026-11-30T15:25:53.250278+00:00",
+      "next_check": "2026-12-01T15:25:53.250281+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-2-1/releasenotes/at9x_b_ata-191_192-rn-1121.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-2-1-releasenotes-at9x-b-ata-191-192-rn-1121-epub-c3540476a9",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:25:57.447843+00:00",
+      "last_seen": "2026-11-30T15:25:57.447858+00:00",
+      "next_check": "2026-12-01T15:25:57.447863+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-2-1/releasenotes/at9x_b_ata-191_192-rn-1121.html": {
       "content_sha": "e38610745d818e99f11c7f796a2a68afec7bbdd9dde8a2c5b4b709ea213322d0",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-2-1-releasenotes-at9x-b-ata-191-192-rn-1121-html-a20882f85a",
@@ -32349,6 +32429,26 @@
       "last_seen": "2026-09-28T11:05:04.072668+00:00",
       "next_check": "2026-09-29T11:05:04.072668+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-2-1/releasenotes/at9x_b_ata-191_192-rn-1121.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-2-1-releasenotes-at9x-b-ata-191-192-rn-1121-mobi-582506a8b7",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:26:01.496845+00:00",
+      "last_seen": "2026-11-30T15:26:01.496856+00:00",
+      "next_check": "2026-12-01T15:26:01.496859+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-2-2/releasenotes/at9x_b_ata-191_192-rn-1122.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-19x-3pcc-firmware-11-2-2-releasenotes-at9x-b-ata-191-192-rn-1122-epub-9e22d8cb5a",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:26:05.879766+00:00",
+      "last_seen": "2026-11-30T15:26:05.879777+00:00",
+      "next_check": "2026-12-01T15:26:05.879781+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/firmware/11-2-2/releasenotes/at9x_b_ata-191_192-rn-1122.html": {
@@ -186331,5 +186431,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-30T15:23:44.132417+00:00"
+  "updated_at": "2026-11-30T15:26:05.948298+00:00"
 }

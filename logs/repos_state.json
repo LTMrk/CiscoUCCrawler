@@ -689,7 +689,7 @@
    "default_branch": "next",
    "descripcion": "JavaScript SDK for Webex",
    "estrellas": 205,
-   "actualizado": "2026-11-30T15:22:40.318502+00:00"
+   "actualizado": "2026-11-30T15:25:07.368264+00:00"
   },
   "webex/webex-ios-sdk": {
    "ficheros": {
@@ -698,7 +698,7 @@
    "default_branch": "master",
    "descripcion": "iOS SDK for Webex",
    "estrellas": 27,
-   "actualizado": "2026-11-30T15:22:41.174725+00:00"
+   "actualizado": "2026-11-30T15:25:07.966936+00:00"
   },
   "webex/webex-android-sdk": {
    "ficheros": {
@@ -707,7 +707,7 @@
    "default_branch": "master",
    "descripcion": "Android SDK for Webex",
    "estrellas": 25,
-   "actualizado": "2026-11-30T15:22:41.900642+00:00"
+   "actualizado": "2026-11-30T15:25:08.624826+00:00"
   },
   "webex/webex-java-sdk": {
    "ficheros": {
@@ -716,7 +716,7 @@
    "default_branch": "master",
    "descripcion": "Java library for consuming RESTful APIs for Cisco Spark",
    "estrellas": 70,
-   "actualizado": "2026-11-30T15:22:42.675733+00:00"
+   "actualizado": "2026-11-30T15:25:09.196320+00:00"
   },
   "webex/widgets": {
    "ficheros": {
@@ -833,7 +833,7 @@
    "default_branch": "next",
    "descripcion": "Embed the power of Webex in your web applications ✨",
    "estrellas": 14,
-   "actualizado": "2026-11-30T15:22:43.610968+00:00"
+   "actualizado": "2026-11-30T15:25:09.828206+00:00"
   },
   "webex/components": {
    "ficheros": {
@@ -873,7 +873,7 @@
    "default_branch": "master",
    "descripcion": "Embed the power of Webex in your web applications, on your own terms 💪🏼",
    "estrellas": 14,
-   "actualizado": "2026-11-30T15:22:44.637365+00:00"
+   "actualizado": "2026-11-30T15:25:10.716372+00:00"
   },
   "webex/react-widgets": {
    "ficheros": {
@@ -950,7 +950,7 @@
    "default_branch": "master",
    "descripcion": "React components and Redux modules for embedded Webex Teams",
    "estrellas": 85,
-   "actualizado": "2026-11-30T15:22:45.912804+00:00"
+   "actualizado": "2026-11-30T15:25:11.336057+00:00"
   },
   "webex/sdk-component-adapter": {
    "ficheros": {
@@ -1018,7 +1018,7 @@
    "default_branch": "master",
    "descripcion": "JS SDK Adapter implementation for Webex Components 🧩 (https://github.com/webex/components)",
    "estrellas": 7,
-   "actualizado": "2026-11-30T15:22:46.721610+00:00"
+   "actualizado": "2026-11-30T15:25:12.097766+00:00"
   },
   "webex/EmbeddedAppKitchenSink": {
    "ficheros": {
@@ -1027,7 +1027,7 @@
    "default_branch": "main",
    "descripcion": "The \"kitchen sink\" sample app for Webex Embedded Apps",
    "estrellas": 15,
-   "actualizado": "2026-11-30T15:22:47.493263+00:00"
+   "actualizado": "2026-11-30T15:25:12.700448+00:00"
   },
   "webex/postman-webex-calling": {
    "ficheros": {
@@ -1038,7 +1038,7 @@
    "default_branch": "master",
    "descripcion": "Postman collection that demonstrates the Webex Calling APIs",
    "estrellas": 29,
-   "actualizado": "2026-11-30T15:22:48.297010+00:00"
+   "actualizado": "2026-11-30T15:25:13.349214+00:00"
   },
   "webex/postman-webex-meetings": {
    "ficheros": {
@@ -1047,7 +1047,7 @@
    "default_branch": "master",
    "descripcion": "Postman collection to demonstrate using the Webex Meetings REST APIs",
    "estrellas": 15,
-   "actualizado": "2026-11-30T15:22:49.137777+00:00"
+   "actualizado": "2026-11-30T15:25:13.962623+00:00"
   },
   "webex/WebexPlaybooks": {
    "ficheros": {
@@ -1149,7 +1149,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 6,
-   "actualizado": "2026-11-30T15:22:50.017388+00:00"
+   "actualizado": "2026-11-30T15:25:14.602505+00:00"
   },
   "webex/webex-byova-gateway-python": {
    "ficheros": {
@@ -1189,7 +1189,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 4,
-   "actualizado": "2026-11-30T15:22:50.917051+00:00"
+   "actualizado": "2026-11-30T15:25:15.266000+00:00"
   },
   "webex/webexconnect-ios-sdk": {
    "ficheros": {
@@ -1198,7 +1198,7 @@
    "default_branch": "main",
    "descripcion": "Webex Connect iOS SDK provides a messaging framework that enables app developers to embed bidirectional in-app messaging and interactive push notifications capabilities within their mobile applications.",
    "estrellas": 3,
-   "actualizado": "2026-11-30T15:22:51.708718+00:00"
+   "actualizado": "2026-11-30T15:25:15.878346+00:00"
   },
   "webex/webexconnect-android-sdk": {
    "ficheros": {
@@ -1207,7 +1207,7 @@
    "default_branch": "main",
    "descripcion": "Webex Connect Android SDK provides a messaging framework that enables app developers to embed bidirectional in-app messaging and interactive push notifications capabilities within their mobile applications.",
    "estrellas": 3,
-   "actualizado": "2026-11-30T15:22:52.447221+00:00"
+   "actualizado": "2026-11-30T15:25:16.602903+00:00"
   },
   "webex/webexconnect-javascript-sdk": {
    "ficheros": {
@@ -1216,7 +1216,7 @@
    "default_branch": "main",
    "descripcion": "Webex Connect Web SDK provides a messaging framework that enables app developers to embed bidirectional in-app messaging and interactive push notifications capabilities within their mobile applications.",
    "estrellas": 0,
-   "actualizado": "2026-11-30T15:22:53.187003+00:00"
+   "actualizado": "2026-11-30T15:25:17.126146+00:00"
   },
   "webex/dataSourceSchemas": {
    "ficheros": {
@@ -1229,7 +1229,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 2,
-   "actualizado": "2026-11-30T15:22:53.959120+00:00"
+   "actualizado": "2026-11-30T15:25:17.793078+00:00"
   },
   "CiscoDevNet/cvp-sample-code": {
    "ficheros": {
@@ -1265,7 +1265,7 @@
    "default_branch": "master",
    "descripcion": "Sample Code for Customer Voice Portal (CVP)",
    "estrellas": 20,
-   "actualizado": "2026-11-30T15:22:54.861774+00:00"
+   "actualizado": "2026-11-30T15:25:18.408823+00:00"
   },
   "CiscoDevNet/finesse-sample-code": {
    "ficheros": {
@@ -1299,7 +1299,7 @@
    "default_branch": "master",
    "descripcion": "Sample Gadgets and code for use with Finesse",
    "estrellas": 79,
-   "actualizado": "2026-11-30T15:22:55.768332+00:00"
+   "actualizado": "2026-11-30T15:25:18.956805+00:00"
   },
   "CiscoDevNet/webexcc-digital-channels": {
    "ficheros": {
@@ -1346,7 +1346,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 53,
-   "actualizado": "2026-11-30T15:22:56.788068+00:00"
+   "actualizado": "2026-11-30T15:25:19.863489+00:00"
   },
   "CiscoDevNet/webex-contact-center-widget-starter": {
    "ficheros": {
@@ -1373,7 +1373,7 @@
    "default_branch": "master",
    "descripcion": "WebEx Contact Center widget starter",
    "estrellas": 33,
-   "actualizado": "2026-11-30T15:22:58.060156+00:00"
+   "actualizado": "2026-11-30T15:25:20.695348+00:00"
   },
   "CiscoDevNet/voice-gateway-api-tcl-vxml-sample-scripts": {
    "ficheros": {
@@ -1383,7 +1383,7 @@
    "default_branch": "master",
    "descripcion": "TCL IVR sample scripts for Cisco Voice Gateway API",
    "estrellas": 8,
-   "actualizado": "2026-11-30T15:22:58.838572+00:00"
+   "actualizado": "2026-11-30T15:25:21.310973+00:00"
   },
   "CiscoDevNet/xapi-samples": {
    "ficheros": {
@@ -1406,7 +1406,7 @@
    "default_branch": "master",
    "descripcion": "Examples of UI Extensions, Macros and Node.js scripts for Webex devices and Cisco Collaboration Endpoints",
    "estrellas": 49,
-   "actualizado": "2026-11-30T15:22:59.660963+00:00"
+   "actualizado": "2026-11-30T15:25:21.945240+00:00"
   },
   "CiscoDevNet/axl-python-zeep-samples": {
    "ficheros": {
@@ -1415,7 +1415,7 @@
    "default_branch": "master",
    "descripcion": "",
    "estrellas": 64,
-   "actualizado": "2026-11-30T15:23:00.445969+00:00"
+   "actualizado": "2026-11-30T15:25:22.829371+00:00"
   },
   "CiscoDevNet/serviceability-python-zeep-samples": {
    "ficheros": {
@@ -1424,7 +1424,7 @@
    "default_branch": "master",
    "descripcion": "Sample scripts demonstrating usage of various Cisco CUCM Serviceability APIs using Python and the Zeep SOAP library",
    "estrellas": 19,
-   "actualizado": "2026-11-30T15:23:01.159446+00:00"
+   "actualizado": "2026-11-30T15:25:23.514700+00:00"
   },
   "CiscoDevNet/unity-connection-apis-python-samples": {
    "ficheros": {
@@ -1433,7 +1433,7 @@
    "default_branch": "master",
    "descripcion": "Sample scripts demonstrating usage of Cisco Unity Connection APIs with Python",
    "estrellas": 10,
-   "actualizado": "2026-11-30T15:23:01.886605+00:00"
+   "actualizado": "2026-11-30T15:25:24.096227+00:00"
   },
   "CiscoDevNet/axl-ansible-examples": {
    "ficheros": {
@@ -1443,7 +1443,7 @@
    "default_branch": "main",
    "descripcion": "Examples showing how to use Cisco Communications Manager AXL SOAP to make configuration changes using Ansible playbooks",
    "estrellas": 21,
-   "actualizado": "2026-11-30T15:23:02.556099+00:00"
+   "actualizado": "2026-11-30T15:25:24.709558+00:00"
   },
   "CiscoDevNet/xe-sip-api-code": {
    "ficheros": {
@@ -1461,7 +1461,7 @@
    "default_branch": "master",
    "descripcion": "Basic and advanced sample pages demonstrating the use of the Cisco Jabber Web SDK for voice and video",
    "estrellas": 11,
-   "actualizado": "2026-11-30T15:23:03.642832+00:00"
+   "actualizado": "2026-11-30T15:25:25.426929+00:00"
   }
  }
 }
