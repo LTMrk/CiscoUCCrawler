@@ -8131,6 +8131,16 @@
       "status": "discovery",
       "unchanged_runs": 1
     },
+    "https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience-dx600-series/products-maintenance-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-desktop-collaboration-experience-dx600-series-products-maintenance-fe284bcd44",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:18:53.462995+00:00",
+      "last_seen": "2026-11-30T15:18:53.462995+00:00",
+      "next_check": "2026-12-02T15:18:53.462995+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience-dx600-series/series.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-desktop-collaboration-experience-dx600-series-series-html-cbef8a210a",
@@ -9231,6 +9241,16 @@
       "redirect_to": "https://www.cisco.com/c/en/us/support/conferencing/telepresence-management-suite-extensions/series.html",
       "status": "redirect",
       "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/conferencing/telepresence-management-suite-tms/products-installation-and-configuration-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-conferencing-telepresence-management-suite-tms-products-installation-and-configuration-gui-1c8ce4aa6f",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:18.870452+00:00",
+      "last_seen": "2026-11-30T15:19:18.870452+00:00",
+      "next_check": "2026-12-02T15:19:18.870452+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/support/conferencing/telepresence-management-suite-tms/products-installation-guides-list.html": {
       "content_sha": null,
@@ -24938,6 +24958,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/unified-communications/jabber-android/products-installation-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-unified-communications-jabber-android-products-installation-guides-list-html-fd5694b25e",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:18:57.834795+00:00",
+      "last_seen": "2026-11-30T15:18:57.834795+00:00",
+      "next_check": "2026-12-02T15:18:57.834795+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/unified-communications/jabber-android/series.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-jabber-android-series-html-5c75df40c2",
@@ -25082,6 +25112,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/unified-communications/spark/products-installation-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-unified-communications-spark-products-installation-guides-list-html-381bad3cd6",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:10.647561+00:00",
+      "last_seen": "2026-11-30T15:19:10.647561+00:00",
+      "next_check": "2026-12-02T15:19:10.647561+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/unified-communications/spark/series.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-spark-series-html-199daafba2",
@@ -25099,6 +25139,16 @@
       "first_seen": "2026-09-27T12:47:13.144340+00:00",
       "last_seen": "2026-09-27T12:47:13.144340+00:00",
       "next_check": "2026-09-29T12:47:13.144340+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/support/unified-communications/telepresence-video-communication-server-vcs/products-maintenance-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-unified-communications-telepresence-video-communication-server-vcs-products-maintenance-gu-c3f0d594e6",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:23.030580+00:00",
+      "last_seen": "2026-11-30T15:19:23.030580+00:00",
+      "next_check": "2026-12-02T15:19:23.030580+00:00",
       "status": "discovery",
       "unchanged_runs": 1
     },
@@ -25901,10 +25951,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-webex-calling-series-html-e7271f67bc",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:20:47.343168+00:00",
-      "last_seen": "2026-09-27T11:20:47.343168+00:00",
-      "next_check": "2026-09-29T11:20:47.343168+00:00",
+      "last_seen": "2026-11-30T15:19:15.015222+00:00",
+      "next_check": "2026-12-04T15:19:15.015222+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/unified-communications/webex-cloud-connected-uc/series.html": {
       "content_sha": null,
@@ -30381,6 +30431,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Collaboration/hybrid/12x/hybcvd.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-solutions-cvd-collaboration-hybrid-12x-hybcvd-epub-86308accac",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:18:59.046530+00:00",
+      "last_seen": "2026-11-30T15:18:59.046540+00:00",
+      "next_check": "2026-12-01T15:18:59.046543+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Collaboration/hybrid/12x/hybcvd.html": {
       "content_sha": "eabf3f668b1aa8907c85dd7a159dfc889227e9ef2dde683fe0341ec70a671a12",
       "doc_id": "www-cisco-com-c-en-us-td-docs-solutions-cvd-collaboration-hybrid-12x-hybcvd-html-631a6dafa9",
@@ -30393,6 +30453,16 @@
       "next_check": "2026-09-30T10:46:13.333694+00:00",
       "status": "active",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Collaboration/hybrid/12x/hybcvd.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-solutions-cvd-collaboration-hybrid-12x-hybcvd-mobi-36853666f2",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:19:03.231958+00:00",
+      "last_seen": "2026-11-30T15:19:03.231971+00:00",
+      "next_check": "2026-12-01T15:19:03.231975+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Collaboration/hybrid/12x/hybcvd/bwm.html": {
       "content_sha": "e8ef6e317d5c5f1f2dc959638d475d892ec5bbfcb6d7478e1084093c72ae97ab",
@@ -31002,6 +31072,45 @@
       "status": "active",
       "unchanged_runs": 1
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/24/Documentation-Guide/cisco-broadworks-documentation-guide-/configure.html": {
+      "content_sha": "ac7a9705c15bcff5ce52421cfe438967d95baf78eb83865f1ebe33702fe35f46",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-217287adaa",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:35.816243+00:00",
+      "last_changed": "2026-11-30T15:19:35.816243+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:35.816243+00:00",
+      "next_check": "2026-12-01T15:19:35.816243+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/24/Documentation-Guide/cisco-broadworks-documentation-guide-/install-and-updgrade.html": {
+      "content_sha": "14cdbef94743720737639bf7f185f53bd9f61c0f39788495bf01840d4b1a306f",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-6140abe036",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:31.842309+00:00",
+      "last_changed": "2026-11-30T15:19:31.842309+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:31.842309+00:00",
+      "next_check": "2026-12-01T15:19:31.842309+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/24/Documentation-Guide/cisco-broadworks-documentation-guide-/maintain-and-operate.html": {
+      "content_sha": "2880fe6c52ae7b8ad8be6f4561aee3fe7f3b035a08bec093090eb93d17de45c7",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-43e9c2d764",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:40.164991+00:00",
+      "last_changed": "2026-11-30T15:19:40.164991+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:40.164991+00:00",
+      "next_check": "2026-12-01T15:19:40.164991+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/24/Documentation-Guide/cisco-broadworks-documentation-guide-/planning-and-overview.html": {
       "content_sha": "bfdc4c39b4612066c3eaf75c695101986f7ed326f6a5158df766ce6d43440786",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-ba8d49fb5e",
@@ -31013,6 +31122,44 @@
       "last_seen": "2026-11-16T12:43:55.522460+00:00",
       "next_check": "2026-11-17T12:43:55.522460+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/24/Documentation-Guide/cisco-broadworks-documentation-guide-/preface.html": {
+      "content_sha": "e6d563bd95019f29c2bbb7dbae015f0b2e487eb15a2f50d3f5e84cbad7ddc38f",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-e589fd9ab2",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:27.690609+00:00",
+      "last_changed": "2026-11-30T15:19:27.690609+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:27.690609+00:00",
+      "next_check": "2026-12-01T15:19:27.690609+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/24/Documentation-Guide/cisco-broadworks-documentation-guide-/reference.html": {
+      "content_sha": "8dc9920f89598179b40d22cc3334bb6a058bfc00f6f6e7677ee0902c8175001e",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-79189a1d1a",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:44.593648+00:00",
+      "last_changed": "2026-11-30T15:19:44.593648+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:44.593648+00:00",
+      "next_check": "2026-12-01T15:19:44.593648+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/BroadWorksWebInterfaceOverview/cisco-broadworks-getting-started-web-interface-administration-guide-release-25.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-broadworkswebinterfaceoverview-cisco-broadworks-getti-f2c97c223c",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:20:17.663264+00:00",
+      "http_status": 302,
+      "last_seen": "2026-11-30T15:20:17.663273+00:00",
+      "next_check": "2026-12-01T15:20:17.663273+00:00",
+      "redirect_to": "https://id.cisco.com/oauth2/default/v1/authorize",
+      "status": "redirect",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Documentation-Guide/cisco-broadworks-documentation-guide-release-25.html": {
@@ -31041,6 +31188,83 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Documentation-Guide/cisco-broadworks-documentation-guide-release-25/2-installation-and-upgrade.html": {
+      "content_sha": "0bd73d1faa7df42af734ae329983b38b7af003d8b3c11aab11ec3a91b351f256",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-815b5d09cb",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:52.693308+00:00",
+      "last_changed": "2026-11-30T15:19:52.693308+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:52.693308+00:00",
+      "next_check": "2026-12-01T15:19:52.693308+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Documentation-Guide/cisco-broadworks-documentation-guide-release-25/3-configuration.html": {
+      "content_sha": "91c1ab32903742e9a947943c3ebcf6fcf01070943ed7a5dc7eae5a3e0f7796ef",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-b77d5dc436",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:57.487154+00:00",
+      "last_changed": "2026-11-30T15:19:57.487154+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:57.487154+00:00",
+      "next_check": "2026-12-01T15:19:57.487154+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Documentation-Guide/cisco-broadworks-documentation-guide-release-25/4-operation-and-maintenance.html": {
+      "content_sha": "b87a3018b277638d24fd2d97b903b8f04f001a10088996aaf63107485920be61",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-4a623f5d7b",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:20:01.148863+00:00",
+      "last_changed": "2026-11-30T15:20:01.148863+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:20:01.148863+00:00",
+      "next_check": "2026-12-01T15:20:01.148863+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Documentation-Guide/cisco-broadworks-documentation-guide-release-25/5-reference-documentation.html": {
+      "content_sha": "6b9ab1eea354f26e3476a83f1dad7ad573025e23d03990fc85e7e98fd382d5b1",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-0828cdb984",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:20:05.315681+00:00",
+      "last_changed": "2026-11-30T15:20:05.315681+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:20:05.315681+00:00",
+      "next_check": "2026-12-01T15:20:05.315681+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Documentation-Guide/cisco-broadworks-documentation-guide-release-25/preface.html": {
+      "content_sha": "01151ddef35ad4b885aa43d636739c3e19a1bf8046affda9a22ae06c7212f806",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-17b8369d22",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:19:48.427596+00:00",
+      "last_changed": "2026-11-30T15:19:48.427596+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:19:48.427596+00:00",
+      "next_check": "2026-12-01T15:19:48.427596+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Feature_OverviewRelease25only/cisco-broadworks-feature-overview-release-25-only.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-feature-overviewrelease25only-cisco-broadworks-featur-f5bce5f25f",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:20:26.344899+00:00",
+      "http_status": 302,
+      "last_seen": "2026-11-30T15:20:26.344908+00:00",
+      "next_check": "2026-12-01T15:20:26.344908+00:00",
+      "redirect_to": "https://id.cisco.com/oauth2/default/v1/authorize",
+      "status": "redirect",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/26/Documentation-Guide/cisco-broadworks-documentation-guide-release-26.html": {
       "content_sha": "b3b2d34c2b0b8fb7b18037eea8eaed235c74da6ade720cd3084b70abcf4e6502",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-26-documentation-guide-cisco-broadworks-documentation-gu-bd94d87de5",
@@ -31066,6 +31290,19 @@
       "next_check": "2026-09-30T11:00:57.364192+00:00",
       "status": "active",
       "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/26/Documentation-Guide/cisco-broadworks-documentation-guide-release-26/2-installation-and-upgrade.html": {
+      "content_sha": "ce9d8517337bf5f1820b97e91e1bc3f45699d599365c2fbf9c554a458bce15b7",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-26-documentation-guide-cisco-broadworks-documentation-gu-df288ce9d2",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:20:13.391047+00:00",
+      "last_changed": "2026-11-30T15:20:13.391047+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:20:13.391047+00:00",
+      "next_check": "2026-12-01T15:20:13.391047+00:00",
+      "status": "active",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/26/Documentation-Guide/cisco-broadworks-documentation-guide-release-26/3-configuration.html": {
       "content_sha": "3831ac2edbe47a1e142cb3642385c1c1cc6ef56b8cd6c3a9ce9627ff92ba1270",
@@ -31105,6 +31342,31 @@
       "next_check": "2026-09-30T11:01:09.833930+00:00",
       "status": "active",
       "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/26/Documentation-Guide/cisco-broadworks-documentation-guide-release-26/preface.html": {
+      "content_sha": "f46ef63b937da628a86626f1c1e872049d021af943a8b97b5f8f97f7d8626ec8",
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-26-documentation-guide-cisco-broadworks-documentation-gu-8b522bdc54",
+      "etag": null,
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:20:09.206551+00:00",
+      "last_changed": "2026-11-30T15:20:09.206551+00:00",
+      "last_modified": null,
+      "last_seen": "2026-11-30T15:20:09.206551+00:00",
+      "next_check": "2026-12-01T15:20:09.206551+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/All-Releases/Feature_Overview_All_Releases/cisco-broadworks-feature-overview-all-releases.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-all-releases-feature-overview-all-releases-cisco-broadwo-6bda312bf5",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:20:21.468022+00:00",
+      "http_status": 302,
+      "last_seen": "2026-11-30T15:20:21.468033+00:00",
+      "next_check": "2026-12-01T15:20:21.468033+00:00",
+      "redirect_to": "https://id.cisco.com/oauth2/default/v1/authorize",
+      "status": "redirect",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/190/cme/ata190-cme-config.html": {
       "content_sha": "4651bd78ab34161539f8119ce15fdb181f43dc4f3d62fceb1e0b67f69893edc5",
@@ -31327,6 +31589,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1/release_notes/at91_b_release-notes-cisco-ata-191.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1-release-notes-at91-b-release-notes-cisco-ata-191-ep-bae7a82612",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:27.011799+00:00",
+      "last_seen": "2026-11-30T15:20:27.011810+00:00",
+      "next_check": "2026-12-01T15:20:27.011813+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1/release_notes/at91_b_release-notes-cisco-ata-191.html": {
       "content_sha": "a096542bc22b6913ec24397ab5025f13ddae03e2caf4e1de7dbf99f85fa72695",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1-release-notes-at91-b-release-notes-cisco-ata-191-ht-8a85d0251a",
@@ -31338,6 +31610,26 @@
       "last_seen": "2026-09-28T11:02:04.487628+00:00",
       "next_check": "2026-09-29T11:02:04.487628+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1/release_notes/at91_b_release-notes-cisco-ata-191.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1-release-notes-at91-b-release-notes-cisco-ata-191-mo-2c939c1eaa",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:31.151255+00:00",
+      "last_seen": "2026-11-30T15:20:31.151268+00:00",
+      "next_check": "2026-12-01T15:20:31.151272+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR2/release_notes/at91_b_release-notes-for-ata-191.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr2-release-notes-at91-b-release-notes-for-ata-191-e-b42cce4080",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:35.269212+00:00",
+      "last_seen": "2026-11-30T15:20:35.269222+00:00",
+      "next_check": "2026-12-01T15:20:35.269225+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR2/release_notes/at91_b_release-notes-for-ata-191.html": {
@@ -31353,6 +31645,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR2/release_notes/at91_b_release-notes-for-ata-191.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr2-release-notes-at91-b-release-notes-for-ata-191-m-a2da3d997a",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:40.091417+00:00",
+      "last_seen": "2026-11-30T15:20:40.091430+00:00",
+      "next_check": "2026-12-01T15:20:40.091433+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR3/release_notes/at91_b_release_notes_for_ata191_12_0_1_sr3.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr3-release-notes-at91-b-release-notes-for-ata191-12-27bf5a256f",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:43.975925+00:00",
+      "last_seen": "2026-11-30T15:20:43.975937+00:00",
+      "next_check": "2026-12-01T15:20:43.975941+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR3/release_notes/at91_b_release_notes_for_ata191_12_0_1_sr3.html": {
       "content_sha": "94ffb527055a9739af0472cd82a9d2686b64b1a2987e71a4f531bfb7ea0e185f",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr3-release-notes-at91-b-release-notes-for-ata191-12-89509d85c5",
@@ -31366,6 +31678,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR3/release_notes/at91_b_release_notes_for_ata191_12_0_1_sr3.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr3-release-notes-at91-b-release-notes-for-ata191-12-2d899c3a2b",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:48.021945+00:00",
+      "last_seen": "2026-11-30T15:20:48.021956+00:00",
+      "next_check": "2026-12-01T15:20:48.021959+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR4/at91_b_cisco-ata-191-rn-1201sr4.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr4-at91-b-cisco-ata-191-rn-1201sr4-epub-8419748ec1",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:52.352791+00:00",
+      "last_seen": "2026-11-30T15:20:52.352800+00:00",
+      "next_check": "2026-12-01T15:20:52.352802+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR4/at91_b_cisco-ata-191-rn-1201sr4.html": {
       "content_sha": "1ee85af22bbe0e7dcc6a209bff293c7cb4ff16f5162df154ba70c9cc6ce6ca24",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr4-at91-b-cisco-ata-191-rn-1201sr4-html-94f46716f4",
@@ -31377,6 +31709,16 @@
       "last_seen": "2026-09-28T11:02:17.131214+00:00",
       "next_check": "2026-09-29T11:02:17.131214+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-1SR4/at91_b_cisco-ata-191-rn-1201sr4.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-0-1sr4-at91-b-cisco-ata-191-rn-1201sr4-mobi-d8c2b1a144",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:20:56.437650+00:00",
+      "last_seen": "2026-11-30T15:20:56.437662+00:00",
+      "next_check": "2026-12-01T15:20:56.437665+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-0-2/at91_b_cisco-ata-191-1202.html": {
@@ -31418,6 +31760,16 @@
       "status": "active",
       "unchanged_runs": 3
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-1-1SR1/release_notes/at91_b_ata-1201sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-1-1sr1-release-notes-at91-b-ata-1201sr1-epub-248bfd6a37",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:21:00.737687+00:00",
+      "last_seen": "2026-11-30T15:21:00.737698+00:00",
+      "next_check": "2026-12-01T15:21:00.737701+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-1-1SR1/release_notes/at91_b_ata-1201sr1.html": {
       "content_sha": "f1f9a829532ec380450639ccee9aea7e5b0102a5d5fd7f995720ed9bf851294d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-1-1sr1-release-notes-at91-b-ata-1201sr1-html-d31c4c434d",
@@ -31429,6 +31781,16 @@
       "last_seen": "2026-09-28T11:02:34.255517+00:00",
       "next_check": "2026-09-29T11:02:34.255517+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/191/firmware/12-1-1SR1/release_notes/at91_b_ata-1201sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cata-191-firmware-12-1-1sr1-release-notes-at91-b-ata-1201sr1-mobi-a408fa0570",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:21:05.109443+00:00",
+      "last_seen": "2026-11-30T15:21:05.109454+00:00",
+      "next_check": "2026-12-01T15:21:05.109457+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cata/19x/3PCC/english/admin-guide/at9x_b_ata191-192-admin-mp/at9x_b_ata191-192-admin-mp_chapter_00.html": {
@@ -185866,5 +186228,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-30T15:17:00.229686+00:00"
+  "updated_at": "2026-11-30T15:21:05.179369+00:00"
 }

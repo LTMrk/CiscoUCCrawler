@@ -1,13 +1,28 @@
 {
-  "run_at": "2026-11-30T15:17:00.421342+00:00",
+  "run_at": "2026-11-30T15:21:05.369366+00:00",
   "modo": "incremental",
   "added": [
-    "www-cisco-com-c-en-us-support-docs-voice-voice-quality-22388-hissing-html-bb89b4ee75"
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-217287adaa",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-43e9c2d764",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-6140abe036",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-79189a1d1a",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-24-documentation-guide-cisco-broadworks-documentation-gu-e589fd9ab2",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-0828cdb984",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-17b8369d22",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-4a623f5d7b",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-815b5d09cb",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-25-documentation-guide-cisco-broadworks-documentation-gu-b77d5dc436",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-26-documentation-guide-cisco-broadworks-documentation-gu-8b522bdc54",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-broadworks-releases-26-documentation-guide-cisco-broadworks-documentation-gu-df288ce9d2"
   ],
   "modified": [],
   "removed": [],
   "blocked": [],
   "unchanged_count": 0,
-  "redirected": [],
+  "redirected": [
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/BroadWorksWebInterfaceOverview/cisco-broadworks-getting-started-web-interface-administration-guide-release-25.html -> https://id.cisco.com/oauth2/default/v1/authorize",
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/25/Feature_OverviewRelease25only/cisco-broadworks-feature-overview-release-25-only.html -> https://id.cisco.com/oauth2/default/v1/authorize",
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/broadworks/Releases/All-Releases/Feature_Overview_All_Releases/cisco-broadworks-feature-overview-all-releases.html -> https://id.cisco.com/oauth2/default/v1/authorize"
+  ],
   "semillas_encoladas": 0
 }
