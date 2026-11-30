@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-call-handler-settings-html-aeabe885e1
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-call-handler-settings.html
-retrieved_at: 2026-08-17T03:49:37.146851+00:00
+retrieved_at: 2026-11-30T15:52:25.483032+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -1518,3 +1518,7 @@ GET http://<connection-server>/vmrest/voicefiles/<stream file> |
 | PostGreetingRecordingObjectId | Read-only | 36 Characters | List all the custom recordings |
 | LanguageCode | Read-only | 4 characters | List all the locales/languages |
 | StreamFile | Read/Write | 40 characters | Record Greetings |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

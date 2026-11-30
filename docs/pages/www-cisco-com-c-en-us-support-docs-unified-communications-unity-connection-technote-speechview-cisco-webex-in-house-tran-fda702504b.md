@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unity-connection-technote-speechview-cisco-webex-in-house-tran-fda702504b
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.html
-retrieved_at: 2026-08-16T18:51:35.458838+00:00
+retrieved_at: 2026-11-30T15:53:26.151960+00:00
 ---
 
 SpeechView Cisco Webex in-house transcription service for Unity Connection
@@ -169,3 +169,23 @@ Initial Release
 | Revision | Publish Date | Comments |
 |---|---|---|
 | 1.0 | 05-Sep-2024 | Initial Release |
+
+## Figuras
+
+![A diagram of a person in a wheelchairDescription automatically generated](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_0.jpg)
+
+![Related image, diagram or screenshot](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_1.gif)
+
+![A screenshot of a computerDescription automatically generated](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_2.gif)
+
+![A screenshot of a computerDescription automatically generated](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_3.gif)
+
+![A screenshot of a computerDescription automatically generated](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_4.gif)
+
+![Related image, diagram or screenshot](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_5.gif)
+
+![A screenshot of a computerDescription automatically generated](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_6.gif)
+
+![Related image, diagram or screenshot](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.docx/_jcr_content/renditions/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection_7.gif)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

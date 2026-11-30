@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-smtp-configuration-html-1eed122d25
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_smtp_configuration.html
-retrieved_at: 2026-08-17T03:50:15.577066+00:00
+retrieved_at: 2026-11-30T15:53:04.769475+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -530,3 +530,7 @@ Request Body:{
                                                          is non secure mode of communication. If it is checked, then Unity Connection will initiate request towards Smart Host over
                                                          port 587 using STARTTLS. It is secure mode of communication. |
 |---|---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

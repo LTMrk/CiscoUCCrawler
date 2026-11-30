@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-call-routing-html-f3baf09e79
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-call-routing.html
-retrieved_at: 2026-08-17T03:49:49.437810+00:00
+retrieved_at: 2026-11-30T15:52:38.129929+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -1675,3 +1675,7 @@ Connection: keep-alive |
                                                 					 based on Phone System is created. |
 | PortURI | Read Only | String | Value displayed when Routing Rule Condition
                                                 					 based on Port is created. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

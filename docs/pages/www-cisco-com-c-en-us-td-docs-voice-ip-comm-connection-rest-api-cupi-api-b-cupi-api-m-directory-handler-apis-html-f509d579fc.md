@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-directory-handler-apis-html-f509d579fc
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-directory-handler-apis.html
-retrieved_at: 2026-08-17T03:49:41.493202+00:00
+retrieved_at: 2026-11-30T15:52:29.719665+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -2358,3 +2358,7 @@ dlerstreamfiles/1033/audio. |
 
 | GET https://<connection-server>/vmrest/installedlanguages |
 |---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

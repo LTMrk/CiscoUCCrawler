@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-message-aging-policy-apis-html-bb1e391e50
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-message-aging-policy-apis.html
-retrieved_at: 2026-08-17T03:49:53.792141+00:00
+retrieved_at: 2026-11-30T15:52:42.385909+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -2659,3 +2659,7 @@ Request Body:
                                                 						MaxVideoMsgAgeDays should be less than the number of days entered in
                                                 						MaximumAgeDays field. Range - 1-999
                                                       						  Days Default Value - 30 |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-call-handler-template-644c4ca342
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-for-call-handler-templates.html
-retrieved_at: 2026-08-17T03:49:24.297185+00:00
+retrieved_at: 2026-11-30T15:52:12.068290+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -3379,3 +3379,7 @@ Request Body:
 | PersonalCallTransfer | Read/Write | Boolean | A flag indicating whether or not Personal Call Transfer Rules are used for the specific Transfer Option. Values can be: false: Not enabled true: Enabled Default value: false |
 | Enabled | Read/Write | Boolean | Indicate whether the transfer option is enabled or not.To enable rule till particular end date TimeExpires should also be
                                              specified and to enable transfer rule with no end date, the TimeExpires field should be empty. Possible value: true: enabled false: disabled Default value: true This means transfer rules are enabled with no end date by default. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

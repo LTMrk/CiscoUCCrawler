@@ -9883,10 +9883,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-customer-collaboration-unified-contact-center-enterprise-products-installation-guides-list-ecb44da405",
       "fail_count": 0,
       "first_seen": "2026-09-27T15:11:06.134293+00:00",
-      "last_seen": "2026-09-27T15:11:06.134293+00:00",
-      "next_check": "2026-09-29T15:11:06.134293+00:00",
+      "last_seen": "2026-11-30T15:55:20.513871+00:00",
+      "next_check": "2026-12-04T15:55:20.513871+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/customer-collaboration/unified-contact-center-enterprise/products-maintenance-guides-list.html": {
       "content_sha": null,
@@ -19960,17 +19960,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/118948-technote-cucm-00.html": {
-      "content_sha": "d56532d3b5a0417458dc90a6a5c7747adb4daf1b3ebe46c3422a97c0561f73ba",
+      "content_sha": "6f7bc06ae77dc4f50a552d8f2ff8d0db2caa08bbda41cc1d29675dc98525a88e",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-118948-technote-cuc-2be7570bdd",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T18:57:19.413645+00:00",
-      "last_changed": "2026-08-16T18:57:19.413645+00:00",
+      "last_changed": "2026-11-30T15:55:33.591539+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T14:04:35.761419+00:00",
-      "next_check": "2026-09-30T14:04:35.761419+00:00",
+      "last_seen": "2026-11-30T15:55:33.591539+00:00",
+      "next_check": "2026-12-01T15:55:33.591539+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/18772-extension-mobility.html": {
       "content_sha": null,
@@ -20036,17 +20036,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati.html": {
-      "content_sha": "b1d645b681c7ef7ce7edbed67d3d227a21b42a4abd995a2d1f6db5f65f3f9c38",
+      "content_sha": "3b1db787b107f8a6086b359fdcfbf9efbdc79334d3e85adbf29b00b2dcc1ffe4",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-200396-steps-to-tro-cf453ecb30",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T16:01:59.572660+00:00",
-      "last_changed": "2026-08-16T16:01:59.572660+00:00",
+      "last_changed": "2026-11-30T15:55:46.272135+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T14:07:34.247537+00:00",
-      "next_check": "2026-09-30T14:07:34.247537+00:00",
+      "last_seen": "2026-11-30T15:55:46.272135+00:00",
+      "next_check": "2026-12-01T15:55:46.272135+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200411-Install-Touchless-VM-for-CUCM.html": {
       "content_sha": "43ca5a454341393f179b482d9dfb3a55679833bca5677b823b5610e5831451be",
@@ -20270,17 +20270,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200787-How-to-Collect-Traces-for-CUCM-9-x-10-x.html": {
-      "content_sha": "f39e3921bf3e29eb2f56f4602189cd238c3d5d650fed9884308f7988b4ce1fb8",
+      "content_sha": "098452831ba867e7ff2b19e8c73aa0de12923472f4baaabe725975c6fd8852ce",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-200787-how-to-colle-44e1bb1357",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T16:02:07.787746+00:00",
-      "last_changed": "2026-08-16T16:02:07.787746+00:00",
+      "last_changed": "2026-11-30T15:55:54.285326+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T14:07:42.438539+00:00",
-      "next_check": "2026-09-30T14:07:42.438539+00:00",
+      "last_seen": "2026-11-30T15:55:54.285326+00:00",
+      "next_check": "2026-12-01T15:55:54.285326+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200788-Call-Recording-Basic-Configuration-and-T.html": {
       "content_sha": "5e0650ce1ea24f1d138a4a6c3ba19817a4e58fd893510654c48c4e036b4f4a78",
@@ -20993,17 +20993,17 @@
       "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214231-certificate-regeneration-process-for-cis.html": {
-      "content_sha": "61441e71f10bfcb3f48751999d7c5405da5fde1cc87a14b3301995f426c70eae",
+      "content_sha": "4fcf1affcc059ee2e511c158048e6369e6c795646ee931495b656d9c64101a4f",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-214231-certificate--566947a8f9",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T16:01:51.126484+00:00",
-      "last_changed": "2026-08-16T16:01:51.126484+00:00",
+      "last_changed": "2026-11-30T15:55:42.219146+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T14:07:30.289640+00:00",
-      "next_check": "2026-09-30T14:07:30.289640+00:00",
+      "last_seen": "2026-11-30T15:55:42.219146+00:00",
+      "next_check": "2026-12-01T15:55:42.219146+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214233-configure-self-provisioning-feature-on-c.html": {
       "content_sha": "f92185ef99cf7da9fb1a927771b29211554ee23c8ce3ba0503b2290269b2a852",
@@ -21176,17 +21176,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory.html": {
-      "content_sha": "d4b5c72347a619276556a46c3bec9cfe4e1482b72321e38094b38f68d09265df",
+      "content_sha": "ee9201afa75ac8b27859b61b93de5c2ea4c90c8b0ee4c8ef8e302c1ff25ea9bd",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-215437-configure-cu-4a68b2f85b",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T17:57:03.897481+00:00",
-      "last_changed": "2026-08-16T17:57:03.897481+00:00",
+      "last_changed": "2026-11-30T15:55:58.780027+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:02:04.119637+00:00",
-      "next_check": "2026-09-30T17:02:04.119637+00:00",
+      "last_seen": "2026-11-30T15:55:58.780027+00:00",
+      "next_check": "2026-12-01T15:55:58.780027+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215438-how-to-export-tls-certifcate-from-cucm-p.epub": {
       "content_sha": null,
@@ -21404,17 +21404,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/222244-install-cucm-cluster-using-data-export-a.html": {
-      "content_sha": "60d337f3428744a85a46334d886fd0c792f250b1b17d1c3a9c27ba15d78e992b",
+      "content_sha": "340d9b8584e80d690ad7dc1553ad689c4c266111841545471c028fdccfc79048",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-222244-install-cucm-c95c7bcd07",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T16:02:03.735642+00:00",
-      "last_changed": "2026-08-16T16:02:03.735642+00:00",
+      "last_changed": "2026-11-30T15:55:50.512828+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T14:07:38.193108+00:00",
-      "next_check": "2026-09-30T14:07:38.193108+00:00",
+      "last_seen": "2026-11-30T15:55:50.512828+00:00",
+      "next_check": "2026-12-01T15:55:50.512828+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/222343-configure-secure-ad-hoc-conference-on-cu.html": {
       "content_sha": "c0b80d6bebcc265fefa6668018c43b1fb3dbfa44428a24611cbec92d69e8adfe",
@@ -22148,17 +22148,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00.html": {
-      "content_sha": "14648cec188ec2d2d40a1b044df7641f5f6f846ecfba6e80620b5c7b1d4cd0dc",
+      "content_sha": "3f2955278f820edcdc0426130ab2381fd86170543273c4bd1049ead57fd8f283",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unity-connection-118828-config-cuc-00-html-f68b63f313",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T18:51:30.926098+00:00",
-      "last_changed": "2026-08-16T18:51:30.926098+00:00",
+      "last_changed": "2026-11-30T15:53:22.075019+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:51:02.489752+00:00",
-      "next_check": "2026-09-30T10:51:02.489752+00:00",
+      "last_seen": "2026-11-30T15:53:22.075019+00:00",
+      "next_check": "2026-12-01T15:53:22.075019+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/118883-technote-cuc-00.html": {
       "content_sha": "0dd7bf304e2f66e94d4586fdde9c23d6c315dd842ccb6af514564914de42d3ea",
@@ -22256,10 +22256,10 @@
       "first_seen": "2026-08-16T18:51:52.112648+00:00",
       "last_changed": "2026-08-16T18:51:52.112648+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:51:15.906618+00:00",
-      "next_check": "2026-09-30T10:51:15.906618+00:00",
+      "last_seen": "2026-11-30T15:53:34.151364+00:00",
+      "next_check": "2026-12-30T15:53:34.151364+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/212450-how-do-you-bulk-migrate-um-accounts-from.html": {
       "content_sha": "b82317d2d888d4d29bb52b970b9edbbd0d63d75828cfe8ca5f096920c1e47cee",
@@ -22295,10 +22295,10 @@
       "first_seen": "2026-08-16T18:57:48.861785+00:00",
       "last_changed": "2026-08-16T18:57:48.861785+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:51:11.629563+00:00",
-      "next_check": "2026-09-30T10:51:11.629563+00:00",
+      "last_seen": "2026-11-30T15:53:30.120493+00:00",
+      "next_check": "2026-12-30T15:53:30.120493+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/217075-configure-speechview-for-unity-connectio.html": {
       "content_sha": "7326015f010f0910df206f2e9dc13daac4f6c2204bcf9a9ae9f83e7016842107",
@@ -22314,17 +22314,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/224871-reset-your-voicemail-pin-on-cisco-unity.html": {
-      "content_sha": "81252b36a4111d72f53d3b4ec819374576a0e152fbc621abf7d0ad23a674604e",
+      "content_sha": "2cefc04c41e190f71626faf1f2b9a587b5ba60800b937a60eefd5d5c0b64e5c6",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unity-connection-224871-reset-your-voicemail-pin-on-cisco-unit-994dbe99c4",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T18:57:06.649872+00:00",
-      "last_changed": "2026-08-16T18:57:06.649872+00:00",
+      "last_changed": "2026-11-30T15:53:17.770759+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:58.611862+00:00",
-      "next_check": "2026-09-30T10:50:58.611862+00:00",
+      "last_seen": "2026-11-30T15:53:17.770759+00:00",
+      "next_check": "2026-12-01T15:53:17.770759+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/224884-delete-end-user-on-cuc-when-error.html": {
       "content_sha": "fc67206991d31b1999f67851b3db1faa841dcd8444c19395a00aaf53e4c4e856",
@@ -22379,17 +22379,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/Technote-SpeechView-Cisco-Webex-in-house-transcription-service-for-Unity-Connection.html": {
-      "content_sha": "760f392b0f82e0cf3606ba89377f205f074ca48f562534de04ad7f990e1ca0e9",
+      "content_sha": "3c7d22c93076e5a254fdade6aca890bb380bf7b55278ada9c7427382b5a0d474",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unity-connection-technote-speechview-cisco-webex-in-house-tran-fda702504b",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T18:51:35.458748+00:00",
-      "last_changed": "2026-08-16T18:51:35.458748+00:00",
+      "last_changed": "2026-11-30T15:53:26.151874+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:51:07.115154+00:00",
-      "next_check": "2026-09-30T10:51:07.115154+00:00",
+      "last_seen": "2026-11-30T15:53:26.151874+00:00",
+      "next_check": "2026-12-01T15:53:26.151874+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-express/116060-cue-jtapi-tshooting-00.html": {
       "content_sha": null,
@@ -25477,20 +25477,20 @@
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-unified-communications-manager-callmanager-products-installation-gu-0d483c42f3",
       "fail_count": 0,
       "first_seen": "2026-09-27T12:51:39.291701+00:00",
-      "last_seen": "2026-09-27T12:51:39.291701+00:00",
-      "next_check": "2026-09-29T12:51:39.291701+00:00",
+      "last_seen": "2026-11-30T15:55:29.053070+00:00",
+      "next_check": "2026-12-04T15:55:29.053070+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/unified-communications/unified-communications-manager-callmanager/products-maintenance-guides-list.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-unified-communications-manager-callmanager-products-maintenance-gui-bf449c61d3",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:16:46.816279+00:00",
-      "last_seen": "2026-09-27T11:16:46.816279+00:00",
-      "next_check": "2026-09-29T11:16:46.816279+00:00",
+      "last_seen": "2026-11-30T15:55:16.357859+00:00",
+      "next_check": "2026-12-04T15:55:16.357859+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/unified-communications/unified-communications-manager-callmanager/products-programming-reference-guides-list.html": {
       "content_sha": null,
@@ -25507,10 +25507,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-unified-communications-manager-callmanager-products-release-notes-l-bd0cf73026",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:27:18.045190+00:00",
-      "last_seen": "2026-09-27T11:27:18.045190+00:00",
-      "next_check": "2026-09-29T11:27:18.045190+00:00",
+      "last_seen": "2026-11-30T15:55:37.418190+00:00",
+      "next_check": "2026-12-04T15:55:37.418190+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/unified-communications/unified-communications-manager-callmanager/products-security-advisories-list.html": {
       "content_sha": null,
@@ -25709,10 +25709,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-unified-presence-products-installation-and-configuration-guides-lis-668c8e4b4e",
       "fail_count": 0,
       "first_seen": "2026-09-27T12:51:43.522832+00:00",
-      "last_seen": "2026-09-27T12:51:43.522832+00:00",
-      "next_check": "2026-09-29T12:51:43.522832+00:00",
+      "last_seen": "2026-11-30T15:55:24.827344+00:00",
+      "next_check": "2026-12-04T15:55:24.827344+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/unified-communications/unified-presence/products-security-advisories-list.html": {
       "content_sha": null,
@@ -52083,49 +52083,49 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-b-cupi-api-index-html-d545c951d0",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:04:42.611513+00:00",
-      "last_seen": "2026-09-27T11:04:42.611513+00:00",
-      "next_check": "2026-09-29T11:04:42.611513+00:00",
+      "last_seen": "2026-11-30T15:53:13.300962+00:00",
+      "next_check": "2026-12-04T15:53:13.300962+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-call-handler-settings.html": {
-      "content_sha": "06c6d10a185ad481376190baff12c82a84a073f385d0ea84d91ba1164fcb79be",
+      "content_sha": "84e5debf759657f1863fe9c7db52820f983bb4a541a5e513df4c49296474dd11",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-call-handler-settings-html-aeabe885e1",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:37.146759+00:00",
-      "last_changed": "2026-08-17T03:49:37.146759+00:00",
+      "last_changed": "2026-11-30T15:52:25.482949+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:11.280138+00:00",
-      "next_check": "2026-09-30T10:50:11.280138+00:00",
+      "last_seen": "2026-11-30T15:52:25.482949+00:00",
+      "next_check": "2026-12-01T15:52:25.482949+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-call-handler.html": {
-      "content_sha": "11ec21429156c3fc7ee7c84480c39b3b296165c5f36251d958ce556d455a4960",
+      "content_sha": "c0354373c01518672f26a312581d571ec15ea2c0282c7ff55a55a883bf53d6b2",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-call-handler-html-6d0fd8fb06",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:33.292871+00:00",
-      "last_changed": "2026-08-17T03:49:33.292871+00:00",
+      "last_changed": "2026-11-30T15:52:21.259724+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:07.353142+00:00",
-      "next_check": "2026-09-30T10:50:07.353142+00:00",
+      "last_seen": "2026-11-30T15:52:21.259724+00:00",
+      "next_check": "2026-12-01T15:52:21.259724+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-call-routing.html": {
-      "content_sha": "aea09fce6149a7e9486f9fdb93c1320c89379f40e404ab465220512a5ab80da7",
+      "content_sha": "c52e0a5fc9f38bce91bbd4324793456390518935d15c59a9b63d51e7104c2829",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-call-routing-html-f3baf09e79",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:49.437706+00:00",
-      "last_changed": "2026-08-17T03:49:49.437706+00:00",
+      "last_changed": "2026-11-30T15:52:38.129852+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:23.850082+00:00",
-      "next_check": "2026-09-30T10:50:23.850082+00:00",
+      "last_seen": "2026-11-30T15:52:38.129852+00:00",
+      "next_check": "2026-12-01T15:52:38.129852+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-alternat-extension.html": {
       "content_sha": "6a9b45ee322be1fb0ab6f9e9acbd86cd0e8e08ed29bfc777e3eb806b693994f1",
@@ -52141,56 +52141,56 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-for-call-handler-templates.html": {
-      "content_sha": "b4735506efa94aaa35e7a858672ef6ff7411f61f1a627b202d469f6493d854f8",
+      "content_sha": "ad7d4d21643df2ae3876e5ba060cb31a8363ab25a3113829c485526ae1736fca",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-call-handler-template-644c4ca342",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:24.297062+00:00",
-      "last_changed": "2026-08-17T03:49:24.297062+00:00",
+      "last_changed": "2026-11-30T15:52:12.068195+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:49:58.336102+00:00",
-      "next_check": "2026-09-30T10:49:58.336102+00:00",
+      "last_seen": "2026-11-30T15:52:12.068195+00:00",
+      "next_check": "2026-12-01T15:52:12.068195+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-for-distribution-list.html": {
-      "content_sha": "91b99a7988bb5dc03a82cc4500421526bb05c32b3b9ba92a0446112dab9310f2",
+      "content_sha": "0ae4972ade40b129718d201d9caf3be33efacfe0f2d7c6c442e220b12ac6880b",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-distribution-list-htm-4feef6ad70",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:28.032005+00:00",
-      "last_changed": "2026-08-17T03:49:28.032005+00:00",
+      "last_changed": "2026-11-30T15:52:16.407899+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:02.186117+00:00",
-      "next_check": "2026-09-30T10:50:02.186117+00:00",
+      "last_seen": "2026-11-30T15:52:16.407899+00:00",
+      "next_check": "2026-12-01T15:52:16.407899+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-for-telephony-integration.html": {
-      "content_sha": "4143ea7cb07c5c7de8da4fef72b70eca54c8828fc74704774944ca45c7ee03dd",
+      "content_sha": "95fd25522512b11906529258e9fac4140668405368704ec96c5175a8bc3c73b6",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-telephony-integration-b5126e0a2c",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:50:20.033809+00:00",
-      "last_changed": "2026-08-17T03:50:20.033809+00:00",
+      "last_changed": "2026-11-30T15:53:09.560896+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:55.009936+00:00",
-      "next_check": "2026-09-30T10:50:55.009936+00:00",
+      "last_seen": "2026-11-30T15:53:09.560896+00:00",
+      "next_check": "2026-12-01T15:53:09.560896+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-for-user-template.html": {
-      "content_sha": "df71447ccf95e928687717e27177912b6969725fa594d86024862051b2fb0522",
+      "content_sha": "6c3cc2dcc78d53e6bc4b202e68a2b6bc873bad9bfc4d261056f53f173cbc9163",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-user-template-html-5b6e01b889",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:15.475733+00:00",
-      "last_changed": "2026-08-17T03:49:15.475733+00:00",
+      "last_changed": "2026-11-30T15:52:03.081777+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:49:49.558132+00:00",
-      "next_check": "2026-09-30T10:49:49.558132+00:00",
+      "last_seen": "2026-11-30T15:52:03.081777+00:00",
+      "next_check": "2026-12-01T15:52:03.081777+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi_api_user-greetings.html": {
       "content_sha": "05621b89a7323bc2bdf0f062dad238a4357744f6f530710c8f54497ebc77f16e",
@@ -52206,95 +52206,95 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-dial-plan.html": {
-      "content_sha": "050bd205d890971e6b3a4db823ff335f4a67a744d9301dcad92a9f6909b933d7",
+      "content_sha": "80bcc59ab77f9b789e7153147aea1c91db7a2c83cd05437f7b8ea601f1d2dd68",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-dial-plan-html-7a24ca44c1",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:50:01.739146+00:00",
-      "last_changed": "2026-08-17T03:50:01.739146+00:00",
+      "last_changed": "2026-11-30T15:52:50.667095+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:36.541020+00:00",
-      "next_check": "2026-09-30T10:50:36.541020+00:00",
+      "last_seen": "2026-11-30T15:52:50.667095+00:00",
+      "next_check": "2026-12-01T15:52:50.667095+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-directory-handler-apis.html": {
-      "content_sha": "e1729a9c18e45bf53090467ee389a032fcbc701870a3a0b75411315cb7a8aa05",
+      "content_sha": "76cc066b9b78271bfcd9d3228448e0d23ef4139fcc7b4c4b666e6cae648edc3d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-directory-handler-apis-html-f509d579fc",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:41.493085+00:00",
-      "last_changed": "2026-08-17T03:49:41.493085+00:00",
+      "last_changed": "2026-11-30T15:52:29.719564+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:15.840132+00:00",
-      "next_check": "2026-09-30T10:50:15.840132+00:00",
+      "last_seen": "2026-11-30T15:52:29.719564+00:00",
+      "next_check": "2026-12-01T15:52:29.719564+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-interview-handler-api.html": {
-      "content_sha": "f9bbd46d05120ac6622daf72f12c2a02a36883db3064694f4c43f972ecc5b519",
+      "content_sha": "7f63d861da09f08b003d7d40b24830a62b02ec1682e11fbccca1a00366bd2cba",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-interview-handler-api-html-84debcd0a8",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:45.122340+00:00",
-      "last_changed": "2026-08-17T03:49:45.122340+00:00",
+      "last_changed": "2026-11-30T15:52:33.415713+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:19.467712+00:00",
-      "next_check": "2026-09-30T10:50:19.467712+00:00",
+      "last_seen": "2026-11-30T15:52:33.415713+00:00",
+      "next_check": "2026-12-01T15:52:33.415713+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-message-aging-policy-apis.html": {
-      "content_sha": "0ef183a5f2ef4c47c4ee3b9273980c852d120d7582500b7aba5ab0fc1b62f0fc",
+      "content_sha": "7d7d5fe6083fa5f0d1c203f1f554a7f0dc1b0eff08d94358f5fc58c49391558f",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-message-aging-policy-apis-html-bb1e391e50",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:53.792025+00:00",
-      "last_changed": "2026-08-17T03:49:53.792025+00:00",
+      "last_changed": "2026-11-30T15:52:42.385809+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:28.202749+00:00",
-      "next_check": "2026-09-30T10:50:28.202749+00:00",
+      "last_seen": "2026-11-30T15:52:42.385809+00:00",
+      "next_check": "2026-12-01T15:52:42.385809+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-schedules.html": {
-      "content_sha": "3cd0e90eb1e5a87cc46f775ffb0c327d8186ef4e24eff52bc9cab43e414a35dc",
+      "content_sha": "decd83413b96941a0f46e0a5830a895272f17c77020147a471c56a74e1e81426",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-schedules-html-b0a0b63e46",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:50:12.055838+00:00",
-      "last_changed": "2026-08-17T03:50:12.055838+00:00",
+      "last_changed": "2026-11-30T15:53:01.128806+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:46.644979+00:00",
-      "next_check": "2026-09-30T10:50:46.644979+00:00",
+      "last_seen": "2026-11-30T15:53:01.128806+00:00",
+      "next_check": "2026-12-01T15:53:01.128806+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-system-settings.html": {
-      "content_sha": "f206cd2890dfacc6b7586c7e6d96a3f916676956af0dfcb971767a8c064abf76",
+      "content_sha": "9d04d0db14edaa78ee8b8ff30bcfb3a81f90da452065207fcc26221a4c481c57",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-system-settings-html-27606b1e89",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:50:07.703029+00:00",
-      "last_changed": "2026-08-17T03:50:07.703029+00:00",
+      "last_changed": "2026-11-30T15:52:56.662981+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:42.176169+00:00",
-      "next_check": "2026-09-30T10:50:42.176169+00:00",
+      "last_seen": "2026-11-30T15:52:56.662981+00:00",
+      "next_check": "2026-12-01T15:52:56.662981+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-unified-messaging.html": {
-      "content_sha": "20c5f8b1845a825b9da19817719a2253a754b1744311dd3cec9a88cede317782",
+      "content_sha": "f4b34a4b4a0a9a5478a02f6da3d803dced9178b3713da3dd0a388f65c7945874",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-unified-messaging-html-66a044be57",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:57.613968+00:00",
-      "last_changed": "2026-08-17T03:49:57.613968+00:00",
+      "last_changed": "2026-11-30T15:52:46.812107+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:31.986243+00:00",
-      "next_check": "2026-09-30T10:50:31.986243+00:00",
+      "last_seen": "2026-11-30T15:52:46.812107+00:00",
+      "next_check": "2026-12-01T15:52:46.812107+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_api-overview.html": {
       "content_sha": "7122515f0dc1ccdb438123d305d379829c62b2fcbe626916ed64d17e136b5a1d",
@@ -52489,17 +52489,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-template-settings.html": {
-      "content_sha": "49e680475a7e40b106991a77cf67ff1ebd426a459d3a90271c502bd5cac0e3ad",
+      "content_sha": "3c09d3a113b26b9c46a38dabac7df37cefe6149bcc40f4f9bc19a148e4c10cb6",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-template-settings-ht-ce81ee4fbf",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:49:19.582206+00:00",
-      "last_changed": "2026-08-17T03:49:19.582206+00:00",
+      "last_changed": "2026-11-30T15:52:07.174762+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:49:53.647227+00:00",
-      "next_check": "2026-09-30T10:49:53.647227+00:00",
+      "last_seen": "2026-11-30T15:52:07.174762+00:00",
+      "next_check": "2026-12-01T15:52:07.174762+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-transfer-rule.html": {
       "content_sha": "a75f640cb93b4a1b4c40882e04694f51043e3a97574e1aa8e333a54090fd9549",
@@ -52671,17 +52671,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_smtp_configuration.html": {
-      "content_sha": "b1be707741629ba6db11203b7117b07529171b498cae54c31e9546d7a9ea5715",
+      "content_sha": "d16c67282d252b6e3328577ef37477ebbff41751f9bd8c93688215cd65969bdf",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-smtp-configuration-html-1eed122d25",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T03:50:15.576974+00:00",
-      "last_changed": "2026-08-17T03:50:15.576974+00:00",
+      "last_changed": "2026-11-30T15:53:04.769395+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T10:50:50.199448+00:00",
-      "next_check": "2026-09-30T10:50:50.199448+00:00",
+      "last_seen": "2026-11-30T15:53:04.769395+00:00",
+      "next_check": "2026-12-01T15:53:04.769395+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_user-notification-devices-api.html": {
       "content_sha": "a9c721558e890143a3b7aaaaf482a50441983aab43a7ba27ea93c46122667481",
@@ -53072,10 +53072,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cuti-api-b-cuti-api-html-a44d1fefa8",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:16:34.386407+00:00",
-      "last_seen": "2026-09-27T11:16:34.386407+00:00",
-      "next_check": "2026-09-29T11:16:34.386407+00:00",
+      "last_seen": "2026-11-30T15:53:37.838279+00:00",
+      "next_check": "2026-12-04T15:53:37.838279+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_chapter_00.html": {
       "content_sha": "9eec96f4fcccf70968879bc207d7996605404723bfb6cff03eb4e093f57b5eab",
@@ -53085,10 +53085,10 @@
       "first_seen": "2026-08-21T08:06:56.791832+00:00",
       "last_changed": "2026-09-27T11:20:55.737513+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:20:55.737513+00:00",
-      "next_check": "2026-09-28T11:20:55.737513+00:00",
+      "last_seen": "2026-11-30T15:53:42.179778+00:00",
+      "next_check": "2026-12-02T15:53:42.179778+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_chapter_01.html": {
       "content_sha": "973720f7f74a7fe420dd7cffe48d10f466974378e9f5f5b9ae0389369dcfe033",
@@ -53111,10 +53111,10 @@
       "first_seen": "2026-08-21T08:07:01.003650+00:00",
       "last_changed": "2026-09-27T11:22:33.067304+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:22:33.067304+00:00",
-      "next_check": "2026-09-28T11:22:33.067304+00:00",
+      "last_seen": "2026-11-30T15:53:46.563111+00:00",
+      "next_check": "2026-12-02T15:53:46.563111+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_chapter_0100.html": {
       "content_sha": "afd623d15578868cc99f73fb9248ab860968132e3da673ecdfdc8ce9ffec6bc6",
@@ -53124,10 +53124,10 @@
       "first_seen": "2026-08-21T08:07:09.445990+00:00",
       "last_changed": "2026-09-27T11:22:41.137934+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:22:41.137934+00:00",
-      "next_check": "2026-09-28T11:22:41.137934+00:00",
+      "last_seen": "2026-11-30T15:53:55.121818+00:00",
+      "next_check": "2026-12-02T15:53:55.121818+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_chapter_0101.html": {
       "content_sha": "ccf0411b09709989438565fc639dde64a6ed6241f0094bb80f29371b9b8bf85b",
@@ -53137,10 +53137,10 @@
       "first_seen": "2026-08-21T08:07:13.929756+00:00",
       "last_changed": "2026-09-27T11:22:45.239442+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:22:45.239442+00:00",
-      "next_check": "2026-09-28T11:22:45.239442+00:00",
+      "last_seen": "2026-11-30T15:53:59.289717+00:00",
+      "next_check": "2026-12-02T15:53:59.289717+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_chapter_011.html": {
       "content_sha": "a64cc358c6dffe5a0aec3278f2216b3d57aae07f68d6f509a76f0974d1b672e7",
@@ -53150,10 +53150,10 @@
       "first_seen": "2026-08-21T08:07:05.406011+00:00",
       "last_changed": "2026-09-27T11:22:36.940877+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:22:36.940877+00:00",
-      "next_check": "2026-09-28T11:22:36.940877+00:00",
+      "last_seen": "2026-11-30T15:53:50.515008+00:00",
+      "next_check": "2026-12-02T15:53:50.515008+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_chapter_0110.html": {
       "content_sha": "15d15ac14690fe52d456283757dca196e53c613f85f95e1e74b89bb64013001e",
@@ -53163,10 +53163,10 @@
       "first_seen": "2026-08-21T08:07:18.219510+00:00",
       "last_changed": "2026-09-27T11:22:49.683352+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:22:49.683352+00:00",
-      "next_check": "2026-09-28T11:22:49.683352+00:00",
+      "last_seen": "2026-11-30T15:54:03.296453+00:00",
+      "next_check": "2026-12-02T15:54:03.296453+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_chapter_0111.html": {
       "content_sha": "4ed274934aa95398cccd790e4b4cb25e5bea6e459d784c57ceca8e75e500b9a7",
@@ -53176,20 +53176,20 @@
       "first_seen": "2026-08-21T08:07:22.469405+00:00",
       "last_changed": "2026-09-27T11:22:53.716535+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:22:53.716535+00:00",
-      "next_check": "2026-09-28T11:22:53.716535+00:00",
+      "last_seen": "2026-11-30T15:54:07.434871+00:00",
+      "next_check": "2026-12-02T15:54:07.434871+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUTI_API/b_CUTI_API/b_CUTI_API_index.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cuti-api-b-cuti-api-b-cuti-api-index-html-4c2a6cc9ea",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:22:57.800847+00:00",
-      "last_seen": "2026-09-27T11:22:57.800847+00:00",
-      "next_check": "2026-09-29T11:22:57.800847+00:00",
+      "last_seen": "2026-11-30T15:54:11.661138+00:00",
+      "next_check": "2026-12-04T15:54:11.661138+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/compatibility/matrix/b_cucclientmtx.html": {
       "content_sha": "7027a1a5abb971fb46bb520dd5f9b747ba350086e5e42fe6948549a84c9ffc1c",
@@ -86200,34 +86200,34 @@
       "first_seen": "2026-08-16T20:51:15.339457+00:00",
       "last_changed": "2026-08-16T20:51:15.339457+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:10:21.229125+00:00",
-      "next_check": "2026-09-30T17:10:21.229125+00:00",
+      "last_seen": "2026-11-30T15:55:04.389839+00:00",
+      "next_check": "2026-12-30T15:55:04.389839+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/install/12_5_1/ipchange/cucm_b_change-ip-address-hostname-1251/cucm_b_change-ip-address-hostname-1251_chapter_00.html": {
-      "content_sha": "724ea4ff8c80fa5235cdf4eaa22dbf79b3257411614c02d8339dbb471a418d5d",
+      "content_sha": "4dadadaf69925c6bfeae85f21d9e2171a5afcb877a6074395d89c18e9455eeeb",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-install-12-5-1-ipchange-cucm-b-change-ip-address-hostname-1251-cucm-b-c-0c938f7e5c",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T01:27:35.963513+00:00",
-      "last_changed": "2026-09-28T16:41:30.992858+00:00",
+      "last_changed": "2026-11-30T15:55:09.039472+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-28T16:41:30.992858+00:00",
-      "next_check": "2026-09-29T16:41:30.992858+00:00",
+      "last_seen": "2026-11-30T15:55:09.039472+00:00",
+      "next_check": "2026-12-01T15:55:09.039472+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/install/12_5_1/ipchange/cucm_b_change-ip-address-hostname-1251/cucm_b_change-ip-address-hostname-1251_chapter_01.html": {
-      "content_sha": "3446887be77f247346f06c32918936945415810987e664039c6861bdb08cdd7c",
+      "content_sha": "f1a6eca6f7df5bf107c52e9784a0f07b81a1576dcac91381eee5beed0b925a01",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-install-12-5-1-ipchange-cucm-b-change-ip-address-hostname-1251-cucm-b-c-09e1e2deaf",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T01:27:40.308025+00:00",
-      "last_changed": "2026-09-28T16:41:35.604822+00:00",
+      "last_changed": "2026-11-30T15:55:12.897721+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-28T16:41:35.604822+00:00",
-      "next_check": "2026-09-29T16:41:35.604822+00:00",
+      "last_seen": "2026-11-30T15:55:12.897721+00:00",
+      "next_check": "2026-12-01T15:55:12.897721+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
@@ -87493,6 +87493,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/managed_services/12_5_1/cucm_b_manager-assistant-user-guide-1251.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-managed-services-12-5-1-cucm-b-manager-assistant-user-guide-1251-epub-dc14efd6a2",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:07.447838+00:00",
+      "last_seen": "2026-11-30T15:56:07.447849+00:00",
+      "next_check": "2026-12-01T15:56:07.447853+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/managed_services/12_5_1/cucm_b_manager-assistant-user-guide-1251.html": {
       "content_sha": "5d973095ad516ee3d0e24feb19beaba8e4b543d077fafe21c668a8df19a2559b",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-managed-services-12-5-1-cucm-b-manager-assistant-user-guide-1251-html-7f8a44ceaf",
@@ -87501,10 +87511,20 @@
       "first_seen": "2026-08-16T20:51:53.349358+00:00",
       "last_changed": "2026-08-16T20:51:53.349358+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:10:59.233631+00:00",
-      "next_check": "2026-09-30T17:10:59.233631+00:00",
+      "last_seen": "2026-11-30T15:56:06.505087+00:00",
+      "next_check": "2026-12-30T15:56:06.505087+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/managed_services/12_5_1/cucm_b_manager-assistant-user-guide-1251.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-managed-services-12-5-1-cucm-b-manager-assistant-user-guide-1251-mobi-954e9ac60d",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:11.983448+00:00",
+      "last_seen": "2026-11-30T15:56:11.983459+00:00",
+      "next_check": "2026-12-01T15:56:11.983462+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/managed_services/12_5_1/cucm_b_manager-assistant-user-guide-1251/cucm_b_manager-assistant-user-guide-1251_chapter_00.html": {
       "content_sha": "3c82dded7e3904148c5a8e11d6aa6cdb9671741cdb99ed4b86ab01985acbcb4b",
@@ -88227,10 +88247,10 @@
       "first_seen": "2026-08-16T23:41:19.564055+00:00",
       "last_changed": "2026-08-16T23:41:19.564055+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T16:50:20.060061+00:00",
-      "next_check": "2026-09-30T16:50:20.060061+00:00",
+      "last_seen": "2026-11-30T15:56:19.611369+00:00",
+      "next_check": "2026-12-30T15:56:19.611369+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/pcdadmin/14/cucm_b_pcd-rns_1401/cucm_b_pcd-rns_1401_chapter_00.html": {
       "content_sha": "a91f5bcc45442dfe6b1731b10441df61881bc77d7d6efe1ebdf67e8e6c308b3a",
@@ -88580,6 +88600,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_0_1/releasenotes/CUCM_BK_P73D8919_00_plm_rn_1001.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-0-1-releasenotes-cucm-bk-p73d8919-00-plm-rn-1001-epub-8a5d4e5767",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:20.160488+00:00",
+      "last_seen": "2026-11-30T15:56:20.160502+00:00",
+      "next_check": "2026-12-01T15:56:20.160506+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_0_1/releasenotes/CUCM_BK_P73D8919_00_plm_rn_1001.html": {
       "content_sha": "d75837bdd79d6dff34a02ec70a267d69506fa006e35d27462e88cf339a3ef74b",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-0-1-releasenotes-cucm-bk-p73d8919-00-plm-rn-1001-html-5644767eaf",
@@ -88592,6 +88622,18 @@
       "next_check": "2026-10-02T18:22:42.389483+00:00",
       "status": "active",
       "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_0_1/releasenotes/CUCM_BK_P73D8919_00_plm_rn_1001/CSCul25065": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-0-1-releasenotes-cucm-bk-p73d8919-00-plm-rn-1001-cscul25065-22acc4812f",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:56:27.172862+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T15:56:27.172873+00:00",
+      "next_check": "2026-12-01T15:56:27.172873+00:00",
+      "redirect_to": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_0_1/releasenotes/CUCM_BK_P73D8919_00_plm_rn_1001/CSCul25065/index.html",
+      "status": "redirect",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_0_1/releasenotes/CUCM_BK_P73D8919_00_plm_rn_1001/CUCM_BK_P73D8919_00_plm_rn_1001_chapter_00.html": {
       "content_sha": "0c4bda1c17cfd9f5a5fae657e6f4278f3bd4820a83e1b875ec91f045f74c8e4e",
@@ -88630,6 +88672,16 @@
       "last_seen": "2026-09-30T18:22:54.859973+00:00",
       "next_check": "2026-10-01T18:22:54.859973+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_0_1/userguide/CPLM_BK_U7066CD8_00_user-guide-rel-10-0-1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-0-1-userguide-cplm-bk-u7066cd8-00-user-guide-rel-10-0-1-epub-72eb7cebaa",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:28.551215+00:00",
+      "last_seen": "2026-11-30T15:56:28.551228+00:00",
+      "next_check": "2026-12-01T15:56:28.551232+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_0_1/userguide/CPLM_BK_U7066CD8_00_user-guide-rel-10-0-1.html": {
@@ -88749,6 +88801,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/releasenotes/CUCM_BK_P5EA9B41_00_plm-rn-1051su1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-releasenotes-cucm-bk-p5ea9b41-00-plm-rn-1051su1-epub-2246c72568",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:32.575790+00:00",
+      "last_seen": "2026-11-30T15:56:32.575802+00:00",
+      "next_check": "2026-12-01T15:56:32.575805+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/releasenotes/CUCM_BK_P5EA9B41_00_plm-rn-1051su1.html": {
       "content_sha": "3ccce09f5b07032e6df6127d9b3e715d6f8a256be0317a1ce4f62861e4ecd4ec",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-releasenotes-cucm-bk-p5ea9b41-00-plm-rn-1051su1-html-e48454ef04",
@@ -88838,6 +88900,16 @@
       "last_seen": "2026-09-30T18:24:01.825594+00:00",
       "next_check": "2026-10-01T18:24:01.825594+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/releasenotes/CUCM_BK_P64D2D8C_00_plm-rn-1051.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-releasenotes-cucm-bk-p64d2d8c-00-plm-rn-1051-epub-082b6c5242",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:37.005910+00:00",
+      "last_seen": "2026-11-30T15:56:37.005924+00:00",
+      "next_check": "2026-12-01T15:56:37.005929+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/releasenotes/CUCM_BK_P64D2D8C_00_plm-rn-1051.html": {
@@ -88996,6 +89068,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_U8D47ED5_00_user-guide-1051su1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-u8d47ed5-00-user-guide-1051su1-epub-b6b82f5755",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:41.470769+00:00",
+      "last_seen": "2026-11-30T15:56:41.470781+00:00",
+      "next_check": "2026-12-01T15:56:41.470784+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_U8D47ED5_00_user-guide-1051su1.html": {
       "content_sha": "4b646a1c379c8b7ba4958765218c05a31cf3c2bd5d9d64ffec19249d09168fa0",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-u8d47ed5-00-user-guide-1051su1-html-1d6a1b6767",
@@ -89098,6 +89180,28 @@
       "last_seen": "2026-09-30T18:25:28.353537+00:00",
       "next_check": "2026-10-01T18:25:28.353537+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_U8D47ED5_00_user-guide-1051su1/CPLM_BK_U8D47ED5_00_user-guide-1051su1_index.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-u8d47ed5-00-user-guide-1051su1-cplm-bk-u8d-71254f7e79",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:56:48.318394+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T15:56:48.318405+00:00",
+      "next_check": "2026-12-01T15:56:48.318405+00:00",
+      "redirect_to": "https://www.cisco.com/c/en/us/support/all-products.html",
+      "status": "redirect",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_U9B156B7_00_user-guide-rel-1052.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-u9b156b7-00-user-guide-rel-1052-epub-31b56f0d32",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:49.461116+00:00",
+      "last_seen": "2026-11-30T15:56:49.461126+00:00",
+      "next_check": "2026-12-01T15:56:49.461130+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_U9B156B7_00_user-guide-rel-1052.html": {
@@ -89204,6 +89308,28 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_U9B156B7_00_user-guide-rel-1052/CPLM_BK_U9B156B7_00_user-guide-rel-1052_index.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-u9b156b7-00-user-guide-rel-1052-cplm-bk-u9-2c98bc01c7",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:56:56.205447+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T15:56:56.205458+00:00",
+      "next_check": "2026-12-01T15:56:56.205458+00:00",
+      "redirect_to": "https://www.cisco.com/c/en/us/support/all-products.html",
+      "status": "redirect",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_UD1156AD_00_user-guide-rel-1051.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-ud1156ad-00-user-guide-rel-1051-epub-33badaae35",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:56:57.670219+00:00",
+      "last_seen": "2026-11-30T15:56:57.670233+00:00",
+      "next_check": "2026-12-01T15:56:57.670237+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_UD1156AD_00_user-guide-rel-1051.html": {
       "content_sha": "f57f694264be8d98974eb38f2f03a6c028d51b4e1335a31126fb226236679ab9",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-ud1156ad-00-user-guide-rel-1051-html-54da2341f3",
@@ -89306,6 +89432,18 @@
       "last_seen": "2026-09-30T18:28:58.933675+00:00",
       "next_check": "2026-10-01T18:28:58.933675+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_1/userguide/CPLM_BK_UD1156AD_00_user-guide-rel-1051/CPLM_BK_UD1156AD_00_user-guide-rel-1051_index.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-1-userguide-cplm-bk-ud1156ad-00-user-guide-rel-1051-cplm-bk-ud-11b8a71d70",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:57:04.553142+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T15:57:04.553153+00:00",
+      "next_check": "2026-12-01T15:57:04.553153+00:00",
+      "redirect_to": "https://www.cisco.com/c/en/us/support/all-products.html",
+      "status": "redirect",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_2SU10/cucm_b_cplm_b_release-notes-plm-1052-su10.html": {
@@ -89542,6 +89680,18 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_2_SU1/userguide/cplm_b_user-guide-1052su1/www.cisco.com/go/license": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-2-su1-userguide-cplm-b-user-guide-1052su1-www-cisco-com-go-lic-162c6411c0",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:57:08.301658+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T15:57:08.301672+00:00",
+      "next_check": "2026-12-01T15:57:08.301672+00:00",
+      "redirect_to": "https://software.cisco.com",
+      "status": "redirect",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/10_5_2_SU8/cplm_b_release-notes_1052su8.html": {
       "content_sha": "9bf3b7bc04d3cb067f249bd2a9e79d0013c99107886ead480ad85cc726e9c838",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-10-5-2-su8-cplm-b-release-notes-1052su8-html-111f1fef5d",
@@ -89670,6 +89820,16 @@
       "last_seen": "2026-09-30T18:30:57.091973+00:00",
       "next_check": "2026-10-01T18:30:57.091973+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_0_1/releasenotes/CPLM_BK_PFC9D799_00_plm-rn-1101.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-0-1-releasenotes-cplm-bk-pfc9d799-00-plm-rn-1101-epub-b32c10be88",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:57:10.408876+00:00",
+      "last_seen": "2026-11-30T15:57:10.408889+00:00",
+      "next_check": "2026-12-01T15:57:10.408894+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_0_1/releasenotes/CPLM_BK_PFC9D799_00_plm-rn-1101.html": {
@@ -91535,10 +91695,10 @@
       "first_seen": "2026-08-16T17:52:17.845207+00:00",
       "last_changed": "2026-08-16T17:52:17.845207+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T16:50:45.541607+00:00",
-      "next_check": "2026-09-30T16:50:45.541607+00:00",
+      "last_seen": "2026-11-30T15:56:02.136233+00:00",
+      "next_check": "2026-12-30T15:56:02.136233+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/rel_notes/14_0_1/cucm_b_release-notes-for-cucm-imp-14_0_1/cucm_m_about-this-release.html": {
       "content_sha": "88675763299f2cdb3b0972ec0f8fccc2de41c5d631a9dc76cff503b557a8a46a",
@@ -115853,10 +116013,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-9299a7c307",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:23:02.077986+00:00",
-      "last_seen": "2026-09-27T11:23:02.077986+00:00",
-      "next_check": "2026-09-29T11:23:02.077986+00:00",
+      "last_seen": "2026-11-30T15:54:15.711339+00:00",
+      "next_check": "2026-12-04T15:54:15.711339+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/enhanced_srst.html": {
       "content_sha": "b48c873afed8e098168e8c196e4b75fd7f972b8d7b8ecf3bf1c982a44bd0b3c2",
@@ -115885,54 +116045,54 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_appendix_a_.html": {
-      "content_sha": "8cb7997496498322abb2808ad265822afef3fc894b3ffaca47af2507da542b41",
+      "content_sha": "cece21af7995ffa4556554be1191a85e8ffaa6bfe4aa6df43ad2970da987dfb3",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-06b60d1e4f",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:43.422271+00:00",
-      "last_changed": "2026-09-27T11:24:01.186028+00:00",
+      "last_changed": "2026-11-30T15:54:55.753073+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:24:01.186028+00:00",
-      "next_check": "2026-09-28T11:24:01.186028+00:00",
+      "last_seen": "2026-11-30T15:54:55.753073+00:00",
+      "next_check": "2026-12-01T15:54:55.753073+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_appendix_b_.html": {
-      "content_sha": "3eb6b42952df57973a5005605f17c4aab2c4623f6c76dd1fcd5abe2253fcaa7a",
+      "content_sha": "cce2bf1f89a5e3b0b8ecd652033f00d84eec5505be0fef07bdd17bc12dc4abf8",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-a26fa92ec1",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:48.016626+00:00",
-      "last_changed": "2026-09-27T11:24:05.822491+00:00",
+      "last_changed": "2026-11-30T15:55:00.716859+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:24:05.822491+00:00",
-      "next_check": "2026-09-28T11:24:05.822491+00:00",
+      "last_seen": "2026-11-30T15:55:00.716859+00:00",
+      "next_check": "2026-12-01T15:55:00.716859+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_call_handling.html": {
-      "content_sha": "89ec5da9582f8b83ea2b1003fdc76d218b0a6e24528c55f3a4ee3c3146f4291e",
+      "content_sha": "b7bb7815ed8d71bd77918d00363db87fbcb2a6b1c33d1d6ca6b62b60df91c76e",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-fc0af55456",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:20.940592+00:00",
-      "last_changed": "2026-09-27T11:23:36.413254+00:00",
+      "last_changed": "2026-11-30T15:54:26.712133+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:23:36.413254+00:00",
-      "next_check": "2026-09-28T11:23:36.413254+00:00",
+      "last_seen": "2026-11-30T15:54:26.712133+00:00",
+      "next_check": "2026-12-01T15:54:26.712133+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_monitoring_and_maintaining.html": {
-      "content_sha": "de4101834a9e85839d86ad14ae198d8806e8a5aba9124200cd9c158ff1aeadd4",
+      "content_sha": "c0d7e8e85d4b37b61f8b431b5d11ff09af985af40c7270b727c0a63570c14afd",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-482b60a6bf",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:39.020154+00:00",
-      "last_changed": "2026-09-27T11:23:56.947538+00:00",
+      "last_changed": "2026-11-30T15:54:50.954877+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:23:56.947538+00:00",
-      "next_check": "2026-09-28T11:23:56.947538+00:00",
+      "last_seen": "2026-11-30T15:54:50.954877+00:00",
+      "next_check": "2026-12-01T15:54:50.954877+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
@@ -115963,15 +116123,15 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_secure_sccp_and_sip.html": {
-      "content_sha": "8affc1d253e33f691b670451e6362dcabbffd009414053512c73daf7afe27f0c",
+      "content_sha": "2e117703f30ccc530935095e60bd4784ffa5761af0f9a6416b8ce56be6249728",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-13bfd0ae1f",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:26.818433+00:00",
-      "last_changed": "2026-09-27T11:23:40.982230+00:00",
+      "last_changed": "2026-11-30T15:54:32.760431+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:23:40.982230+00:00",
-      "next_check": "2026-09-28T11:23:40.982230+00:00",
+      "last_seen": "2026-11-30T15:54:32.760431+00:00",
+      "next_check": "2026-12-01T15:54:32.760431+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
@@ -115989,15 +116149,15 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_setting_up_using_sccp.html": {
-      "content_sha": "6faa0e463f0a7d498ff7a385c1a77cabc714e275b62aae716f9c8fc7761023f5",
+      "content_sha": "64d76ea1a36519716dd586eddd475274fa446e8650f22f2b23c93ede42237699",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-03e3173ef1",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:10.988895+00:00",
-      "last_changed": "2026-09-27T11:23:27.660605+00:00",
+      "last_changed": "2026-11-30T15:54:20.756246+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:23:27.660605+00:00",
-      "next_check": "2026-09-28T11:23:27.660605+00:00",
+      "last_seen": "2026-11-30T15:54:20.756246+00:00",
+      "next_check": "2026-12-01T15:54:20.756246+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
@@ -116028,41 +116188,41 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_sip_trunking.html": {
-      "content_sha": "cf4cea13a01340bb49bfc7f376af4fd7bb85febb0087380419d7ebaf4300d48d",
+      "content_sha": "2ecca69ecc2a4391fc9266b359627f9f532c67be46301b34242c431f5214c1e1",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-a3e4a790c7",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T23:04:57.180783+00:00",
-      "last_changed": "2026-09-27T11:23:44.344542+00:00",
+      "last_changed": "2026-11-30T15:54:37.734968+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:23:44.344542+00:00",
-      "next_check": "2026-09-28T11:23:44.344542+00:00",
+      "last_seen": "2026-11-30T15:54:37.734968+00:00",
+      "next_check": "2026-12-01T15:54:37.734968+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_video_parameters.html": {
-      "content_sha": "57204c690c54b858cfe0b75f5e2643c84448a1e59e19a05b734f81a3183afd37",
+      "content_sha": "ce953e3d27e1b3288310e05199e1b5f74807f45094c98c6684b273821368354a",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-2c7018256e",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:34.959247+00:00",
-      "last_changed": "2026-09-27T11:23:52.611532+00:00",
+      "last_changed": "2026-11-30T15:54:47.140096+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:23:52.611532+00:00",
-      "next_check": "2026-09-28T11:23:52.611532+00:00",
+      "last_seen": "2026-11-30T15:54:47.140096+00:00",
+      "next_check": "2026-12-01T15:54:47.140096+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_voicemail.html": {
-      "content_sha": "93a9a3eb8f855e8c99e34e63cfb8010557d899d1f0774483852742385da4546c",
+      "content_sha": "7a138b4e546ae4c00e10c09817b4b852172c7a4992576fba9d5e1c259a4defc3",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-49821639dd",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T02:49:31.316278+00:00",
-      "last_changed": "2026-09-27T11:23:48.922643+00:00",
+      "last_changed": "2026-11-30T15:54:43.317919+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T11:23:48.922643+00:00",
-      "next_check": "2026-09-28T11:23:48.922643+00:00",
+      "last_seen": "2026-11-30T15:54:43.317919+00:00",
+      "next_check": "2026-12-01T15:54:43.317919+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
@@ -187135,5 +187295,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-30T15:49:56.783453+00:00"
+  "updated_at": "2026-11-30T15:57:10.508858+00:00"
 }

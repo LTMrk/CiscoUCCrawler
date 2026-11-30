@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-call-handler-html-6d0fd8fb06
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-call-handler.html
-retrieved_at: 2026-08-17T03:49:33.292976+00:00
+retrieved_at: 2026-11-30T15:52:21.259815+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -3875,3 +3875,7 @@ Request Body:
 
 | Note | The transfer rules are enabled with no end date by default. |
 |---|---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

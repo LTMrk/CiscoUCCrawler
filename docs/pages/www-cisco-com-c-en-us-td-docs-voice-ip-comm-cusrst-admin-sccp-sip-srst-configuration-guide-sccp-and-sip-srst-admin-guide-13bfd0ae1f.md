@@ -1,14 +1,14 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-13bfd0ae1f
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_secure_sccp_and_sip.html
-retrieved_at: 2026-09-27T11:23:40.982314+00:00
+retrieved_at: 2026-11-30T15:54:32.760532+00:00
 ---
 
 Cisco Unified SRST Administration Guide (All Versions)
 
 # Cisco Unified SRST Administration Guide (All Versions)
 
-Updated: April 25, 2026
+Updated: September 29, 2026
 
 Chapter: Configure Secure SRST for SCCP and SIP
 

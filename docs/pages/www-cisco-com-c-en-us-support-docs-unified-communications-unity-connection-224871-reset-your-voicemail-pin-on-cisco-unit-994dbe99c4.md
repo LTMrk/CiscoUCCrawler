@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unity-connection-224871-reset-your-voicemail-pin-on-cisco-unit-994dbe99c4
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/224871-reset-your-voicemail-pin-on-cisco-unity.html
-retrieved_at: 2026-08-16T18:57:06.650023+00:00
+retrieved_at: 2026-11-30T15:53:17.770836+00:00
 ---
 
 Reset Your Voicemail PIN on Cisco Unity Connection
@@ -108,6 +108,32 @@ For further information on how to configure the Credentials and PIN policies, v
 
 Initial Release
 
+### Contributed by Cisco Engineers
+
+Miguel Eduardo Castillo Torres
+
+Technical Consulting Engineer
+
+### This Document Applies to These Products
+
+- Unity Connection
+
 | Revision | Publish Date | Comments |
 |---|---|---|
 | 1.0 | 11-Sep-2025 | Initial Release |
+
+## Figuras
+
+![Cisco Unity Web Inbox Log in Screen](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/224871-reset-your-voicemail-pin-on-cisco-unity-00.png)
+
+![Cisco Unity Web Inbox Settings Tab](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/224871-reset-your-voicemail-pin-on-cisco-unity-01.png)
+
+![Cisco PCA Messaging Assistant PIN Change](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/224871-reset-your-voicemail-pin-on-cisco-unity-02.png)
+
+![Save the New PIN on the Cisco PCA](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/224871-reset-your-voicemail-pin-on-cisco-unity-03.png)
+
+![Error saving password](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/224871-reset-your-voicemail-pin-on-cisco-unity-04.png)
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

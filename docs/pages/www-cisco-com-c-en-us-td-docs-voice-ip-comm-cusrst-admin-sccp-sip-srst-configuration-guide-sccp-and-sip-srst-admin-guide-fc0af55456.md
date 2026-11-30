@@ -1,14 +1,14 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-fc0af55456
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_call_handling.html
-retrieved_at: 2026-09-27T11:23:36.413327+00:00
+retrieved_at: 2026-11-30T15:54:26.712214+00:00
 ---
 
 Cisco Unified SRST Administration Guide (All Versions)
 
 # Cisco Unified SRST Administration Guide (All Versions)
 
-Updated: April 25, 2026
+Updated: September 29, 2026
 
 Chapter: Configuring Call Handling
 
@@ -3729,6 +3729,8 @@ The enabling three-party G.711 ad hoc conferencing involves configuring the maxi
                                  conferences by the Cisco Unified SRST router. For conferencing to be available, connect minimum of two lines to one or more
                                  buttons in an IP phone. See the Configuring a Secondary Dial Tone section.
 
+Three-party G.711 ad hoc conferencing is not supported when initiated from an SCCP phone.
+
 ### SUMMARY STEPS
 
 - call-manager-fallback
@@ -4363,6 +4365,9 @@ outgoing name1 | Assigns a translation profile for incoming or outgoing call leg
 | Step 9 | exit Example: Router(config-register-pool)# exit | Exits from voice register pool configuration mode. |
 
 | Note | For verification of translation profile configuration, see Verifying Translation Profiles. |
+|---|---|
+
+| Note | Three-party G.711 ad hoc conferencing is not supported when initiated from an SCCP phone. |
 |---|---|
 
 |  | Command or Action | Purpose |

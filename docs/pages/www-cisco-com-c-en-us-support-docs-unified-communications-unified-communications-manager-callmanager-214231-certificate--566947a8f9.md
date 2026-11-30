@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-214231-certificate--566947a8f9
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214231-certificate-regeneration-process-for-cis.html
-retrieved_at: 2026-08-16T16:01:51.126596+00:00
+retrieved_at: 2026-11-30T15:55:42.219229+00:00
 ---
 
 Regenerate Certificates In Unified Communications Manager
@@ -44,13 +44,13 @@ Cisco Recommends that you have these tools installed:
 
 - Real Time Monitoring Tool (RTMT)
 
-- Information based on Cisco Unified Communications Manager (CUCM) releases 15.0+.
+- Information based on Cisco Unified Communications Manager (CUCM) releases 15.0+.
 
 The information in this document was created from the devices in a specific lab environment. All of the devices used in this document started with a cleared (default) configuration. If your network is live, ensure that you understand the potential impact of any command.
 
 ## Background Information
 
-This document describes the step-by-step procedure on how to regenerate certificates in Cisco Unified Communications Manager (CUCM) release 15.X and newer. Reference the Security Guide for your specific release.
+This document describes the step-by-step procedure on how to regenerate certificates in Cisco Unified Communications Manager (CUCM) release 15.X and newer. Reference the Security Guide for your specific release.
 
 Legacy versions that are End-Of-Life are not considered.
 
@@ -60,11 +60,11 @@ Communications Manager (CUCM) release 12.0+ when in Mixed-Mode the CTL is signed
 
 Mixed-Mode is a mode that enables enhanced security features while maintaining compatibility with legacy or non-secure endpoints.
 
-The Cisco IP Phone relies on the CTL file to know about the cluster security mode (non-secure or mixed mode). The CTL File tracks the cluster security mode by including the Unified Communications Manager certificate in the Unified Communications Manager record.  The CTL is generated only after the cluster has been placed in Moxed-Mode.
+The Cisco IP Phone relies on the CTL file to know about the cluster security mode (non-secure or mixed mode). The CTL File tracks the cluster security mode by including the Unified Communications Manager certificate in the Unified Communications Manager record. The CTL is generated only after the cluster has been placed in Moxed-Mode.
 
 The ITL File also contains the cluster security mode indication.
 
-Identity Certificate: A certificate that represents the identity of a user or device (Application/Server).  It contains the public key of the Certificate Authority (CA) that issued the certificate and includes information such as the certificate owner’s details and the certificate’s validity period.
+Identity Certificate: A certificate that represents the identity of a user or device (Application/Server). It contains the public key of the Certificate Authority (CA) that issued the certificate and includes information such as the certificate owner’s details and the certificate’s validity period.
 
 ITL Signer Comparison
 
@@ -78,15 +78,15 @@ ITL Signer Comparison
 
 - This section identifies the total number of registered end-points and how many to each node.
 
-- Monitor during endpoint reset to ensure registration prior to the regeneration of the next certificate.
+- Monitor during endpoint reset to ensure registration prior to the regeneration of the next certificate.
 
 Tip : The regeneration process of some certificates can impact endpoints. Consider an action plan after regular business hours due to the requirement to restart services and reboot phones. Verify phone registration via RTMT before, during, and after the process is highly recommended. You are only required to restart services if the services are running on the server.
 
-Warning : Endpoints that currently have an ITL mismatch (Bad ITL) can have registration issues after this process.  For devices with a bad ITL, the deletion of the ITL on the endpoint is a typical best practice solution after the regeneration process is completed, and all other phones have registered.  Please review specific phone models on how to delete ITL/CTL (Security) certificates.
+Warning : Endpoints that currently have an ITL mismatch (Bad ITL) can have registration issues after this process. For devices with a bad ITL, the deletion of the ITL on the endpoint is a typical best practice solution after the regeneration process is completed, and all other phones have registered. Please review specific phone models on how to delete ITL/CTL (Security) certificates.
 
 ### Identify Cluster Security Mode
 
-- Navigate to CM Administration: System > Enterprise Parameters > Security Parameters > Cluster Security Mode .
+- Navigate to CM Administration: System > Enterprise Parameters > Security Parameters > Cluster Security Mode .
 
 #### ITL and CTL
 
@@ -98,13 +98,13 @@ Warning : Endpoints that currently have an ITL mismatch (Bad ITL) can have regis
 
 ### Impact by the Certificate Store
 
-It is critical for successful system functionality to have all certificates updated across the CUCM cluster. If certificates are expired or invalid, they can significantly affect normal functionality of the system. The impact can differ dependent upon your system setup. A list of services for the specific certificates that are invalid or expired is shown here:
+It is critical for successful system functionality to have all certificates updated across the CUCM cluster. If certificates are expired or invalid, they can significantly affect normal functionality of the system. The impact can differ depending on your system setup. Here’s are services for the specific certificates that are invalid or expired:
 
 #### CallManager.pem/CallManager-ECDSA.pem
 
 - Encrypted/authenticated phones do not register.
 
-- Trivial File Transfer Protocol ( TFTP) is not trusted (phones do not accept signed configuration files and/or ITL files).
+- Trivial File Transfer Protocol (TFTP) is not trusted (phones do not accept signed configuration files and/or ITL files).
 
 - Phone services can be affected (Auto registration, Extension Mobility, Extension Mobility Cross-Cluster)
 
@@ -114,7 +114,7 @@ It is critical for successful system functionality to have all certificates upda
 
 #### Tomcat.pem/Tomcat-ECDSA.pem
 
-- Phones are not able to access HTTPs services hosted on the CUCM node, such as Corporate Directory..
+- Phones are not able to access HTTPs services hosted on the CUCM node, such as Corporate Directory.
 
 - CUCM can have various web issues, such as unable to access service pages from other nodes in the cluster.
 
@@ -130,7 +130,7 @@ It is critical for successful system functionality to have all certificates upda
 
 #### CAPF.pem
 
-- This certificate is used to issue LSC to the endpoints (except online and offline CAPF mode), Phone VPN, 802.1x, Phone Proxy, Application User CAPF Profiles.
+- This certificate is used to issue LSC to the endpoints (except online and offline CAPF mode), Phone VPN, 802.1x, Phone Proxy, Application User CAPF Profiles.
 
 - Beginning from Unified Communications Manager Release 11.5(1) SU1, all the LSC certificates issued by CAPF service are signed with SHA-256 algorithm.
 
@@ -152,7 +152,7 @@ TVS provides these features:
 
 - Flexibility - Addition or removal of trust certificates are automatically reflected in the system.
 
-- Security by Default  - Non-media and signal security features are part of the default installation and do not require user intervention.
+- Security by Default - Non-media and signal security features are part of the default installation and do not require user intervention.
 
 - Phone service requests and validation through certificate verification.
 
@@ -172,9 +172,9 @@ Both the CallManager and CallManager-ECDSA certificates share the common certifi
 
 Third-Party CA Signed Identity Certificate
 
-Note : Third-party can mean internal Certificate Authority (CA) or external sources like Go-Daddy, Verisign, and others.  Identity certificate is the server certificate for the specific roll (Tomcat, Call Manager, and so on). Signed certificates will have at least a Root CA who signed the Identity certificate.  In most cases an intermediate or multiples. Certificate path may look like: Root - Intermediate - Identity Certificate.
+Note : Third-party can mean internal Certificate Authority (CA) or external sources like Go-Daddy, Verisign, and others. Identity certificate is the server certificate for the specific roll (Tomcat, Call Manager, and so on). Signed certificates will have at least a Root CA who signed the Identity certificate. In most cases an intermediate or multiples. Certificate path may look like: Root - Intermediate - Identity Certificate.
 
-- Navigate to each server in your cluster (in separate tabs of your web browser unless you are creating Multi-SAN CSR) begin with the publisher, succeeded by each subscriber. Navigate to Cisco Unified OS Administration > Security > Certificate Management .
+- Navigate to each server in your cluster (in separate tabs of your web browser unless you are creating Multi-SAN CSR) begin with the publisher, succeeded by each subscriber. Navigate to Cisco Unified OS Administration > Security > Certificate Management .
 
 - Select Generate CSR .
 
@@ -208,7 +208,7 @@ Identify if third party certificates are in use:
 
 - Third-Party Signed certificates, refer to CUCM Uploading CCMAdmin Web GUI Certificates .
 
-- Select the Find Tomcat Pem .
+- Select the Find Tomcat Pem .
 
 - Once open, select Regenerate and wait until you see the Success pop-up, then close pop-up or go back and select Find/List .
 
@@ -216,13 +216,13 @@ Identify if third party certificates are in use:
 
 - In order to restart Tomcat, you need to open a CLI session for each node and execute the command utils service restart Cisco Tomcat .
 
-- If your cluster is configured for SSO, or using OAuth, you must restart SSOSP service. utils service restart Cisco SSOSP Tomcat
+- If your cluster is configured for SSO, or using OAuth, you must restart SSOSP service with utils service restart Cisco SSOSP Tomcat .
 
 5. These steps are used from the CCX environment, if applicable:
 
 - If self-signed certificate is used, upload the Tomcat certificates from all nodes of the CUCM cluster to Unified CCX Tomcat trust store.
 
-- If CA signed or private CA signed certificate is used, upload root CA certificate of CUCM to Unified CCX Tomcat trust store.
+- If CA signed or private CA signed certificate is used, upload root CA certificate of CUCM to Unified CCX Tomcat trust store.
 
 - Restart the servers as mentioned in the certificate regeneration document for CCX.
 
@@ -234,9 +234,9 @@ Additional References :
 
 ### IPSEC Certificate
 
-Note : CUCM/Instant Messaging and Presence (IM&P) before version10.X, the DRF Master Agent runs on both CUCM Publisher and IM&P Publisher. DRF Local service runs on the subscribers respectively. Versions 10.X and higher, DRF Master Agent runs on the CUCM Publisher only and DRF Local service on CUCM Subscribers and IM&P Publisher and Subscribers.
+Note : CUCM/Instant Messaging and Presence (IM&P) before version10.X, the DRF Master Agent runs on both CUCM Publisher and IM&P Publisher. DRF Local service runs on the subscribers respectively. Versions 10.X and higher, DRF Master Agent runs on the CUCM Publisher only and DRF Local service on CUCM Subscribers and IM&P Publisher and Subscribers.
 
-Note : The Disaster Recovery System uses an Secure Socket Layer (SSL) based communication between the Master Agent and the Local Agent for authentication and encryption of data between the CUCM cluster nodes. DRS makes use of the IPSec certificates for its Public/Private Key encryption. Be aware that if you delete the IPSEC truststore (hostname.pem) file from the Certificate Management page, then DRS does not work as expected. If you delete the IPSEC-trust file manually, then you must ensure that you upload the IPSEC certificate to the IPSEC trust-store. For more details, refer to the certificate management help page in the Cisco Unified Communications Manager Security Guides.
+Note : The Disaster Recovery System uses an Secure Socket Layer (SSL) based communication between the Master Agent and the Local Agent for authentication and encryption of data between the CUCM cluster nodes. DRS makes use of the IPSec certificates for its Public/Private Key encryption. Be aware that if you delete the IPSEC truststore (hostname.pem) file from the Certificate Management page, then DRS does not work as expected. If you delete the IPSEC-trust file manually, then you must ensure that you upload the IPSEC certificate to the IPSEC trust-store. For more details, refer to the certificate management help page in the Cisco Unified Communications Manager Security Guides.
 
 - Select the IPSEC PEM Certificate.
 
@@ -244,19 +244,19 @@ Note : The Disaster Recovery System uses an Secure Socket Layer (SSL) based com
 
 - Continue with subsequent Subscribers; perform the same procedure in step 1 and complete on all subscribers in your cluster.
 
-- Cisco Unified Serviceability > Tools > Control Center - Network Services
+- Cisco Unified Serviceability > Tools > Control Center - Network Services .
 
-- Select Restart on Cisco DRF Master Service .
+- Select Restart on Cisco DRF Master Service .
 
 - Once the service restart completes, select Restart on the Cisco DRF Local Service on the publisher, then continue with the subscribers and select Restart on the Cisco DRF Local.
 
-- In order to restart Tomcat, you need to open a CLI session for each node and execute the command utils service restart Cisco Tomcat .
+- To restart Tomcat, you need to open a CLI session for each node and execute the command utils service restart Cisco Tomcat .
 
 ### CAPF Certificate
 
 Note : Beginning in CUCM 14, the CAPF certificate can only be found on the Publisher.
 
-Warning : Ensure you have identified if your Cluster is in Mixed-Mode before you proceed.  Refer to section Identify Cluster Security Mode.
+Warning : Ensure you have identified if your Cluster is in Mixed-Mode before you proceed. Refer to section Identify Cluster Security Mode.
 
 - Check the section Security Parameters and verify if the Cluster Security Mode is set to 0 or 1. If the value if 0, then the cluster is in Non-Secure Mode. If it is 1, then the cluster is in mixed-mode and you need to update the CTL file after updating the certificate and prior to the restart of services.
 
@@ -278,17 +278,13 @@ Warning : Ensure you have identified if your Cluster is in Mixed-Mode before you
 
 - Begin with the publisher then continue with the subscribers, restart Cisco TFTP Service where status shows Started.
 
-- Option 1
-
-- Cisco Unified CM Administration > System > Enterprise Parameters
+- Option 1 – Cisco Unified CM Administration > System > Enterprise Parameters
 
 - This method resets ALL components in Call Manager.
 
-- Option 2
-
 - Search for Device Name begins with SEP > Next > Reset Phones > Run Immediately .
 
-The phones now reset. Monitor their actions via RTMT tool to ensure the reset was successful and that devices register back to CUCM.  Wait for the phone registration to complete before you proceed to next certificate. This process of phones registration can take some time. Be advised, devices that had bad ITLs prior to regeneration process do not register back to the cluster until it is remove.
+The phones are now reset. Monitor their actions via RTMT tool to ensure the reset was successful and that devices register back to CUCM. Wait for the phone registration to complete before you proceed to next certificate. This process of phones registration can take some time. Be advised, devices that had bad ITLs prior to the regeneration process do not register back to the cluster until ITL is removed.
 
 ### CallManager Certificate
 
@@ -296,11 +292,11 @@ The process of regenerating CallManager and CallManager-ECDSA are identical incl
 
 Warning : Ensure you have identified if your Cluster is in Mixed-Mode before you proceed. Refer to section Identify Cluster Security Mode.
 
-Warning : Do not regenerate CallManager.PEM and TVS.PEM certificates at the same time in versions 8.x-11.5, or if the ITL is signed by the Call Manager Certificate.  This causes an unrecoverable mismatch to the installed ITL on endpoints which require the removal the ITL from ALL endpoints in the cluster, or restore from DRS to begin the certificate updates again.
+Warning : Do not regenerate CallManager.PEM and TVS.PEM certificates at the same time in versions 8.x-11.5, or if the ITL is signed by the Call Manager Certificate. This causes an unrecoverable mismatch to the installed ITL on endpoints which require removal of the ITL from ALL endpoints in the cluster, or restore from DRS to begin the certificate updates again.
 
 - Check the section Security Parameters and verify if the Cluster Security Mode is set to 0 or 1. If the value if 0, then the cluster is in Non-Secure Mode. If it is 1, then the cluster is in mixed-mode and you need to update the CTL file prior to the restart of services. See Token and Tokenless links.
 
-- Select the CallManager pem Certificate .
+- Select the CallManager pem Certificate .
 
 - Once open, select Regenerate and wait until you see the Success pop-up, then close pop-up or go back and select Find/List .
 
@@ -320,25 +316,21 @@ Warning : Do not regenerate CallManager.PEM and TVS.PEM certificates at the same
 
 - In order to restart Tomcat SSOSP, you need to open a CLI session for each node and execute the command utils service restart Cisco HAProxy.
 
-- Option 1
-
-- Select Reset , then you see a pop-up with the statement "You are about to reset all devices in the system. This action cannot be undone. Continue?", select OK , and then select Reset .
+- Select Reset , then you see a pop-up with the statement "You are about to reset all devices in the system. This action cannot be undone. Continue?", select OK , then Reset .
 
 - This method resets ALL components in Call Manager.
 
-- Option 2
-
 - Search for Device Name begins with SEP > Next > Reset Phones > Run Immediately
 
-The phones now reset. Monitor their actions via RTMT tool to ensure the reset was successful and that devices register back to CUCM.  Wait for the phone registration to complete before you proceed to next certificate. This process of phones registration can take some time. Be advised, devices that had bad ITLs prior to regeneration process do not register back to the cluster until ITL is remove.
+The phones are now reset. Monitor their actions via RTMT tool to ensure the reset was successful and that devices register back to CUCM. Wait for the phone registration to complete before you proceed to next certificate. This process of phones registration can take some time. Be advised, devices that had bad ITLs prior to the regeneration process do not register back to the cluster until ITL is removed.
 
 ### TVS Certificate
 
-Warning :  Do not regenerate CallManager.PEM and TVS.PEM certificates at the same time in versions 8.x-11.5, or if the ITL is signed by the Call Manager Certificate.  This causes an unrecoverable mismatch to the installed ITL on endpoints which require the removal the ITL from ALL endpoints in the cluster, or restore from DRS to begin the certificate updates again.
+Warning : Do not regenerate CallManager.PEM and TVS.PEM certificates at the same time in versions 8.x-11.5, or if the ITL is signed by the Call Manager Certificate. This causes an unrecoverable mismatch to the installed ITL on endpoints which require removal of the ITL from ALL endpoints in the cluster, or restore from DRS to begin the certificate updates again.
 
 Note : TVS authenticates certificates on behalf of Call Manager. Regenerate this certificate last.
 
-Navigate to each server in your cluster (in separate tabs of your web browser) begin with the publisher, then each subscriber.  Navigate to Cisco Unified OS Administration > Security > Certificate Management > Find .
+Navigate to each server in your cluster (in separate tabs of your web browser) begin with the publisher, then each subscriber. Navigate to Cisco Unified OS Administration > Security > Certificate Management > Find .
 
 - Select the TVS pem Certificate.
 
@@ -350,19 +342,15 @@ Navigate to each server in your cluster (in separate tabs of your web browser)
 
 - Once the service restart completes, continue with the subscribers and restart the Cisco Trust Verification Service .
 
-- Begin with the Publishe,r then continue with the subscribers, restart Cisco TFTP Service where status shows Started.
+- Begin with the Publisher then continue with the subscribers, restart Cisco TFTP Service where status shows Started.
 
-- Option 1
-
-- Select Reset , then you see a pop-up with the statement "You are about to reset all devices in the system. This action cannot be undone. Continue?", select OK , and then select Reset .
+- Select Reset , then you see a pop-up with the statement "You are about to reset all devices in the system. This action cannot be undone. Continue?", select OK , then Reset .
 
 - This method resets ALL components in Call Manager.
 
-- Option 2
-
 - Search for Device Name begins with SEP > Next > Reset Phones > Run Immediately .
 
-The phones now reset. Monitor their actions via RTMT tool to ensure the reset was successful and that devices register back to CUCM.  Wait for the phone registration to complete before you proceed to next certificate. This process of phones registration can take some time. Be advised, devices that had bad ITLs prior to regeneration process do not register back to the cluster until ITL is remove.
+The phones are now reset. Monitor their actions via RTMT tool to ensure the reset was successful and that devices register back to CUCM. Wait for the phone registration to complete before you proceed to next certificate. This process of phones registration can take some time. Be advised, devices that had bad ITLs prior to the regeneration process do not register back to the cluster until ITL is removed.
 
 ### ITLRecovery Certificate
 
@@ -382,13 +370,9 @@ Note : The ITLRecovery Certificate is used when devices lose their trusted statu
 
 - Begin with the Publisher, then continue with the subscribers, restart Cisco TFTP Service where status shows Started.
 
-- Option 1
-
-- Select Reset , then you see a pop-up with the statement "You are about to reset all devices in the system. This action cannot be undone. Continue?", select OK , and then select Reset .
+- Select Reset , then you see a pop-up with the statement "You are about to reset all devices in the system. This action cannot be undone. Continue?", select OK , then Reset .
 
 - This method resets ALL components in Call Manager.
-
-- Option 2
 
 - Search for Device Name begins with SEP > Next > Reset Phones > Run Immediately .
 
@@ -404,13 +388,13 @@ Note : A trusted certificate is the only type of certificate that you can delete
 
 - Repeat for every Call Manager node in your cluster.
 
-- From the drop-down menu select your IMP servers one at a time and Select Stop Platform Administration Web Services and Cisco Intercluster Sync Agent .  This requirement is not needed for IMP version 12.0 and higher.
+- From the drop-down menu select your IMP servers one at a time and Select Stop Platform Administration Web Services and Cisco Intercluster Sync Agent . This requirement is not needed for IMP version 12.0 and higher.
 
-- Find the expired trust certificates. (For versions 10.X and higher you can filter by Expiration. For versions lower than 10.0, manually identify the certificates or use the RTMT alerts if received.)
+- Find the expired trust certificates. (For versions 10.X and higher you can filter by Expiration. For versions lower than 10.0, manually identify the certificates or use the RTMT alerts if received.)
 
 - The same trust certificate can appear in multiple nodes. It must be deleted individually from each node.
 
-- Select Delete . (You get a pop-up that begins with "you are about to permanently delete this certificate". )
+- Select Delete (you get a pop-up that begins with "you are about to permanently delete this certificate").
 
 - Select OK .
 
@@ -422,17 +406,19 @@ Note : A trusted certificate is the only type of certificate that you can delete
 
 - Impacts endpoints and causes restarts.
 
-- IPSEC-trust: DRF Master /DRF Local (See IPSEC Section).
+- IPSEC-trust: DRF Master/DRF Local (See IPSEC Section).
 
 - TVS (Self-Signed) does not have trust certificates.
 
-- Restart Services Previously Stopped in Step 1.
+- Restart services previously stopped in Step 1.
 
 ## Verification
 
-To list the certificates present on CUCM from the CLI, utilize the command output below:
+To list the certificates present on CUCM from the CLI, use this command output:
 
+```
 run sql select c.servername, tcs.name, dist.moniker, c.ipv4address, c.certificate from certificate as c inner join certificateservicecertificatemap as cscm on c.pkid = cscm.fkcertificate inner join typecertificateservice as tcs on cscm.tkcertificateservice = tcs.enum inner join typecertificatedistribution as dist on c.tkcertificatedistribution = dist.enum
+```
 
 ## Troubleshoot
 
@@ -484,3 +470,15 @@ Initial Release
 | 3.0 | 28-Sep-2022 | Updated |
 | 2.0 | 16-Sep-2022 | Republished. |
 | 1.0 | 03-Apr-2019 | Initial Release |
+
+## Figuras
+
+![ITL Signer Comparison](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214231-certificate-regeneration-process-for-cis-00.jpeg)
+
+![Registered Devices](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214231-certificate-regeneration-process-for-cis-01.jpeg)
+
+![Non-Secure Cluster](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214231-certificate-regeneration-process-for-cis-02.png)
+
+![Secure Cluster](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214231-certificate-regeneration-process-for-cis-03.png)
+
+![Tomcat](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214231-certificate-regeneration-process-for-cis-04.jpeg)

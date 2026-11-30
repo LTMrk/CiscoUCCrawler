@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-dial-plan-html-7a24ca44c1
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-dial-plan.html
-retrieved_at: 2026-08-17T03:50:01.739263+00:00
+retrieved_at: 2026-11-30T15:52:50.667182+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -1511,3 +1511,7 @@ Connection: keep-alive |
 | PartitionObjectId | Read Only | String (36) | Object Id of the partition. |
 | PartitionURI | Read Only | String | URI of the partition. |
 | SearchSpaceObjectId | Read Only | String (36) | Object Id of the search space |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

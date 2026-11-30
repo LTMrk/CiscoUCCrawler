@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-215437-configure-cu-4a68b2f85b
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory.html
-retrieved_at: 2026-08-16T17:57:03.897635+00:00
+retrieved_at: 2026-11-30T15:55:58.780102+00:00
 ---
 
 Configure CUCM for Secure LDAP (LDAPS)
@@ -177,3 +177,39 @@ Updated for Style Requirements, Machine Translation and Formatting. |
 | 2.0 | 02-Feb-2023 | Added image alt text.
 Updated for formatting, style requirements and machine translation. |
 | 1.0 | 23-Aug-2021 | Initial Release |
+
+## Figuras
+
+![note-icon](https://www.cisco.com/c/dam/en/us/td/i/templates/note.gif)
+
+![Verify and Install LDAPS Certificates](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-00.png)
+
+![With Successful Connection on Port 636, RootDSE Info Prints out in Right Pane](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-01.png)
+
+![Repeat Procedure for Port 3269](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-02.png)
+
+![For asuccessful Connection on Port 3269, RootDSE Info Prints out in Right Pane](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-03.png)
+
+![Root and Intermediate Certificates that are Part of LDAPS Server Certificate](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-04.png)
+
+![Navigate to CUCM Publisher](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-05.png)
+
+![Upload Internediate as tomcat-trust](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-06.png)
+
+![Configure CUCM for Secure LDAP - Restart Tomcat](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-07.png)
+
+![Navigate to CUCM Publisher and Verify that Service is Activated and Started](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-08.png)
+
+![Configure Secure LDAP Directory](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-09.png)
+
+![To Complete Configuration, Change LDAPS, Click Perform Full Sync Now](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-10.png)
+
+![Navigate to CUCM Administration, User Management, End User](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-11.png)
+
+![Configure CUCM for Secure LDAP - Self Care Portal Login](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-12.png)
+
+![Configure CUCM for Secure LDAP - Self Care Portal Dashboard](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-13.png)
+
+![Configure Secure LDAP Authentication](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-14.png)
+
+![Configure Secure Connections to AD for UC Services](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/215437-configure-cucm-for-secure-ldap-directory-15.png)

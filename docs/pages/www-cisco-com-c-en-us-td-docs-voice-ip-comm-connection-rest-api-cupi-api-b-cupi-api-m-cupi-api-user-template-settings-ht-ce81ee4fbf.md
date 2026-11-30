@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-template-settings-ht-ce81ee4fbf
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-template-settings.html
-retrieved_at: 2026-08-17T03:49:19.582312+00:00
+retrieved_at: 2026-11-30T15:52:07.174851+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -4677,3 +4677,7 @@ Content-type: application/json |
 | TemplateVideoServicesObjectId | Read | String | Objectid of Video Service Template created |
 | IsConnectorMapped | Read, Update | Boolean | Validate if the Video Service Account is
                                              					 connected to the Video service |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

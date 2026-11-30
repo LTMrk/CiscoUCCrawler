@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-200396-steps-to-tro-cf453ecb30
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati.html
-retrieved_at: 2026-08-16T16:01:59.572774+00:00
+retrieved_at: 2026-11-30T15:55:46.272222+00:00
 ---
 
 Troubleshoot CUCM Database Replication Issues
@@ -347,6 +347,20 @@ Updated Alt Text, Machine Translation, and Formatting.
 
 Initial Release
 
+### Contributed by Cisco Engineers
+
+Kaustubh Acharekar
+
+Technical Consulting Engineer
+
+Jose Pablo Villalobos Urena
+
+Software Engineering Technical Leader
+
+### This Document Applies to These Products
+
+- Unified Communications Manager (CallManager)
+
 | Value | Meaning | Description |
 |---|---|---|
 | 0 | Initialization State | Replication is in the process of setting up. A  setup failure can occur if replication is in this state for more than an hour. |
@@ -360,3 +374,45 @@ Initial Release
 | 5.0 | 03-Dec-2025 | Recertification |
 | 4.0 | 12-Nov-2024 | Updated Alt Text, Machine Translation, and Formatting. |
 | 1.0 | 13-Aug-2021 | Initial Release |
+
+## Figuras
+
+![Troubleshoot CUCM db Replication - Run the utils dbreplication runtimestate Command](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-00.png)
+
+![Troubleshoot CUCM db Replication - Replication Status Displayed in Output](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-01.png)
+
+![Troubleshoot CUCM db Replication - Select Cisco Unified Reporting Option in CUCM Publisher](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-02.png)
+
+![Troubleshoot CUCM db Replication - Select Unified CM Database Status](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-03.png)
+
+![Troubleshoot CUCM db Replication - Generate New Report Icon](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-04.png)
+
+![Unified DM Database Status](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-05.png)
+
+![alt-tag-for-image](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-06.png)
+
+![Troubleshoot CUCM db Replication - Error Icon](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-07.png)
+
+![Troubleshoot CUCM db Replication - Example of Service List Output](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-08.png)
+
+![Troubleshoot CUCM db Replication - Unified CM Hosts, Rhosts, and Sqlhosts are Equivalent on All Nodes](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-09.png)
+
+![Troubleshoot CUCM db Replication - Database Layer Remote Procedural Call (DBL RPC) Hello is Successful](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-10.png)
+
+![Troubleshoot CUCM db Replication - Network Connectivity is Successful Between the Nodes](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-11.png)
+
+![Troubleshoot CUCM db Replication - Error, intra-cluster Communication is Broken](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-12.png)
+
+![Troubleshoot CUCM db Replication - Run the utils diagnose Test Command](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-13.png)
+
+![Troubleshoot CUCM db Replication - Run the utils ntp Status Command](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-14.png)
+
+![Troubleshoot CUCM db Replication - Run the utils network Connectivity Command](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-15.png)
+
+![Troubleshoot CUCM db Replication - Run the show network cluster Command](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-16.png)
+
+![Troubleshoot CUCM db Replication - Run the utils create report database Command](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/200396-Steps-to-Troubleshoot-Database-Replicati-17.png)
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

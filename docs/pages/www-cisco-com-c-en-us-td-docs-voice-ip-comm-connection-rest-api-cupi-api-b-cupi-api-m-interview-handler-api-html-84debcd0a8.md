@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-interview-handler-api-html-84debcd0a8
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-interview-handler-api.html
-retrieved_at: 2026-08-17T03:49:45.122444+00:00
+retrieved_at: 2026-11-30T15:52:33.415800+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -1128,3 +1128,7 @@ Request Body:
 
 | https://<connectionserver>/vmrest/handlers/interviewhandlers/<interviewhandlerobjectid>/interviewquestions/<QuestionNumber>/audio. |
 |---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

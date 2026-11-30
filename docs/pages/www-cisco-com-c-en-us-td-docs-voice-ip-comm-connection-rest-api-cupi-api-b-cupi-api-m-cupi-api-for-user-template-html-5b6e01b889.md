@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-user-template-html-5b6e01b889
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-for-user-template.html
-retrieved_at: 2026-08-17T03:49:15.475832+00:00
+retrieved_at: 2026-11-30T15:52:03.081894+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -8607,3 +8607,7 @@ Connection: keep_alive |
 | SayMessageLengthAfter | Boolean | Read-Only | This flag works exactly the same as the
                                                 					 SayMessageLength flag on a user, except the conversation plays the message
                                                 					 length in the message footer. Default value: False |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

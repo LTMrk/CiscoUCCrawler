@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-telephony-integration-b5126e0a2c
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-for-telephony-integration.html
-retrieved_at: 2026-08-17T03:50:20.033912+00:00
+retrieved_at: 2026-11-30T15:53:09.560976+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -1964,3 +1964,7 @@ USkzHb9O2SAH6sofOA1sM91H+Whkpxl+/Sit7MF4+IfPE7u1shotouuFFO9lT11ouADtbjYp2Wsqzndp
 
 | Response Code: 204 |
 |---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

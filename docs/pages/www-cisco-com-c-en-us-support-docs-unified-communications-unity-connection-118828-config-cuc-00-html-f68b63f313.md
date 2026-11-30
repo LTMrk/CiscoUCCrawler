@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unity-connection-118828-config-cuc-00-html-f68b63f313
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00.html
-retrieved_at: 2026-08-16T18:51:30.926190+00:00
+retrieved_at: 2026-11-30T15:53:22.075103+00:00
 ---
 
 Configure Unity Connection for Office 365
@@ -144,3 +144,27 @@ Initial Release
 | 3.0 | 15-May-2024 | Updated Contributor List and Formatting. |
 | 2.0 | 28-Feb-2023 | Recertification |
 | 1.0 | 26-Feb-2015 | Initial Release |
+
+## Figuras
+
+![Select Office 365 from Drop-down](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-00.png)
+
+![Add New Users](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-01.png)
+
+![Create New User Account](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-02.png)
+
+![Select Active Users](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-03.png)
+
+![Select Exchange](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-04.png)
+
+![Assign Permissions](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-05.png)
+
+![Choose ApplicationImpersonation and Add Members](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-06.png)
+
+![Edit Unified Message Service](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-07.png)
+
+![Unity Connection](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-08.png)
+
+![Validate with Test Option](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-09.png)
+
+![Edit the Class of Service](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unity-connection/118828-config-cuc-00-10.png)

@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-schedules-html-b0a0b63e46
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-schedules.html
-retrieved_at: 2026-08-17T03:50:12.055943+00:00
+retrieved_at: 2026-11-30T15:53:01.128896+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -3081,3 +3081,7 @@ Connection: keep-alive |
 | ScheduleObjectId | String | Read Only | The unique identifier of the Schedule object that is a member of the schedule set |
 | ScheduleURI | String | Read Only | URI of the Schedule |
 | Exclude | Boolean | Read/Write | A flag indicating whether the schedule is to be included or excluded from the schedule set. Default value is false |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)
