@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-caller-input-html-45332bbf12
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi_api_user-caller-input.html
-retrieved_at: 2026-08-17T03:47:48.562494+00:00
+retrieved_at: 2026-11-30T15:48:37.253535+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -581,3 +581,7 @@ Request Body:
 
 | Note | For # touchtone key, symbol %23 is used in the URI. |
 |---|---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

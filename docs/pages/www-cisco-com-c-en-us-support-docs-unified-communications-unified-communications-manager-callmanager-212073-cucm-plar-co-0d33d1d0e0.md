@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-212073-cucm-plar-co-0d33d1d0e0
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example.html
-retrieved_at: 2026-08-19T00:03:30.559338+00:00
+retrieved_at: 2026-11-30T15:44:30.842373+00:00
 ---
 
 Configure CUCM Private Line Automatic Ring-down (PLAR)
@@ -147,3 +147,23 @@ Initial Release
 | 3.0 | 21-Jun-2024 | Recertification. |
 | 2.0 | 20-Nov-2023 | Updated Table of Contents, Introduction, Alt Text and Formatting. |
 | 1.0 | 14-Sep-2017 | Initial Release |
+
+## Figuras
+
+![Create a Partition for the PLAR Destination](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-00.png)
+
+![Create a New CSS](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-01.png)
+
+![Create a Translation Pattern Part 1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-02.png)
+
+![Create a Translation Pattern Part 2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-03.png)
+
+![Assign the Desired Calling Search Space for the PLAR Phone](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-04.png)
+
+![Directory Number Configuration](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-05.png)
+
+![Create a New Pattern](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-06.png)
+
+![note-icon](https://www.cisco.com/c/dam/en/us/td/i/templates/note.gif)
+
+![Assign the Rule to the SIP Phones](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/212073-CUCM-PLAR-Configuration-Example-07.png)

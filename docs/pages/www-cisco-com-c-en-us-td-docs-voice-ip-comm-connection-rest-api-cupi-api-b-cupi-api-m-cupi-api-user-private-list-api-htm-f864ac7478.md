@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-private-list-api-htm-f864ac7478
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-private-list-api.html
-retrieved_at: 2026-08-17T03:48:29.966460+00:00
+retrieved_at: 2026-11-30T15:49:19.792270+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -403,3 +403,7 @@ Connection: keep-alive |
                                                       						  entity is not addressable true: The entity
                                                       						  is addressable. Default value: true |
 | ObjectId | String(36) | Read Only | Unique identifier of private List |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

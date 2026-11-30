@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-alternat-extension-html-7d4057235d
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi-api-alternat-extension.html
-retrieved_at: 2026-08-17T03:47:40.207691+00:00
+retrieved_at: 2026-11-30T15:48:29.084386+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -594,3 +594,7 @@ This is different from the voice-recognition class of
                                                    						  recognition conversation is the default conversation for the subscriber. This is different from the voice-recognition class of
                                              						service which indicates that the subscriber is allowed to use the
                                              						voice-recognition conversation |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

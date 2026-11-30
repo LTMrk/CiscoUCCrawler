@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cuc-api-user-mailbox-api-html-beaf674171
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cuc_api_user-mailbox-api.html
-retrieved_at: 2026-08-17T03:47:56.776419+00:00
+retrieved_at: 2026-11-30T15:48:45.831782+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -367,3 +367,7 @@ Connection: keep-alive |
 | NumMessages | Integer | Read Only | The total number of new messages, read
                                           					 messages, and messages that have been marked deleted |
 | MessageAgingPolicyObjectId | String (36) | Read/Write | Object ID of a message aging policy |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

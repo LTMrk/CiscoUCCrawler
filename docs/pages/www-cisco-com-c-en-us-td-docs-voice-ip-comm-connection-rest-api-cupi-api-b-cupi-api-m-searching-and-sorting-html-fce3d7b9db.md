@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-searching-and-sorting-html-fce3d7b9db
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_searching-and-sorting.html
-retrieved_at: 2026-08-17T03:47:27.659670+00:00
+retrieved_at: 2026-11-30T15:48:16.251628+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -94,3 +94,7 @@ Note the following constraints on the allowed values in the queries and
 
 - Queries can use only two
                                  		  conditions: "is" and "startswith".
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

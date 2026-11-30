@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-user-notification-devices-api-html-17ae28d440
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_user-notification-devices-api.html
-retrieved_at: 2026-08-17T03:48:13.617266+00:00
+retrieved_at: 2026-11-30T15:49:02.512486+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -1340,3 +1340,7 @@ Connection: keep-alive |
                                              					 phone or from the Cisco Unity Connection Administration and CPCA administrative
                                              					 interfaces on the call handler/subscriber. |
 | NoGreeting | 2 | No greeting is played. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

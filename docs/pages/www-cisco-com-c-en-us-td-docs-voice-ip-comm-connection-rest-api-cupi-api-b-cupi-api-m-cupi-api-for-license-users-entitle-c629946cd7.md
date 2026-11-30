@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-license-users-entitle-c629946cd7
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi_api-for-license-users-entitlement.html
-retrieved_at: 2026-08-17T03:49:03.822617+00:00
+retrieved_at: 2026-11-30T15:49:52.737122+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -804,3 +804,7 @@ Response Code: 200 |
 | TenantId | Read Only | String | This field contains the Name of the tenant
                                                 					 to which the user belongs. This field will be populated only if the connection
                                                 					 is working in the Multi Tenancy Mode and user belongs to a Tenant. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

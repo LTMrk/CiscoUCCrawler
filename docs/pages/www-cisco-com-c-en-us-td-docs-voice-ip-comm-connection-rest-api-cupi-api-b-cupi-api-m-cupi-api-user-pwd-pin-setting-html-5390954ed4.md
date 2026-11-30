@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-pwd-pin-setting-html-5390954ed4
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-pwd-pin-setting.html
-retrieved_at: 2026-08-17T03:48:50.955757+00:00
+retrieved_at: 2026-11-30T15:49:39.513785+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -580,3 +580,7 @@ Response Body:
                                              					 generate the credentials. Possible values:(0-5) UNKNOWN: 0 HASH_MD5: 1 HASH_SHA1: 2 HASH_IMS: 3 REVERSIBLE: 4 NONE: 5 Default Value: 0 |
 | CredentialType | CredentialType | Read/Write | The type of credential such as password,
                                              					 PIN, Windows or Domino credential. 4- for PIN 3- for Password |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

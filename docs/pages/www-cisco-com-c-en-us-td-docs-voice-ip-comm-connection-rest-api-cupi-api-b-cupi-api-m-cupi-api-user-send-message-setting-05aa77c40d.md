@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-send-message-setting-05aa77c40d
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-send-message-setting.html
-retrieved_at: 2026-08-17T03:48:34.049205+00:00
+retrieved_at: 2026-11-30T15:49:23.071330+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -248,3 +248,7 @@ Connection: keep-alive |
                                              					 Message or save Message as draft on hanging. 0: Discard
                                                       						  Message 1: Send Message 2: Save Message
                                                       						  as Draft |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

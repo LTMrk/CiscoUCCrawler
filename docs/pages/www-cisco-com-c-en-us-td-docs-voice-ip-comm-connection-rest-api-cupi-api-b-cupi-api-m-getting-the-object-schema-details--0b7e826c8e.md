@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-getting-the-object-schema-details--0b7e826c8e
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_getting-the-object-schema-details.html
-retrieved_at: 2026-08-17T03:47:03.042068+00:00
+retrieved_at: 2026-11-30T15:47:51.679729+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -62,3 +62,9 @@ Then you will get a subset of user properties on each user returned in
 | Note | In the case of users the schema shows what will come back when
                                        		  fetching the full user data using a URL like this: |
 |---|---|
+
+## Figuras
+
+![Back to Top](https://www.cisco.com/etc/designs/cdc/fw/i/responsive/Default-bTop-36.svg)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

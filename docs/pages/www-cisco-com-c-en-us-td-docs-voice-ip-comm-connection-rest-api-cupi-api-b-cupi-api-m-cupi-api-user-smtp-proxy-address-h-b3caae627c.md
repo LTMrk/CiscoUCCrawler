@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-smtp-proxy-address-h-b3caae627c
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-smtp-proxy-address.html
-retrieved_at: 2026-08-17T03:48:38.260668+00:00
+retrieved_at: 2026-11-30T15:49:27.352623+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -347,3 +347,7 @@ Connection: keep-alive |
                                              					 object. |
 | ObjectGlobalUserObjectId | String(36) | Read/Write | The unique identifier of the Global User to
                                              					 which this SMTP address belongs. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

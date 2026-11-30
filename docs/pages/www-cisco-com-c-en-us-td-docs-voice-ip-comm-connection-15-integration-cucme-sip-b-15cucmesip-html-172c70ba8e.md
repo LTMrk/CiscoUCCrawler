@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-15-integration-cucme-sip-b-15cucmesip-html-172c70ba8e
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/15/integration/cucme_sip/b_15cucmesip.html
-retrieved_at: 2026-08-19T01:29:38.939380+00:00
+retrieved_at: 2026-11-30T15:47:00.352180+00:00
 ---
 
 Cisco Unified Communications Manager Express SIP Trunk Integration Guide for Cisco Unity Connection Release 15
@@ -1683,3 +1683,7 @@ However, for each additional phone system integration that you create, you must 
 | Step 3 | Select Save . |
 | Step 4 | Minimize the Cisco Unity Connection Administration window. Do not close the Cisco Unity Connection Administration window
                                     				because you use it again in a later procedure. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

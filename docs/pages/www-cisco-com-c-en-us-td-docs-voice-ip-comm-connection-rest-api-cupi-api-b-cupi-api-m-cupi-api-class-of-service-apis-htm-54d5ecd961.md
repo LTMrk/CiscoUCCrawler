@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-class-of-service-apis-htm-54d5ecd961
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-class-of-service-apis.html
-retrieved_at: 2026-08-17T03:49:08.192348+00:00
+retrieved_at: 2026-11-30T15:49:56.711117+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -1371,3 +1371,7 @@ Connection: keep-alive |
                                              					 licensing code purposes. Possible Values: false: The
                                                       						  Subscriber cannot access advanced user features. true: The
                                                       						  Subscriber can access advanced user features. Default: false |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-transfer-rule-html-d5b06206ef
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-transfer-rule.html
-retrieved_at: 2026-08-17T03:48:42.354726+00:00
+retrieved_at: 2026-11-30T15:49:31.323955+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -535,3 +535,7 @@ Connection: keep-alive |
                                              column) enabled. This combination enables the subscriber to hear the name of the caller and then decide if they want to take
                                              the call or not. Values: false: Transfer confirm disabled true: Transfer confirm enabled Default value: false |
 | TransferScreening | Boolean | Read/Write | Requires a "TransferType" of supervised (1). Normally this column is used along with "TransferConfirm" to allow the subscriber to screen calls. Values: false: Call screening disabled true: Ask and record caller name Default value: false |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

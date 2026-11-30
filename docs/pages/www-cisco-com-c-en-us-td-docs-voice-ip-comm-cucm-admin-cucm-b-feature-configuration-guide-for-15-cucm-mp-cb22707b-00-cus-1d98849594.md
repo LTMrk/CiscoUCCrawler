@@ -1,14 +1,14 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-admin-cucm-b-feature-configuration-guide-for-15-cucm-mp-cb22707b-00-cus-1d98849594
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/cucm_b_feature-configuration-guide-for-15/cucm_mp_cb22707b_00_custom-phone-rings-12-0.html
-retrieved_at: 2026-08-16T16:05:42.217866+00:00
+retrieved_at: 2026-11-30T15:44:26.160614+00:00
 ---
 
 Feature Configuration Guide for Cisco Unified Communications Manager, Release 15 and SUs
 
 # Feature Configuration Guide for Cisco Unified Communications Manager, Release 15 and SUs
 
-Updated: March 26, 2026
+Updated: October 27, 2026
 
 Chapter: Custom Phone Rings and Backgrounds
 

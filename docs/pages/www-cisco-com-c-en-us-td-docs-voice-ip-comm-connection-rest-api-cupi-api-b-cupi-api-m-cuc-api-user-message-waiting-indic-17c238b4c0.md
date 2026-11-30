@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cuc-api-user-message-waiting-indic-17c238b4c0
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cuc-api-user-message-waiting-indicators.html
-retrieved_at: 2026-08-17T03:48:09.136729+00:00
+retrieved_at: 2026-11-30T15:48:58.306027+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -495,3 +495,7 @@ Connection: keep-alive |
                                              					 user. |
 | ObjectId | String(36) | Read Only | A globally unique, system-generated
                                              					 identifier for a MWI object. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

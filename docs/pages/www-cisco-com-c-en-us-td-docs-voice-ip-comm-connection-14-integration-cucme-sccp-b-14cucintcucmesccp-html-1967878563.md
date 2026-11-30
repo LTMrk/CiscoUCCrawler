@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-14-integration-cucme-sccp-b-14cucintcucmesccp-html-1967878563
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/14/integration/cucme_sccp/b_14cucintcucmesccp.html
-retrieved_at: 2026-08-19T01:04:01.653283+00:00
+retrieved_at: 2026-11-30T15:45:50.719830+00:00
 ---
 
 Cisco Unified Communications Manager Express SCCP Integration Guide for Cisco Unity Connection Release 14
@@ -5520,3 +5520,15 @@ However, for each additional phone system integration that you create, you must 
                                     				Polling . |
 | Step 10 | Sign out of
                                  			 RTMT. |
+
+## Figuras
+
+![Figure 1. Figure 1
+                     		  Connections between a Single Cisco Unified Communications Manager Express
+                     		  Router and Unity Connection](https://www.cisco.com/c/dam/en/us/td/i/100001-200000/190001-200000/191001-192000/191859.eps/_jcr_content/renditions/191859.jpg)
+
+![Figure 2. Figure 2
+                     		  Connections between Multiple Cisco Unified Communications Manager Express
+                     		  Routers and a Single Unity Connection Server](https://www.cisco.com/c/dam/en/us/td/i/100001-200000/190001-200000/191001-192000/191860.eps/_jcr_content/renditions/191860.jpg)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

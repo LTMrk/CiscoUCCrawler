@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-phone-menu-api-html-5b86075d57
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-phone-menu-api.html
-retrieved_at: 2026-08-17T03:48:17.370672+00:00
+retrieved_at: 2026-11-30T15:49:06.096145+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -873,3 +873,7 @@ Connection: keep-alive |
                                              					 caller is routed. |
 | ExitTargetHandlerObjectId | String(36) | Read Only | The unique identifier of the specific
                                              					 object to send along to the target conversation. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-for-user-account-settings-f857a9d560
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi_api-for-user-account-settings.html
-retrieved_at: 2026-08-17T03:48:59.774399+00:00
+retrieved_at: 2026-11-30T15:49:48.388270+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -2664,3 +2664,7 @@ Content-Length: 126
 
 | HTTP/1.1 201 Created |
 |---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

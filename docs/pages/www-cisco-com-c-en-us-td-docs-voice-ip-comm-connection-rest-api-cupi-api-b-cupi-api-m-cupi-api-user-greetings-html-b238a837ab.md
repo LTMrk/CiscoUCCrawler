@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-greetings-html-b238a837ab
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m-cupi_api_user-greetings.html
-retrieved_at: 2026-08-17T03:47:52.841883+00:00
+retrieved_at: 2026-11-30T15:48:41.878200+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -476,3 +476,7 @@ Connection: keep-alive |
                                                          						  the standard greeting. 7.Holiday -
                                                          						  plays when holiday schedule is encountered unless overridden by an alternate
                                                          						  greeting. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

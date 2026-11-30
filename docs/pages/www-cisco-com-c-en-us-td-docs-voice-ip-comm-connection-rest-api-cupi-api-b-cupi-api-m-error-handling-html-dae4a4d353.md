@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-error-handling-html-dae4a4d353
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_error-handling.html
-retrieved_at: 2026-08-17T03:47:15.184087+00:00
+retrieved_at: 2026-11-30T15:48:03.658194+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -76,3 +76,7 @@ In addition to the
 | 415 Unsupported Media Type | The server is refusing the request, because the request is in a
                                        					 format not supported by the requested resource for the requested method. |
 | 500 Server Error | There is an internal web server error. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

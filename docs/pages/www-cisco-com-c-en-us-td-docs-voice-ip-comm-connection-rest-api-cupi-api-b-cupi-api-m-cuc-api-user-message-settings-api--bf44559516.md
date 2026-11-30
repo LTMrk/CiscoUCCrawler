@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cuc-api-user-message-settings-api--bf44559516
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cuc-api-user-message-settings-api.html
-retrieved_at: 2026-08-17T03:48:05.212897+00:00
+retrieved_at: 2026-11-30T15:48:54.161534+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -727,3 +727,7 @@ Request Body:
                                              					 caller is routed. |
 | Language | Integer | Read/Write | The Windows Locale ID (LCID) that
                                              					 identifies the language that Cisco Unity Connection plays for system prompts |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

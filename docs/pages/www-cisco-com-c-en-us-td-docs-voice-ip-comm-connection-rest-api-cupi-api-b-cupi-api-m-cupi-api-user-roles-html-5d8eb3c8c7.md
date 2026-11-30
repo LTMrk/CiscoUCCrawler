@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-roles-html-5d8eb3c8c7
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi-api-user-roles.html
-retrieved_at: 2026-08-17T03:48:55.036317+00:00
+retrieved_at: 2026-11-30T15:49:43.758206+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -254,3 +254,7 @@ The following is the response from the above *DELETE* request and the actual res
 | RoleName | String(64) | Read Only | The name of the role. |
 | RoleURI | String | Read Only | URI of the particular role |
 | Alias | String(64) | Read Only | The alias of the user |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

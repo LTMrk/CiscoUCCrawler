@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-12x-integration-guide-multiple-integration-b-cuc12xintmultiple-ht-77a2f2f29a
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/12x/integration/guide/multiple_integration/b_cuc12xintmultiple.html
-retrieved_at: 2026-08-19T00:45:45.982219+00:00
+retrieved_at: 2026-11-30T15:46:39.713460+00:00
 ---
 
 Multiple Phone System Integration Guide for Cisco Unity Connection Release 12.x
@@ -335,3 +335,7 @@ Any Internet Protocol (IP)
                                     				  shown for illustrative purposes only. Any use of actual IP addresses in
                                     				  illustrative content is unintentional and coincidental. © 2015 Cisco Systems, Inc.
                                     				  All rights reserved. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

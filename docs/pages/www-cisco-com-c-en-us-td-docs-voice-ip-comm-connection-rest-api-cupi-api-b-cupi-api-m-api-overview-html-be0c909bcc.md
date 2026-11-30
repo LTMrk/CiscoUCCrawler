@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-api-overview-html-be0c909bcc
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_api-overview.html
-retrieved_at: 2026-08-17T03:46:58.713943+00:00
+retrieved_at: 2026-11-30T15:47:47.615024+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -134,3 +134,7 @@ Troubleshooting (applies to all Connection APIs)
                                           		  User PIN/Web application should be provisioned on Publisher server in
                                           		  Active-Active mode. |
 |---|---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

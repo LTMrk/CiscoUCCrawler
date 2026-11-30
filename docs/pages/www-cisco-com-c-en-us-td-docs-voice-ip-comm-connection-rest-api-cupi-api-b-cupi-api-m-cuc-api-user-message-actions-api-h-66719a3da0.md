@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cuc-api-user-message-actions-api-h-66719a3da0
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cuc_api_user-message-actions-api.html
-retrieved_at: 2026-08-17T03:48:00.682452+00:00
+retrieved_at: 2026-11-30T15:48:50.047394+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -260,3 +260,7 @@ Connection: keep-alive |
                                              					 object to which this message handler belongs. |
 | VoicemailAction | Integer | Read/Write | The action to take for voicemail messages.
                                              					 Possible values are given just below the table. Default value: 1 |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

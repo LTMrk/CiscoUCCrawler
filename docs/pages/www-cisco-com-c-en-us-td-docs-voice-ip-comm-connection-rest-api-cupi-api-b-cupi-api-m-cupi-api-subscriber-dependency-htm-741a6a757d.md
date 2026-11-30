@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-subscriber-dependency-htm-741a6a757d
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi_api-subscriber-dependency.html
-retrieved_at: 2026-08-17T03:47:36.213166+00:00
+retrieved_at: 2026-11-30T15:48:24.783838+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -434,3 +434,7 @@ Where, AfterGreetingTargetHandlerObjectId is the call handler of new
                                           					 handler |
 | PCTR | 4 | The user is referenced by a personal rule
                                           					 caller |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

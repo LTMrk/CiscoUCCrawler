@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-12x-integration-guide-cucme-sip-b-12xcucmesip-html-b24c37524c
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/12x/integration/guide/cucme_sip/b_12xcucmesip.html
-retrieved_at: 2026-08-19T00:45:37.933352+00:00
+retrieved_at: 2026-11-30T15:46:27.252844+00:00
 ---
 
 Cisco Unified Communications Manager Express SIP Trunk Integration Guide for Cisco Unity Connection Release 12.x
@@ -1524,3 +1524,7 @@ However, for each
 | Step 3 | Select Save . |
 | Step 4 | Minimize the Cisco Unity Connection Administration window. Do not close the Cisco Unity Connection Administration window
                                     				because you use it again in a later procedure. |
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

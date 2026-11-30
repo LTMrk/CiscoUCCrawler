@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-getting-the-object-count-without-g-1bfaa58236
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_getting-the-object-count-without-getting-the-objects.html
-retrieved_at: 2026-08-17T03:47:23.462025+00:00
+retrieved_at: 2026-11-30T15:48:12.139734+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -55,3 +55,9 @@ The following example returns the number of users whose alias starts
 ```
 GET http://<connection-server>/vmrest/users?query=(alias%20startswith%20John)&pageNumber=0
 ```
+
+## Figuras
+
+![Back to Top](https://www.cisco.com/etc/designs/cdc/fw/i/responsive/Default-bTop-36.svg)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

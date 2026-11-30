@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-solutions-cvd-collaboration-enterprise-14-pa-14-add-html-e265f3606e
 source_url: https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Collaboration/enterprise/14/PA_14_Add.html
-retrieved_at: 2026-08-19T00:34:23.732189+00:00
+retrieved_at: 2026-11-30T15:44:42.428308+00:00
 ---
 
 Addendum: Preferred Architecture for Cisco Collaboration 14 Enterprise On-Premises Deployments
@@ -49,3 +49,7 @@ This information belongs in the following sections/subsections of the Call Contr
 ### This Document Applies to These Products
 
 - Collaboration Systems Release 14
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

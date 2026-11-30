@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-12x-integration-guide-egw-b-cuc12xintegw-html-1f48158393
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/12x/integration/guide/egw/b_cuc12xintegw.html
-retrieved_at: 2026-08-19T00:45:42.116556+00:00
+retrieved_at: 2026-11-30T15:46:52.213251+00:00
 ---
 
 QSIG/DPNSS Phone System with Cisco EGW 2200 Integration Guide for Cisco Unity Connection Release 12.x
@@ -1471,3 +1471,10 @@ Any Internet Protocol (IP)
                                  			 released when the call ended. |
 | Step 9 | Select Stop Polling . |
 | Step 10 | Sign out of RTMT. |
+
+## Figuras
+
+![Figure 1. Connections Between a QSIG/DPNSS Phone System and Unity
+                     		  Connection](https://www.cisco.com/c/dam/en/us/td/i/100001-200000/130001-140000/132001-133000/132956.ps/_jcr_content/renditions/132956.jpg)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

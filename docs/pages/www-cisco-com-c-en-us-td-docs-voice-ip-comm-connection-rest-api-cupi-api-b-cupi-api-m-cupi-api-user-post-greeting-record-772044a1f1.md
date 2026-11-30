@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-api-user-post-greeting-record-772044a1f1
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi_api-user-post-greeting-recording.html
-retrieved_at: 2026-08-17T03:48:25.599704+00:00
+retrieved_at: 2026-11-30T15:49:14.529017+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -120,3 +120,7 @@ Request Body:
 
 | https://<connection-server>/vmrest/postgreetingrecordings |
 |---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-14-quick-start-guide-b-14cucqssamlsso-html-78fc19f54a
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/14/quick_start/guide/b_14cucqssamlsso.html
-retrieved_at: 2026-08-19T01:07:35.690153+00:00
+retrieved_at: 2026-11-30T15:45:58.674918+00:00
 ---
 
 Quick Start Guide for SAML SSO Access
@@ -25,3 +25,7 @@ Book Table of Contents
 ### This Document Applies to These Products
 
 - Unity Connection Version 14
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

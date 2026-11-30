@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-12x-integration-guide-sip-csps-b-cuc12xintcsps-html-0d0e1a305f
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/12x/integration/guide/sip-csps/b_cuc12xintcsps.html
-retrieved_at: 2026-08-19T00:47:31.271841+00:00
+retrieved_at: 2026-11-30T15:46:19.128508+00:00
 ---
 
 Cisco SIP Proxy Server Integration Guide for Cisco Unity Connection Release 12.x
@@ -1855,3 +1855,10 @@ To enable call forwarding when Cisco Unity Connection is
 |---|---|
 | 12.2(2)XB4 |  |
 | 12.2(2)XB6 |  |
+
+## Figuras
+
+![Figure 1. Connections Between the Cisco SIP Proxy Server Phone System and
+                     		  Unity Connection](https://www.cisco.com/c/dam/en/us/td/i/100001-200000/130001-140000/132001-133000/132955.ps/_jcr_content/renditions/132955.jpg)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

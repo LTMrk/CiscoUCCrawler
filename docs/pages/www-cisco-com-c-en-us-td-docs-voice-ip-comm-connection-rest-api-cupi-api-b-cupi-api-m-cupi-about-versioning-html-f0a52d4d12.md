@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-cupi-about-versioning-html-f0a52d4d12
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_cupi_about_versioning.html
-retrieved_at: 2026-08-17T03:47:06.951833+00:00
+retrieved_at: 2026-11-30T15:47:55.524216+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -91,3 +91,7 @@ Response Code: 200
 
 | Response Code: 200 |
 |---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

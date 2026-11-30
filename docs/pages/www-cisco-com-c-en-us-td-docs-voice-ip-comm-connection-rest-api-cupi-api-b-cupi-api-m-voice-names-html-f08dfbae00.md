@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-cupi-api-b-cupi-api-m-voice-names-html-f08dfbae00
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUPI_API/b_CUPI-API/m_voice-names.html
-retrieved_at: 2026-08-17T03:47:31.822507+00:00
+retrieved_at: 2026-11-30T15:48:20.579333+00:00
 ---
 
 Cisco Unity Connection Provisioning Interface (CUPI) API
@@ -121,3 +121,7 @@ PUT /vmrest/users/<user object id>
 <VoiceName>temporary file name</VoiceName>
 </User>
 ```
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)
