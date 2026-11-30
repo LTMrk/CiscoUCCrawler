@@ -23659,6 +23659,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/docs/voice/digital-ccs/14072-direct-inward-dial.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-digital-ccs-14072-direct-inward-dial-mobi-057b4d9bbc",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:13:42.860886+00:00",
+      "last_seen": "2026-11-30T15:13:42.860897+00:00",
+      "next_check": "2026-12-01T15:13:42.860900+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/support/docs/voice/h323/14003-e-m-overview.html": {
       "content_sha": "d6e961f0809bf16a5ba007108162dbff96c8b1902d3e64a446edd728844fa7c8",
       "doc_id": "www-cisco-com-c-en-us-support-docs-voice-h323-14003-e-m-overview-html-d0749bfdf7",
@@ -23763,6 +23773,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/docs/voice/ip-telephony-operating-system/212430-troubleshoot-basic-paging-upgrade-error.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-ip-telephony-operating-system-212430-troubleshoot-basic-paging-upgrade-error-ep-f4f9391a97",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:13:51.002193+00:00",
+      "last_seen": "2026-11-30T15:13:51.002203+00:00",
+      "next_check": "2026-12-01T15:13:51.002205+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/support/docs/voice/ip-telephony-operating-system/212430-troubleshoot-basic-paging-upgrade-error.html": {
       "content_sha": "2aadad979b9c455b0e7789c761fbeec3a4d69bc42b18411aea3cf50c3568a272",
       "doc_id": "www-cisco-com-c-en-us-support-docs-voice-ip-telephony-operating-system-212430-troubleshoot-basic-paging-upgrade-error-ht-7c3380bc43",
@@ -23774,6 +23794,16 @@
       "last_seen": "2026-09-28T10:50:17.951756+00:00",
       "next_check": "2026-09-29T10:50:17.951756+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/ip-telephony-operating-system/212430-troubleshoot-basic-paging-upgrade-error.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-ip-telephony-operating-system-212430-troubleshoot-basic-paging-upgrade-error-mo-2ffc4a0947",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:13:54.918624+00:00",
+      "last_seen": "2026-11-30T15:13:54.918636+00:00",
+      "next_check": "2026-12-01T15:13:54.918639+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/voice/ip-telephony-voice-over-ip-voip/211306-In-Depth-Explanation-of-Cisco-IOS-and-IO.html": {
@@ -23815,6 +23845,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/support/docs/voice/session-initiation-protocol-sip/111980-cpa-00.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-session-initiation-protocol-sip-111980-cpa-00-epub-5576749975",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:13:59.060068+00:00",
+      "last_seen": "2026-11-30T15:13:59.060078+00:00",
+      "next_check": "2026-12-01T15:13:59.060080+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/support/docs/voice/session-initiation-protocol-sip/111980-cpa-00.html": {
       "content_sha": "9792474887ff566af810ec6e68683439707595fee1d47adec53cfbf6e06d1597",
       "doc_id": "www-cisco-com-c-en-us-support-docs-voice-session-initiation-protocol-sip-111980-cpa-00-html-69a5ee56c8",
@@ -23826,6 +23866,16 @@
       "last_seen": "2026-09-28T10:50:21.946313+00:00",
       "next_check": "2026-09-29T10:50:21.946313+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/session-initiation-protocol-sip/111980-cpa-00.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-session-initiation-protocol-sip-111980-cpa-00-mobi-294387d3a5",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:14:03.389946+00:00",
+      "last_seen": "2026-11-30T15:14:03.389956+00:00",
+      "next_check": "2026-12-01T15:14:03.389959+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/voice/session-initiation-protocol-sip/116086-configure-cube-cucm-sip-00.html": {
@@ -23854,6 +23904,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/support/docs/voice/session-initiation-protocol-sip/222316-troubleshoot-cube-via-collaboration-solu.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-session-initiation-protocol-sip-222316-troubleshoot-cube-via-collaboration-solu-42ef7c10a2",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:14:07.743384+00:00",
+      "last_seen": "2026-11-30T15:14:07.743395+00:00",
+      "next_check": "2026-12-01T15:14:07.743402+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/support/docs/voice/session-initiation-protocol-sip/222316-troubleshoot-cube-via-collaboration-solu.html": {
       "content_sha": "7fc125df1d26c8608c885e6b8a01d6067ef84fba5072f4344f5d3306b42da505",
       "doc_id": "www-cisco-com-c-en-us-support-docs-voice-session-initiation-protocol-sip-222316-troubleshoot-cube-via-collaboration-solu-3fc659d30a",
@@ -23865,6 +23925,16 @@
       "last_seen": "2026-09-28T10:50:30.645792+00:00",
       "next_check": "2026-09-29T10:50:30.645792+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/session-initiation-protocol-sip/222316-troubleshoot-cube-via-collaboration-solu.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-session-initiation-protocol-sip-222316-troubleshoot-cube-via-collaboration-solu-7f974f1d3f",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:14:11.829118+00:00",
+      "last_seen": "2026-11-30T15:14:11.829131+00:00",
+      "next_check": "2026-12-01T15:14:11.829135+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/voice/skinny-call-control-protocol-sccp/118646-technote-sccp-00.html": {
@@ -23880,6 +23950,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/docs/voice/skinny-call-control-protocol-sccp/211575-CUCM-Auto-Configuration-for-SCCP-Gateway.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-skinny-call-control-protocol-sccp-211575-cucm-auto-configuration-for-sccp-gatew-0a2cde0672",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:14:16.332419+00:00",
+      "last_seen": "2026-11-30T15:14:16.332430+00:00",
+      "next_check": "2026-12-01T15:14:16.332434+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/support/docs/voice/skinny-call-control-protocol-sccp/211575-CUCM-Auto-Configuration-for-SCCP-Gateway.html": {
       "content_sha": "d24298254cef56cb41e56cca41ceb3d91111c44d4e4dd63bc8a359f2ce5f3dd3",
       "doc_id": "www-cisco-com-c-en-us-support-docs-voice-skinny-call-control-protocol-sccp-211575-cucm-auto-configuration-for-sccp-gatew-c59c1c9f37",
@@ -23891,6 +23971,16 @@
       "last_seen": "2026-09-28T10:50:38.456092+00:00",
       "next_check": "2026-09-29T10:50:38.456092+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/skinny-call-control-protocol-sccp/211575-CUCM-Auto-Configuration-for-SCCP-Gateway.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-skinny-call-control-protocol-sccp-211575-cucm-auto-configuration-for-sccp-gatew-64ef4e397e",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:14:20.457304+00:00",
+      "last_seen": "2026-11-30T15:14:20.457313+00:00",
+      "next_check": "2026-12-01T15:14:20.457316+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/voice/voice-quality/18902-jitter-packet-voice.html": {
@@ -25002,6 +25092,16 @@
       "first_seen": "2026-11-23T14:38:02.340514+00:00",
       "last_seen": "2026-11-23T14:38:02.340514+00:00",
       "next_check": "2026-11-25T14:38:02.340514+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/support/unified-communications/unified-border-element/products-command-reference-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-unified-communications-unified-border-element-products-command-reference-list-html-6a15d49b10",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T15:13:49.794605+00:00",
+      "last_seen": "2026-11-30T15:13:49.794605+00:00",
+      "next_check": "2026-12-02T15:13:49.794605+00:00",
       "status": "discovery",
       "unchanged_runs": 1
     },
@@ -185663,5 +185763,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-30T15:11:54.867077+00:00"
+  "updated_at": "2026-11-30T15:14:20.515543+00:00"
 }
