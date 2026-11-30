@@ -1,11 +1,14 @@
 {
-  "run_at": "2026-11-23T14:50:52.008928+00:00",
+  "run_at": "2026-11-30T15:11:55.036313+00:00",
   "modo": "incremental",
   "added": [],
   "modified": [],
   "removed": [],
   "blocked": [],
-  "unchanged_count": 0,
-  "redirected": [],
-  "semillas_encoladas": 0
+  "unchanged_count": 1,
+  "redirected": [
+    "https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/products-programming-reference-guides-list.html -> https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/series.html",
+    "https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/products-installation-and-configuration-guides-list.html -> https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/series.html"
+  ],
+  "semillas_encoladas": 4
 }

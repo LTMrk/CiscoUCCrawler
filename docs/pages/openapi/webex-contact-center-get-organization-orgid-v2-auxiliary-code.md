@@ -10,7 +10,7 @@ tags: Auxiliary Code
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.077806+00:00
+retrieved_at: 2026-11-30T15:10:46.823371+00:00
 ---
 
 # GET /organization/{orgid}/v2/auxiliary-code

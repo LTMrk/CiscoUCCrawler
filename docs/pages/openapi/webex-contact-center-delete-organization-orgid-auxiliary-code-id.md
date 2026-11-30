@@ -10,7 +10,7 @@ tags: Auxiliary Code
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.077223+00:00
+retrieved_at: 2026-11-30T15:10:46.822827+00:00
 ---
 
 # DELETE /organization/{orgid}/auxiliary-code/{id}

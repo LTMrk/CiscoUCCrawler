@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: true
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.087254+00:00
+retrieved_at: 2026-11-30T15:10:46.833617+00:00
 ---
 
 # GET /organization/{orgid}/contact-service-queue
@@ -36,6 +36,7 @@ Retrieve a list of Contact Service Queues in a given organization.
 - `page` [query] (integer): Defines the number of displayed page. The page number starts from 0. Por defecto: 0.
 - `pageSize` [query] (integer): Defines the number of items to be displayed on a page. If the number specified is more than allowed max page size, the API will automatically adjust the page size to the max page size. Por defecto: 100.
 - `singleObjectResponse` [query] (boolean): Specify whether to include array fields in the response. This query parameter should be used only when the response contains a single record. It is not supported for responses with multiple objects and throws an exception. Por defecto: False.
+- `includeBusinessHoursName` [query] (boolean): If includeBusinessHoursName is set to true, the API will return businessHoursName in the response when it is requested in attributes, and filtering, searching, and sorting on businessHoursName will also be enabled where applicable. Por defecto: False.
 
 ## Ejemplo de invocación
 ```bash
@@ -53,9 +54,11 @@ curl -X GET '/organization/<orgid>/contact-service-queue' \
   - `description` (string): (Optional) A short description of the queue.
   - `queueType` (string): This can be the following  INBOUND  OUTBOUND Valores: INBOUND, OUTBOUND.
   - `checkAgentAvailability` (boolean): This setting specifies whether the system can exclude teams with no logged in agents for the relevant routing strategies. It does not support Social Channel Type.
-  - `channelType` (string): Setting to indicate the channel type. Use uppercase. Supported channel types are:    TELEPHONY, EMAIL, SOCIAL_CHANNEL, and CHAT.   For TELEPHONY channelType, the following fields are mandatory - recordingPermitted, ivrRequeueUrl, recordingAllCallsPermitted, monitoringPermitted, parkingPermitted, pauseRecordingPermitted, controlFlowScriptUrl, defaultMusicInQueueMediaFileId. Valores: TELEPHONY, EMAIL, FAX, CHAT, VIDEO, OTHERS, SOCIAL_CHANNEL, WORK_ITEM, CUSTOM_MESSAGING.
+  - `channelType` (string): Setting to indicate the channel type. Use uppercase. Supported channel types are:    TELEPHONY, EMAIL, SOCIAL_CHANNEL, CHAT, and WORK_ITEM.   For TELEPHONY channelType, the following fields are mandatory - recordingPermitted, ivrRequeueUrl, recordingAllCallsPermitted, monitoringPermitted, parkingPermitted, pauseRecordingPermitted, controlFlowScriptUrl, defaultMusicInQueueMediaFileId. Valores: TELEPHONY, EMAIL, FAX, CHAT, VIDEO, OTHERS, SOCIAL_CHANNEL, WORK_ITEM, CUSTOM_MESSAGING.
   - `socialChannelType` (string): This can be the following  MESSAGEBIRD  MESSENGER Valores: MESSAGEBIRD, MESSENGER, WHATSAPP, APPLE_BUSINESS_CHAT, GOOGLE_BUSINESS_MESSAGES.
   - `serviceLevelThreshold` (integer/int32): The time in seconds that a customer request can be in a queue before the system flags it as outside the service level. It does not support Social Channel Type.
+  - `businessHoursId` (string): (Optional) Identifier of the business hours configuration assigned to this queue. Long. max: 255.
+  - `businessHoursName` (string) (solo lectura): Business Hours name
   - `maxActiveContacts` (integer/int32): The maximum number of simultaneous contacts allowed for this queue. It does not support Social Channel Type.
   - `maxTimeInQueue` (integer/int32): The time in seconds after which the system distributes the queued customer request to the overflow number that you provision for this queue.
   - `defaultMusicInQueueMediaFileId` (string): Identifies the default audio file which will be played for calls when they arrive or are waiting in queue.  This setting is available only for the Telephony channel type.
@@ -66,6 +69,7 @@ curl -X GET '/organization/<orgid>/contact-service-queue' \
   - `parkingPermitted` (boolean): Indicates whether or not parking is permitted.  This setting is available only for the Telephony channel type.
   - `recordingPermitted` (boolean): Indicates whether or not recording is permitted.  This setting is available only for the Telephony channel type.
   - `recordingAllCallsPermitted` (boolean): Indicates whether or not recording all calls is permitted.  This setting is available only for the Telephony channel type.
+  - `recordingMode` (string): Controls whether a telephony queue records audio only, audio with screen recording, or disables recording mode. Supported values are AUDIO_ONLY, AUDIO_AND_SCREEN, and DISABLED. This setting is available only for the Telephony channel type. Valores: AUDIO_ONLY, AUDIO_AND_SCREEN, DISABLED.
   - `pauseRecordingPermitted` (boolean): Indicates whether or not pausing the recording is permitted.  This setting is available only for the Telephony channel type.
   - `recordingPauseDuration` (integer/int32): The duration in seconds of pause in recording.  This setting is available only for the Telephony channel type.
   - `controlFlowScriptUrl` (string): The URL for the queue or the default control script of the queue. If you do not use the routing strategy module to configure the control script, the system automatically populates the URL. This setting is available only for the Telephony channel type.
@@ -100,49 +104,49 @@ curl -X GET '/organization/<orgid>/contact-service-queue' \
       - `days` (integer/int32): Number of days for pause timeout. Channel-specific maximum is enforced at the service layer based on configured limits.
       - `hours` (integer/int32): Number of hours for pause timeout (0-23)
       - `minutes` (integer/int32): Number of minutes for pause timeout (0-59)
-  - `createdTime` (integer/int64): This is the created time of the entity.
-  - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
+  - `agents` (array): The list of agents for AgentBased queue
+    - `id` (string) (**requerido**): Id of an agent in WxCC
 
 ### Ejemplo — respuesta 200
 ```json
 [
   {
-    "recordingPermitted": true,
     "ivrRequeueUrl": "https://www.youtube.com",
     "agentsLastUpdatedByUserEmailPrefix": "string",
-    "personalizedAIRouting": "string",
-    "timezone": "America/New_York",
     "socialChannelType": "MESSENGER",
     "controlFlowScriptUrl": "https://flow-control.produs1.ciscoccservice.com/31f1c57f-4fa1-417b-b5c5-6feb6abea062/royal-enfield",
-    "description": "Queue created by system",
-    "monitoringPermitted": true,
     "vendorId": "AB123CSDR",
-    "queueLevelRealTimeTranscriptionsInclusion": "INCLUDED",
     "channelType": "TELEPHONY",
-    "queueRoutingType": "TEAM_BASED",
-    "recordingAllCallsPermitted": true,
     "organizationId": "f53c8b54-46ca-43f6-ba05-08426a46e23d",
-    "recordingPauseDuration": 2,
     "systemDefault": false,
-    "defaultMusicInQueueMediaFileId": "defaultmusic_on_hold.wav",
     "queueLevelPredictedWaitTimeInclusion": "INCLUDED",
     "queueLevelAutoCsatInclusion": "INCLUDED",
     "serviceLevelThreshold": 0,
-    "routingType": "SKILLS_BASED",
     "skillBasedRoutingType": "BEST_AVAILABLE_AGENT",
-    "pauseAndResume": "string",
     "createdTime": 123456789,
-    "lastUpdatedTime": 123456789,
     "id": "93912f11-6017-404b-bf14-5331890b1797",
-    "maxTimeInQueue": 2,
     "xspVersion": "xsp-24.0",
-    "maxActiveContacts": 5,
-    "pauseRecordingPermitted": true,
+    "businessHoursId": "de305d54-75b4-431b-adb2-eb6b9e546014",
     "checkAgentAvailability": true,
     "outdialCampaignEnabled": true,
-    "assistantSkill": "string",
     "parkingPermitted": true,
-    "agentsLastUpdatedByUser
+    "businessHoursName": "Default Business Hours",
+    "active": true,
+    "version": 1,
+    "recordingMode": "AUDIO_ONLY",
+    "queueLevelSummariesInclusion": "INCLUDED",
+    "agentsLastUpdatedTime": 1742553000000,
+    "wrapUpSummariesTemplateId": "5761e68d-3b2f-4bd9-bc47-4ee99b94d1b7",
+    "name": "Queue-1",
+    "queueType": "INBOUND",
+    "subscriptionId": "04d0bdf6-6d6a-4aae-8a8a-71c9152e6478",
+    "manuallyAssignable": false,
+    "recordingPermitted": true,
+    "personalizedAIRouting": {
+      "aiRoutingMode": "NONE"
+    },
+    "timezone": "America/New_York",
+    "description": "Queue created by syst
   ... (truncado)
 ```
 

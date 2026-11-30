@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.095834+00:00
+retrieved_at: 2026-11-30T15:10:46.841591+00:00
 ---
 
 # POST /organization/{orgid}/v2/contact-service-queue/fetch-by-grouped-assistant-skill
@@ -48,6 +48,20 @@ curl -X POST '/organization/<orgid>/v2/contact-service-queue/fetch-by-grouped-as
   - `assistantSkillId` (string): ID of Assistant Skill in AI Studio
   - `associatedQueueCount` (integer/int64): Number of queues mapped to this Assistant Skill ID
   - `lastAssistantSkillUpdatedTime` (integer/int64): Last updated time Assistant Skill mapping i.e. timestamp corresponding to most recently added queue mapping
+
+### Ejemplo — respuesta 200
+```json
+{
+  "meta": {},
+  "data": [
+    {
+      "assistantSkillId": "af9eecc5-0472-4549-9a83-2afdae0d4ba0",
+      "associatedQueueCount": 1,
+      "lastAssistantSkillUpdatedTime": 1617536244000
+    }
+  ]
+}
+```
 
 ## Respuestas de error
 - **400**: The request was invalid and cannot be served. An accompanying error message will explain further

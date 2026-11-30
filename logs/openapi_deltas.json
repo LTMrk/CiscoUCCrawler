@@ -1,7 +1,16 @@
 {
-  "run_at": "2026-11-23T14:49:50.778984+00:00",
-  "added": [],
-  "removed": [],
-  "deprecated": [],
-  "specs_cambiados": []
+  "run_at": "2026-11-30T15:10:47.016236+00:00",
+  "added": [
+    "Webex Contact Center: PATCH /organization/{orgid}/entry-point/{id}"
+  ],
+  "removed": [
+    "Webex Contact Center: GET /organization/{orgid}/entry-point/bulk-export",
+    "Webex Contact Center: GET /organization/{orgid}/multimedia-profile/bulk-export"
+  ],
+  "deprecated": [
+    "Webex Contact Center: GET /organization/{orgid}/multimedia-profile"
+  ],
+  "specs_cambiados": [
+    "webex-contact-center.json"
+  ]
 }

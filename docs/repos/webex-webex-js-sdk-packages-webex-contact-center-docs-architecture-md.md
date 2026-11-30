@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/co
 repo: webex/webex-js-sdk
 ruta: packages/@webex/contact-center/docs/architecture.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:20.582803+00:00
+retrieved_at: 2026-11-30T15:10:48.168715+00:00
 ---
 
 # webex-js-sdk — packages/@webex/contact-center/docs/architecture.md
@@ -189,7 +189,7 @@ the owning module specification linked in the Owner column.
 | `wxcc-api-gateway` — Contact Center REST API through `webex.request` service `wcc-api-gateway` | HTTP, external | Contact Center backend | Services, Config, data services | Owned by the backend; the package owns no route | Webex Contact Center API gateway (external) |
 | `wxcc-websocket-notifications` — Contact Center notification WebSocket, primary and RTD | Event, external | Contact Center backend | Core, ContactCenter, TaskManager | Owned by the backend; names mirrored in `CC_EVENTS` | Webex Contact Center notification WebSocket (external) |
 | `webex-core-plugin-runtime` — `registerPlugin`, `WebexPlugin`, `webex.request`, READY | SDK, external | `@webex/webex-core` | `src/index.ts`, `src/cc.ts` | Workspace version | @webex/webex-core workspace package (external) |
-| `webex-calling-sdk` — calling client, line, call objects | SDK, external | `@webex/calling` | WebCallingService, WebRTC tasks | Workspace version | @webex/calling workspace package (external) |
+| `webex-calling-sdk` — microphone capture, calling client with optional `localAudioStream`, line, call objects | SDK, external | `@webex/calling` | WebCallingService, WebRTC tasks | Workspace version | @webex/calling workspace package (external) |
 | `webex-internal-mercury` — Mercury event stream | SDK, external | `@webex/internal-plugin-mercury` | Better Together (wxApp) telephony synchronisation | Workspace version | @webex/internal-plugin-mercury workspace package (external) |
 | `webex-internal-metrics` — internal metrics submission | SDK, external | `@webex/internal-plugin-metrics` | MetricsManager | Workspace version | @webex/internal-plugin-metrics workspace package (external) |
 | `webex-internal-support` — log upload | SDK, external | `@webex/internal-plugin-support` | `uploadLogs` | Workspace version | @webex/internal-plugin-support workspace package (external) |

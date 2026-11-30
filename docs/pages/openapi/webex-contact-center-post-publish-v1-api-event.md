@@ -10,7 +10,7 @@ tags: Journey - Data Ingestion API
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.206854+00:00
+retrieved_at: 2026-11-30T15:10:46.991580+00:00
 ---
 
 # POST /publish/v1/api/event

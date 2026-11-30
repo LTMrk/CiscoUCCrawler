@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/in
 repo: webex/webex-js-sdk
 ruta: packages/@webex/internal-plugin-metrics/src/call-diagnostic/docs/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-10-12T11:51:28.747258+00:00
+retrieved_at: 2026-11-30T15:10:48.585389+00:00
 ---
 
 # webex-js-sdk — packages/@webex/internal-plugin-metrics/src/call-diagnostic/docs/README.md
@@ -207,6 +207,9 @@ time metrics are differences between pairs of timestamps, clamped, and are attac
 events during batch preparation rather than at build time. Locus sync latencies are a separate,
 record-per-sync lifecycle keyed by meeting, dataset and tracking identifier, with skew rejection, a
 pending TTL and a per-dataset cap.
+
+The next diagnostic log includes the full `latencies` snapshot after the timestamp map changes.
+An empty snapshot marks a clear. Each diagnostic log still includes its prepared event.
 
 **The batcher** (`src/call-diagnostic/call-diagnostic-metrics-batcher.ts`) inherits queueing and
 backoff from `src/batcher.js`, runs the shared preparation step, stamps the send time on each item and

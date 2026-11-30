@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.094645+00:00
+retrieved_at: 2026-11-30T15:10:46.840398+00:00
 ---
 
 # GET /organization/{orgid}/v2/contact-service-queue/by-user-id/{userid}/agent-based-queues
@@ -27,10 +27,11 @@ Retrieve a list of agent-based Contact Service Queues by user ID in a given orga
 
 ## Parámetros
 - `orgid` [path] (string) (**requerido**): Organization ID to be used for this operation. The specified security token must have permission to interact with the organization.
-- `userid` [path] (string) (**requerido**):
+- `userid` [path] (string) (**requerido**): ID of the user whose Contact Service Queues are being retrieved.
 - `search` [query] (string): Filter data based on the search keyword.Supported search columns(firstName, lastName, email)  The examples below show some search queries - "Cisco" - field=="firstName";value=="Cisco" - fields=in=("firstName","lastName");value=="Cisco"
 - `page` [query] (integer): Defines the number of displayed page. The page number starts from 0. Por defecto: 0.
 - `pageSize` [query] (integer): Defines the number of items to be displayed on a page. If the number specified is more than allowed max page size, the API will automatically adjust the page size to the max page size. Por defecto: 100.
+- `includeBusinessHoursName` [query] (boolean): If includeBusinessHoursName is set to true, the API will return businessHoursName in the response when it is requested in attributes, and filtering, searching, and sorting on businessHoursName will also be enabled where applicable. Por defecto: False.
 
 ## Ejemplo de invocación
 ```bash
@@ -49,6 +50,20 @@ curl -X GET '/organization/<orgid>/v2/contact-service-queue/by-user-id/<userid>/
   - `routingPattern` (string): Routing pattern through which the agent is associated with this queue. Typical values: `TEAM_BASED`, `AGENT_BASED`, `SKILLS_BASED`.
   - `createdTime` (integer/int64): This is the created time of the entity.
   - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
+
+### Ejemplo — respuesta 200
+```json
+{
+  "meta": {},
+  "data": [
+    {
+      "id": "26e2df70-0f77-41b8-8e8f-1d76e92c9638",
+      "name": "SupportQueue",
+      "routingPattern": "TEAM_BASED"
+    }
+  ]
+}
+```
 
 ## Respuestas de error
 - **401**: Unauthorized Operation

@@ -10,7 +10,7 @@ tags: AI Feature
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.040095+00:00
+retrieved_at: 2026-11-30T15:10:46.788012+00:00
 ---
 
 # POST /organization/{orgid}/ai-feature/auto-csat/question

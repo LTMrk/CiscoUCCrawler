@@ -10,7 +10,7 @@ tags: Agent Personal Greeting Files
 deprecated: true
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.066210+00:00
+retrieved_at: 2026-11-30T15:10:46.812666+00:00
 ---
 
 # PATCH /organization/{orgid}/agent-personal-greeting/{id}

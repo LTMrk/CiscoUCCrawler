@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.089716+00:00
+retrieved_at: 2026-11-30T15:10:46.835832+00:00
 ---
 
 # POST /organization/{orgid}/contact-service-queue/fetch-by-dynamic-skills-and-skillProfile
@@ -71,6 +71,20 @@ curl -X POST '/organization/<orgid>/contact-service-queue/fetch-by-dynamic-skill
   - `name` (string): Display name of the contact service queue.
   - `createdTime` (integer/int64): This is the created time of the entity.
   - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
+
+### Ejemplo — respuesta 200
+```json
+{
+  "meta": {},
+  "data": [
+    {
+      "id": "26e2df70-0f77-41b8-8e8f-1d76e92c9638",
+      "name": "SupportQueue",
+      "channelType": "TELEPHONY"
+    }
+  ]
+}
+```
 
 ## Respuestas de error
 - **400**: The request was invalid and cannot be served. An accompanying error message will explain further

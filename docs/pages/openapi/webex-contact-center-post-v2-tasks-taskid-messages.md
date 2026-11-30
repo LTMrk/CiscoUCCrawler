@@ -10,7 +10,7 @@ tags: Tasks
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.193541+00:00
+retrieved_at: 2026-11-30T15:10:46.978537+00:00
 ---
 
 # POST /v2/tasks/{taskId}/messages
@@ -23,43 +23,44 @@ retrieved_at: 2026-11-16T12:36:51.193541+00:00
 Append Task Message
 
 ## Descripción
-This feature is currently in Beta. Contact your Cisco team if you want access to this feature.
-
-Appends an inbound message to an existing `workItem` or `customMessaging` task. Use this API after the initial task has been created through Create Task. Requires `cjp:task_write` OAuth scope. For partner-initiated inbound message appends, the `cjp:task_write` scope must be present in the partner application's access token.
+Appends an inbound Custom Messaging message or updates Work Item metadata for an existing task. Use this API after the initial task has been created through Create Task. Inbound message appends require an access token from a Service App authorized for the customer organization. The token must include the `cjp:task_write` OAuth scope.
 
 On success, returns a `202` response containing the append event identifier as `data.id`. Partners can use this identifier to correlate subsequent webhook delivery for the appended message.
 
 ## Parámetros
-- `Authorization` [header] (string) (**requerido**): Bearer token used to authorize the request.
 - `taskId` [path] (string/uuid) (**requerido**): UUID of the existing task to which the message will be appended.
 
 ## Cuerpo de la petición (application/json)
 - (uno de:)
-  - `mediaType` (string) (**requerido**): Media type for this request. Must be `workItem`. Valores: workItem.
-  - `channelParams` (object) (**requerido**): Work item channel parameters.
-    - `type` (string) (**requerido**): Must be `work-item-form` for work item channel parameters. Valores: work-item-form.
+  - `channelProperties` (object) (**requerido**): Channel properties for a Work Item metadata update.
+    - `channelType` (string) (**requerido**): Channel type for this request. Must be `workItem`. Valores: workItem.
+    - `channel` (string) (**requerido**): Identifier of the configured workItem channel in the organization. Required for `workItem` requests.
     - `message` (object) (**requerido**): Work item message payload.
-      - `aliasId` (string) (**requerido**): Identifier of the work item message.
-      - `workItemData` (object) (**requerido**): Structured key-value payload for the work item form. Maximum 50 entries; keys up to 100 UTF-8 bytes, values up to 1024 UTF-8 bytes.
-      - `timestamp` (integer/int64) (**requerido**): Unix epoch timestamp in milliseconds representing when the work item was originated.
-  - `mediaType` (string) (**requerido**): Media type for this request. Must be `customMessaging`. Valores: customMessaging.
-  - `channelParams` (object) (**requerido**): Custom messaging channel parameters. The `type` field is a discriminator that determines the shape of `message`. Use `text` for a plain text message, or `text-with-attachments` for a message with one or more file attachments.
-    - `type` (string) (**requerido**): Discriminator for the custom messaging type. Must be `text` when the message contains only text, or `text-with-attachments` when the message includes file attachments. The value must match the shape of the `message` field — sending `attachments` with `type: "text"` or omitting `attachments` with `type: "text-with-attachments"` returns a `400`. Valores: text, text-with-attachments.
-    - `message` (object) (**requerido**): The message payload. Must match the shape indicated by `type`: a `TextMessage` when `type` is `text`, or a `TextWithAttachment` when `type` is `text-with-attachments`.
+      - `type` (string) (**requerido**): Message type. Must be `work-item-form`. Valores: work-item-form.
+      - `direction` (string) (**requerido**): Direction of the message. Must be lowercase `inbound`. Valores: inbound.
+      - `aliasId` (string): Optional partner-assigned message identifier. May be a UUID or another string. If omitted, null or empty, the platform generates a message alias.
+      - `workItemData` (object) (**requerido**): Structured key-value payload for the work item form. In the developer portal, use the **Request Body (JSON)** tab to enter or edit `channelProperties.message.workItemData` as a JSON object within the complete request body. Maximum 50 entries; keys up to 100 UTF-8 bytes, values up to 1024 UTF-8 bytes. For updates, include at least one field defined in the Work Item asset schema and send only changed fields. Unchanged required fields need not be repeated; an included required field must have a nonempty string value.
+      - `timestampEpoch` (integer/int64) (**requerido**): Unix epoch timestamp in milliseconds representing when the work item was originated.
+  - `channelProperties` (object) (**requerido**): Custom Messaging channel properties. Use `message.type` to select `text` or `text-with-attachments`. The channel type and channel must match those used to create the task. The compact UTF-8 channelProperties object must not exceed 900,000 bytes. Configured channel messaging policies also apply.
+    - `channelType` (string) (**requerido**): Channel type for this request. Must be `customMessaging`. Valores: customMessaging.
+    - `channel` (string) (**requerido**): Identifier of the configured custom messaging channel in the organization. Required for `customMessaging` requests.
+    - `message` (object) (**requerido**): Custom Messaging message payload. The `type` field selects `text` or `text-with-attachments`.
 
-### Append a workItem message — petición
+### Update Work Item metadata — petición
 ```json
 {
-  "mediaType": "workItem",
-  "channelParams": {
-    "type": "work-item-form",
+  "channelProperties": {
+    "channelType": "workItem",
+    "channel": "custom-channel-name",
     "message": {
+      "type": "work-item-form",
+      "direction": "inbound",
       "aliasId": "alias-wi-001",
       "workItemData": {
         "name": "customer name",
         "email": "customer@domain.com"
       },
-      "timestamp": 1732786800000
+      "timestampEpoch": 1732786800000
     }
   }
 }
@@ -68,13 +69,15 @@ On success, returns a `202` response containing the append event identifier as `
 ### Append a customMessaging text message — petición
 ```json
 {
-  "mediaType": "customMessaging",
-  "channelParams": {
-    "type": "text",
+  "channelProperties": {
+    "channelType": "customMessaging",
+    "channel": "custom-channel-name",
     "message": {
+      "type": "text",
+      "direction": "inbound",
       "aliasId": "123e4567-e89b-12d3-a456-426614174000",
       "text": "I have additional details to share.",
-      "timestamp": 1732786800000
+      "timestampEpoch": 1732786800000
     }
   }
 }
@@ -83,20 +86,44 @@ On success, returns a `202` response containing the append event identifier as `
 ### Append a customMessaging message with attachments — petición
 ```json
 {
-  "mediaType": "customMessaging",
-  "channelParams": {
-    "type": "text-with-attachments",
+  "channelProperties": {
+    "channelType": "customMessaging",
+    "channel": "custom-channel-name",
     "message": {
+      "type": "text-with-attachments",
+      "direction": "inbound",
       "aliasId": "123e4567-e89b-12d3-a456-426614174001",
       "text": "Please review the attached files.",
       "attachments": [
         {
           "fileName": "details.pdf",
           "mimeType": "application/pdf",
-          "fileUrl": "https://cdn.example.com/files/details.pdf"
+          "url": "https://cdn.example.com/files/details.pdf"
         }
       ],
-      "timestamp": 1732786800000
+      "timestampEpoch": 1732786800000
+    }
+  }
+}
+```
+
+### Append an attachment with empty text and no supplied alias — petición
+```json
+{
+  "channelProperties": {
+    "channelType": "customMessaging",
+    "channel": "custom-channel-name",
+    "message": {
+      "type": "text-with-attachments",
+      "direction": "inbound",
+      "text": "",
+      "attachments": [
+        {
+          "fileName": "details.pdf",
+          "url": "https://cdn.example.com/files/details.pdf"
+        }
+      ],
+      "timestampEpoch": 1732786800000
     }
   }
 }
@@ -115,7 +142,7 @@ curl -X POST '/v2/tasks/<taskId>/messages' \
 - `meta` (object) (**requerido**): Response metadata.
   - `orgId` (string/uuid) (**requerido**): UUID of the organization, inferred from the authorization token.
 - `data` (object) (**requerido**): Response data.
-  - `id` (string/uuid) (**requerido**): Append event identifier for the message. If `aliasId` is a valid UUID, the platform reuses it as the event identifier; otherwise a UUID is generated. Use this ID to correlate downstream webhook delivery for the appended message.
+  - `id` (string/uuid) (**requerido**): Append event identifier for the message. If `aliasId` in the Append Task Message request is a valid UUID, the platform reuses it as the event identifier; otherwise a UUID is generated. Use this ID to correlate downstream webhook delivery for the appended message.
 
 ### Ejemplo — respuesta 202
 ```json

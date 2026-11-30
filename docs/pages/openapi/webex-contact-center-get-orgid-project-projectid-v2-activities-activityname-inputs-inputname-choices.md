@@ -10,7 +10,7 @@ tags: Activities
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.194470+00:00
+retrieved_at: 2026-11-30T15:10:46.979454+00:00
 ---
 
 # GET /{orgId}/project/{projectId}/v2/activities/{activityName}/inputs/{inputName}/choices

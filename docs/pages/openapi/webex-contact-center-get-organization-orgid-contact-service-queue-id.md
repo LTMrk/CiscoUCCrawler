@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.091445+00:00
+retrieved_at: 2026-11-30T15:10:46.837491+00:00
 ---
 
 # GET /organization/{orgid}/contact-service-queue/{id}
@@ -29,6 +29,7 @@ Retrieve an existing Contact Service Queue by ID in a given organization.
 - `orgid` [path] (string) (**requerido**): Organization ID to be used for this operation. The specified security token must have permission to interact with the organization.
 - `id` [path] (string) (**requerido**): Resource ID of the Contact Service Queue.
 - `agentsUpdatedInfo` [query] (boolean): If `true`, returns the user details who has last updated the agents list in an agent based queue. Por defecto: False.
+- `includeBusinessHoursName` [query] (boolean): If includeBusinessHoursName is set to true, the API will return businessHoursName in the response when it is requested in attributes, and filtering, searching, and sorting on businessHoursName will also be enabled where applicable. Por defecto: False.
 
 ## Ejemplo de invocación
 ```bash
@@ -45,9 +46,11 @@ curl -X GET '/organization/<orgid>/contact-service-queue/<id>' \
 - `description` (string): (Optional) A short description of the queue.
 - `queueType` (string) (**requerido**): This can be the following  INBOUND  OUTBOUND Valores: INBOUND, OUTBOUND.
 - `checkAgentAvailability` (boolean) (**requerido**): This setting specifies whether the system can exclude teams with no logged in agents for the relevant routing strategies. It does not support Social Channel Type.
-- `channelType` (string) (**requerido**): Setting to indicate the channel type. Use uppercase. Supported channel types are:    TELEPHONY, EMAIL, SOCIAL_CHANNEL, and CHAT.   For TELEPHONY channelType, the following fields are mandatory - recordingPermitted, ivrRequeueUrl, recordingAllCallsPermitted, monitoringPermitted, parkingPermitted, pauseRecordingPermitted, controlFlowScriptUrl, defaultMusicInQueueMediaFileId. Valores: TELEPHONY, EMAIL, FAX, CHAT, VIDEO, OTHERS, SOCIAL_CHANNEL, WORK_ITEM, CUSTOM_MESSAGING.
+- `channelType` (string) (**requerido**): Setting to indicate the channel type. Use uppercase. Supported channel types are:    TELEPHONY, EMAIL, SOCIAL_CHANNEL, CHAT, and WORK_ITEM.   For TELEPHONY channelType, the following fields are mandatory - recordingPermitted, ivrRequeueUrl, recordingAllCallsPermitted, monitoringPermitted, parkingPermitted, pauseRecordingPermitted, controlFlowScriptUrl, defaultMusicInQueueMediaFileId. Valores: TELEPHONY, EMAIL, FAX, CHAT, VIDEO, OTHERS, SOCIAL_CHANNEL, WORK_ITEM, CUSTOM_MESSAGING.
 - `socialChannelType` (string): This can be the following  MESSAGEBIRD  MESSENGER Valores: MESSAGEBIRD, MESSENGER, WHATSAPP, APPLE_BUSINESS_CHAT, GOOGLE_BUSINESS_MESSAGES.
 - `serviceLevelThreshold` (integer/int32) (**requerido**): The time in seconds that a customer request can be in a queue before the system flags it as outside the service level. It does not support Social Channel Type.
+- `businessHoursId` (string): (Optional) Identifier of the business hours configuration assigned to this queue. Long. max: 255.
+- `businessHoursName` (string) (solo lectura): Business Hours name
 - `maxActiveContacts` (integer/int32) (**requerido**): The maximum number of simultaneous contacts allowed for this queue. It does not support Social Channel Type.
 - `maxTimeInQueue` (integer/int32) (**requerido**): The time in seconds after which the system distributes the queued customer request to the overflow number that you provision for this queue.
 - `defaultMusicInQueueMediaFileId` (string): Identifies the default audio file which will be played for calls when they arrive or are waiting in queue.  This setting is available only for the Telephony channel type.
@@ -58,6 +61,7 @@ curl -X GET '/organization/<orgid>/contact-service-queue/<id>' \
 - `parkingPermitted` (boolean): Indicates whether or not parking is permitted.  This setting is available only for the Telephony channel type.
 - `recordingPermitted` (boolean): Indicates whether or not recording is permitted.  This setting is available only for the Telephony channel type.
 - `recordingAllCallsPermitted` (boolean): Indicates whether or not recording all calls is permitted.  This setting is available only for the Telephony channel type.
+- `recordingMode` (string): Controls whether a telephony queue records audio only, audio with screen recording, or disables recording mode. Supported values are AUDIO_ONLY, AUDIO_AND_SCREEN, and DISABLED. This setting is available only for the Telephony channel type. Valores: AUDIO_ONLY, AUDIO_AND_SCREEN, DISABLED.
 - `pauseRecordingPermitted` (boolean): Indicates whether or not pausing the recording is permitted.  This setting is available only for the Telephony channel type.
 - `recordingPauseDuration` (integer/int32): The duration in seconds of pause in recording.  This setting is available only for the Telephony channel type.
 - `controlFlowScriptUrl` (string): The URL for the queue or the default control script of the queue. If you do not use the routing strategy module to configure the control script, the system automatically populates the URL. This setting is available only for the Telephony channel type.
@@ -95,9 +99,6 @@ curl -X GET '/organization/<orgid>/contact-service-queue/<id>' \
   - `assistantSkillUpdatedTime` (integer/int64) (solo lectura): Time(in epoch milliseconds) when assistant skill mapping was last updated.  If the value is missing in response, the consumer should assume a value as null.
 - `systemDefault` (boolean): Indicates whether the created resource is system created or not
 - `manuallyAssignable` (boolean): If `true`, the queue can be manually assigned.
-- `agentsLastUpdatedByUserName` (string): The name of the user who last modified the agents list.
-- `agentsLastUpdatedByUserEmailPrefix` (string): The email of the user who last modified the agents list.
-- `agentsLastUpdatedTime` (integer/int64): The date when the agents list was last modified (epoch timestamp in milliseconds).
 
 ## Respuestas de error
 - **401**: Unauthorized Operation

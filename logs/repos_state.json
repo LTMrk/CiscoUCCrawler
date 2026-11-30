@@ -61,7 +61,7 @@
     "packages/@webex/contact-center/docs/adr/0002-consult-transfer-list-policy.md": "e910e7a4901dd1fbc23a0e369330bfbd389b832c",
     "packages/@webex/contact-center/docs/adr/0003-repo-standards-migration.md": "ff6cf4d5b2178497f5042eb0794d4811b39382d5",
     "packages/@webex/contact-center/docs/adr/index.md": "839e52baa0bc018b46c4edfef11a53adbff9d368",
-    "packages/@webex/contact-center/docs/architecture.md": "6baee5650c405d2b36177c4c1f7bafee122e9510",
+    "packages/@webex/contact-center/docs/architecture.md": "2eb0d2529e09f89c16c11ba7af49bac0180f994f",
     "packages/@webex/contact-center/docs/getting-started.md": "004bd0e0672b3b3743bcf811628d134e7f688428",
     "packages/@webex/contact-center/docs/index.md": "1145db424c5f629cc316cd4b225d18c23ff369e4",
     "packages/@webex/contact-center/docs/specs/README.md": "8d00bf97a6fbab9877d781d1ab2ca04544a9175e",
@@ -71,7 +71,7 @@
     "packages/@webex/contact-center/src/services/config/docs/README.md": "3c98f2695f1fe3ca79e6494bb51624bc286400e9",
     "packages/@webex/contact-center/src/services/core/ai-docs/core-spec.md": "861bc2a105a08f48c1a2b873c2d0f8eff9d0109c",
     "packages/@webex/contact-center/src/services/core/docs/README.md": "7c3adb46619bc6622b5cceadef9b01615a203994",
-    "packages/@webex/contact-center/src/services/docs/README.md": "0079f40ab0e006c5a6ba8a3c4fe5bf29eec7b5af",
+    "packages/@webex/contact-center/src/services/docs/README.md": "eebb5132239dbe9ac62a655e0a111d51e31f4ff5",
     "packages/@webex/contact-center/src/services/task/ai-docs/task-spec.md": "cdcd113814e3abf6beb96e7aee5c20962c27cddc",
     "packages/@webex/contact-center/src/services/task/docs/README.md": "84dd322d14ed3c85e8f304b86ed24de55439a595",
     "packages/@webex/contact-center/src/services/task/state-machine/docs/README.md": "aa27297f1f0d06eb0557dd4363a6b2618ee8253f",
@@ -258,7 +258,7 @@
     "packages/@webex/internal-plugin-metrics/docs/getting-started.md": "46024ab4bbdf572dbc40efeb36ed1d7fa8fdbc62",
     "packages/@webex/internal-plugin-metrics/docs/index.md": "a5efb7111284f06ddd82d82ec35d23d8dc1e25f8",
     "packages/@webex/internal-plugin-metrics/docs/specs/README.md": "40767c53dacc36530e9611f13f8d81b62d8064a8",
-    "packages/@webex/internal-plugin-metrics/src/call-diagnostic/docs/README.md": "85fa79ee1777ed7e94617b8c63c77cff0484a09e",
+    "packages/@webex/internal-plugin-metrics/src/call-diagnostic/docs/README.md": "6bed7ef656694b88aca99cbb27ef5bb3aa24bf9e",
     "packages/@webex/internal-plugin-metrics/src/docs/README.md": "071258df27c0346ec9444d5a54783f9c391e7087",
     "packages/@webex/internal-plugin-metrics/src/privacy-and-security-permission-enricher/docs/README.md": "b1fadf45232339a8c9641c7a7774b7634cbbc887",
     "packages/@webex/internal-plugin-metrics/src/rtcMetrics/docs/README.md": "663a3656a1bad54359d1d0526dee43134a778085",
@@ -370,7 +370,7 @@
     "packages/@webex/plugin-authorization-browser-first-party/docs/getting-started.md": "ad3e1d93b9fad356057c2d57246ba507a557ed5c",
     "packages/@webex/plugin-authorization-browser-first-party/docs/index.md": "700e5fa4e4e69c2ecf2f8969022cd570e77b7eda",
     "packages/@webex/plugin-authorization-browser-first-party/docs/specs/README.md": "8234c6e08d388a4af62c6089ef5929fa72c742ec",
-    "packages/@webex/plugin-authorization-browser-first-party/src/docs/README.md": "3e3f008c166f66d79657f7d88318b675126f69d3",
+    "packages/@webex/plugin-authorization-browser-first-party/src/docs/README.md": "074ae7f8022343227c4e1ab5a778d07f0cd3f3ad",
     "packages/@webex/plugin-authorization-browser/AGENTS.md": "13914d87303927171fa0b16f49e894e10976a7dd",
     "packages/@webex/plugin-authorization-browser/BROWSER-OAUTH-FLOW-GUIDE.md": "eb3d492dcf5c8928c3112a3e0f0eabf504c65be9",
     "packages/@webex/plugin-authorization-browser/README.md": "b9900fed8a404fd16e666687788a81699cb132d8",
@@ -446,6 +446,7 @@
     "packages/@webex/plugin-meetings/src/breakouts/README.md": "278355afddf26ee65e1c1d8568d696dc95d9a659",
     "packages/@webex/plugin-meetings/src/breakouts/docs/README.md": "31c50a5fdb4bbf9fb50302ea669128887de3227d",
     "packages/@webex/plugin-meetings/src/controls-options-manager/docs/README.md": "cdc38ac2c9534a97435194732a2e870903f6b290",
+    "packages/@webex/plugin-meetings/src/e2ee/DESIGN.md": "0c89629d4bda3a4661a46ad3e2b43ca9600bc491",
     "packages/@webex/plugin-meetings/src/hashTree/docs/README.md": "807e536466f565233f4984e6d95588d1284060fe",
     "packages/@webex/plugin-meetings/src/interceptors/docs/README.md": "393cf26308c353dcc3aadd1bd6bc4321d6001ec7",
     "packages/@webex/plugin-meetings/src/interpretation/README.md": "5f791db6bb0573a1ffce000d44d8709f9655fc21",
@@ -605,7 +606,7 @@
     "packages/@webex/webex-core/docs/specs/README.md": "c72eb8d9649af2df7a66b1d67a558bda1e65b7e6",
     "packages/@webex/webex-core/src/docs/README.md": "f739ce985e76101ea4a4a07379ba462184e41b1c",
     "packages/@webex/webex-core/src/interceptors/docs/README.md": "be1b1e00e5cb16a8e80063f23474dea3bc8ed3f9",
-    "packages/@webex/webex-core/src/lib/credentials/docs/README.md": "c8b1f2acc26e0d448e9816be9930ba5568a497d9",
+    "packages/@webex/webex-core/src/lib/credentials/docs/README.md": "4933624ee0f2d3a9b8a4712f8648d7e4cf1667be",
     "packages/@webex/webex-core/src/lib/services-v2/docs/README.md": "34bd2c148c71fba64d6ea13ae49d0cdda64781a5",
     "packages/@webex/webex-core/src/lib/services/docs/README.md": "54bf41e6c1b1b40d032aecfe394bf649352cc1d8",
     "packages/@webex/webex-core/src/lib/storage/docs/README.md": "067169f05e70e70a5c89be57350ab3ea55543416",
@@ -621,17 +622,18 @@
     "packages/byods/docs/index.md": "4ce5967b44e57f7e77dfb3d06cf663650d82f6ce",
     "packages/byods/docs/specs/README.md": "a3db55ef5a08ca50496f3dd187638c0cfd1cbd87",
     "packages/byods/src/docs/README.md": "5342553b4686ad651e655ea47ba6cb0fe5ec29d3",
-    "packages/calling/AGENTS.md": "e95bda1558d8c96f72c94a9030a4f714774b93ed",
+    "packages/calling/AGENTS.md": "4e955d5a227f914a0742febbe8ed31227448178d",
     "packages/calling/README.md": "6a2dd63e60ad7ee216e9b172dc4a8eba5e3a9355",
     "packages/calling/ai-docs/GETTING_STARTED.md": "24caa71eb11ca9f2fb0a051e45780d4ce3e19cd2",
     "packages/calling/docs/adr/0001-migrate-ai-docs-to-repo-standards.md": "906798f697ae91957290af3a27442b933e7ea641",
     "packages/calling/docs/adr/index.md": "a77840eadef7fe148249974736a2a4ef841b6d7e",
-    "packages/calling/docs/architecture.md": "718b62ddd129a70dbb7a84c161c1385e1bc5811b",
+    "packages/calling/docs/architecture.md": "904bb6133c949ae00e4031f42a86f0100384c084",
     "packages/calling/docs/getting-started.md": "4dba012f4f912d09be1e05b8db6dce418b534e80",
-    "packages/calling/docs/index.md": "d8456365307c341dd49c21f184dc4926a15efb8b",
-    "packages/calling/docs/specs/README.md": "4495b3aa1543581cd3c9071b7157df5f82e6fa9c",
+    "packages/calling/docs/index.md": "f4248b7231be825c8c0938453a2197b061fd28ea",
+    "packages/calling/docs/specs/README.md": "066e96dcdec351835782f7d88715849fe9d1299d",
     "packages/calling/src/CallHistory/ai-docs/call-history-spec.md": "113e8711f076330e6eab63a150099461f5a431d3",
     "packages/calling/src/CallHistory/docs/README.md": "979b85493c24d55da83e6fd2bc793f8a85a7173a",
+    "packages/calling/src/CallQueue/docs/README.md": "f9a8c48701322d30e66d2f57a486644d603cbd99",
     "packages/calling/src/CallRecording/docs/README.md": "b1fa0ba4c021f62bc5bb3743702b248064d2a110",
     "packages/calling/src/CallSettings/docs/README.md": "44462fc3239c6ec666fa9dc66d8e797d3d772930",
     "packages/calling/src/CallingClient/ai-docs/AGENTS.md": "1a331c8dc66e84ab813669d1de2ff2f7f73cba22",
@@ -639,11 +641,11 @@
     "packages/calling/src/CallingClient/ai-docs/calling-client-spec.md": "ff14547cbbd5ae33725e263cd11fe4f70e16bd83",
     "packages/calling/src/CallingClient/calling/CallerId/docs/README.md": "c9b5eb6af246ce91b5e47d8f65c056a5b3763150",
     "packages/calling/src/CallingClient/calling/docs/README.md": "ae905ae702c6711d159e91b3c32d857636075d62",
-    "packages/calling/src/CallingClient/docs/README.md": "75a9e07a34eda3269abad4f04fdb2fed648f844b",
+    "packages/calling/src/CallingClient/docs/README.md": "099a328891a42b2d0d85be58ca68b588ba6b64f8",
     "packages/calling/src/CallingClient/line/docs/README.md": "86ed10e5559bd687c6d6af74d4677192a357febb",
     "packages/calling/src/CallingClient/registration/docs/README.md": "b4fb5b2bf4715427d6a88fcce920803c3405dced",
     "packages/calling/src/Contacts/docs/README.md": "d75b574e136959a416c72d44d77970c8c943619e",
-    "packages/calling/src/Metrics/docs/README.md": "ad53641c22743ed41dc0109d4fcd89f631654a03",
+    "packages/calling/src/Metrics/docs/README.md": "500c4a0d672d41b7863e360b23cf9145edd559d3",
     "packages/calling/src/SDKConnector/docs/README.md": "02a93580676de9daca1416a55c6a8917039b1124",
     "packages/calling/src/Voicemail/ai-docs/voicemail-spec.md": "bfdfc8e6de0d3c7d21202266186448813f7c16a5",
     "packages/calling/src/Voicemail/docs/README.md": "9c2973040d0cea6a2bd776990e554a9b58641ca9",
@@ -679,7 +681,7 @@
     "packages/webex/docs/getting-started.md": "67dcb1e1a413b74803735056732579891bcf3cf9",
     "packages/webex/docs/index.md": "d055d91fc58de4c70c61da693ac2e7217a69d08c",
     "packages/webex/docs/specs/README.md": "51a3e952f16294b7dc201f73d40854fd70a84ada",
-    "packages/webex/src/docs/README.md": "6b09057f7638d274561954c1fed5aef215363ad8",
+    "packages/webex/src/docs/README.md": "fbcb76d07176fc48f7ff89baaa26343f5431bf52",
     "packages/webexconnect/README.md": "52380d0ba31fba0872448f448620d1e249227991",
     "patches/README.md": "f8930612d25cc1d050e0dd53e7b3f93618c855dd",
     "webex-plugin-architecture.md": "ce5262cfed8a3b56fb3474c6d506f825ccfdb7d2"
@@ -687,7 +689,7 @@
    "default_branch": "next",
    "descripcion": "JavaScript SDK for Webex",
    "estrellas": 205,
-   "actualizado": "2026-11-23T14:49:51.589713+00:00"
+   "actualizado": "2026-11-30T15:10:51.191763+00:00"
   },
   "webex/webex-ios-sdk": {
    "ficheros": {
@@ -696,7 +698,7 @@
    "default_branch": "master",
    "descripcion": "iOS SDK for Webex",
    "estrellas": 27,
-   "actualizado": "2026-11-23T14:49:52.349683+00:00"
+   "actualizado": "2026-11-30T15:10:51.926751+00:00"
   },
   "webex/webex-android-sdk": {
    "ficheros": {
@@ -705,7 +707,7 @@
    "default_branch": "master",
    "descripcion": "Android SDK for Webex",
    "estrellas": 25,
-   "actualizado": "2026-11-23T14:49:53.115584+00:00"
+   "actualizado": "2026-11-30T15:10:52.635409+00:00"
   },
   "webex/webex-java-sdk": {
    "ficheros": {
@@ -714,7 +716,7 @@
    "default_branch": "master",
    "descripcion": "Java library for consuming RESTful APIs for Cisco Spark",
    "estrellas": 70,
-   "actualizado": "2026-11-23T14:49:53.786034+00:00"
+   "actualizado": "2026-11-30T15:10:53.446527+00:00"
   },
   "webex/widgets": {
    "ficheros": {
@@ -831,7 +833,7 @@
    "default_branch": "next",
    "descripcion": "Embed the power of Webex in your web applications ✨",
    "estrellas": 14,
-   "actualizado": "2026-11-23T14:49:54.948233+00:00"
+   "actualizado": "2026-11-30T15:10:54.467503+00:00"
   },
   "webex/components": {
    "ficheros": {
@@ -871,7 +873,7 @@
    "default_branch": "master",
    "descripcion": "Embed the power of Webex in your web applications, on your own terms 💪🏼",
    "estrellas": 14,
-   "actualizado": "2026-11-23T14:49:55.752268+00:00"
+   "actualizado": "2026-11-30T15:10:55.500438+00:00"
   },
   "webex/react-widgets": {
    "ficheros": {
@@ -948,7 +950,7 @@
    "default_branch": "master",
    "descripcion": "React components and Redux modules for embedded Webex Teams",
    "estrellas": 85,
-   "actualizado": "2026-11-23T14:49:56.774425+00:00"
+   "actualizado": "2026-11-30T15:10:56.398911+00:00"
   },
   "webex/sdk-component-adapter": {
    "ficheros": {
@@ -1016,7 +1018,7 @@
    "default_branch": "master",
    "descripcion": "JS SDK Adapter implementation for Webex Components 🧩 (https://github.com/webex/components)",
    "estrellas": 7,
-   "actualizado": "2026-11-23T14:49:57.499985+00:00"
+   "actualizado": "2026-11-30T15:10:57.140282+00:00"
   },
   "webex/EmbeddedAppKitchenSink": {
    "ficheros": {
@@ -1025,7 +1027,7 @@
    "default_branch": "main",
    "descripcion": "The \"kitchen sink\" sample app for Webex Embedded Apps",
    "estrellas": 15,
-   "actualizado": "2026-11-23T14:49:58.140856+00:00"
+   "actualizado": "2026-11-30T15:10:57.883017+00:00"
   },
   "webex/postman-webex-calling": {
    "ficheros": {
@@ -1036,7 +1038,7 @@
    "default_branch": "master",
    "descripcion": "Postman collection that demonstrates the Webex Calling APIs",
    "estrellas": 29,
-   "actualizado": "2026-11-23T14:49:58.777283+00:00"
+   "actualizado": "2026-11-30T15:10:58.581520+00:00"
   },
   "webex/postman-webex-meetings": {
    "ficheros": {
@@ -1045,7 +1047,7 @@
    "default_branch": "master",
    "descripcion": "Postman collection to demonstrate using the Webex Meetings REST APIs",
    "estrellas": 15,
-   "actualizado": "2026-11-23T14:49:59.524709+00:00"
+   "actualizado": "2026-11-30T15:10:59.322423+00:00"
   },
   "webex/WebexPlaybooks": {
    "ficheros": {
@@ -1147,7 +1149,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 6,
-   "actualizado": "2026-11-23T14:50:00.348600+00:00"
+   "actualizado": "2026-11-30T15:11:00.250567+00:00"
   },
   "webex/webex-byova-gateway-python": {
    "ficheros": {
@@ -1187,7 +1189,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 4,
-   "actualizado": "2026-11-23T14:50:01.197691+00:00"
+   "actualizado": "2026-11-30T15:11:01.188257+00:00"
   },
   "webex/webexconnect-ios-sdk": {
    "ficheros": {
@@ -1196,7 +1198,7 @@
    "default_branch": "main",
    "descripcion": "Webex Connect iOS SDK provides a messaging framework that enables app developers to embed bidirectional in-app messaging and interactive push notifications capabilities within their mobile applications.",
    "estrellas": 3,
-   "actualizado": "2026-11-23T14:50:01.898345+00:00"
+   "actualizado": "2026-11-30T15:11:02.017183+00:00"
   },
   "webex/webexconnect-android-sdk": {
    "ficheros": {
@@ -1205,7 +1207,7 @@
    "default_branch": "main",
    "descripcion": "Webex Connect Android SDK provides a messaging framework that enables app developers to embed bidirectional in-app messaging and interactive push notifications capabilities within their mobile applications.",
    "estrellas": 3,
-   "actualizado": "2026-11-23T14:50:02.530471+00:00"
+   "actualizado": "2026-11-30T15:11:02.909054+00:00"
   },
   "webex/webexconnect-javascript-sdk": {
    "ficheros": {
@@ -1214,7 +1216,7 @@
    "default_branch": "main",
    "descripcion": "Webex Connect Web SDK provides a messaging framework that enables app developers to embed bidirectional in-app messaging and interactive push notifications capabilities within their mobile applications.",
    "estrellas": 0,
-   "actualizado": "2026-11-23T14:50:03.246809+00:00"
+   "actualizado": "2026-11-30T15:11:03.649307+00:00"
   },
   "webex/dataSourceSchemas": {
    "ficheros": {
@@ -1227,7 +1229,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 2,
-   "actualizado": "2026-11-23T14:50:03.932853+00:00"
+   "actualizado": "2026-11-30T15:11:04.400541+00:00"
   },
   "CiscoDevNet/cvp-sample-code": {
    "ficheros": {
@@ -1263,7 +1265,7 @@
    "default_branch": "master",
    "descripcion": "Sample Code for Customer Voice Portal (CVP)",
    "estrellas": 20,
-   "actualizado": "2026-11-23T14:50:04.737755+00:00"
+   "actualizado": "2026-11-30T15:11:05.310417+00:00"
   },
   "CiscoDevNet/finesse-sample-code": {
    "ficheros": {
@@ -1297,7 +1299,7 @@
    "default_branch": "master",
    "descripcion": "Sample Gadgets and code for use with Finesse",
    "estrellas": 79,
-   "actualizado": "2026-11-23T14:50:05.522212+00:00"
+   "actualizado": "2026-11-30T15:11:06.128849+00:00"
   },
   "CiscoDevNet/webexcc-digital-channels": {
    "ficheros": {
@@ -1344,7 +1346,7 @@
    "default_branch": "main",
    "descripcion": "",
    "estrellas": 53,
-   "actualizado": "2026-11-23T14:50:06.298719+00:00"
+   "actualizado": "2026-11-30T15:11:07.024092+00:00"
   },
   "CiscoDevNet/webex-contact-center-widget-starter": {
    "ficheros": {
@@ -1371,7 +1373,7 @@
    "default_branch": "master",
    "descripcion": "WebEx Contact Center widget starter",
    "estrellas": 33,
-   "actualizado": "2026-11-23T14:50:07.230544+00:00"
+   "actualizado": "2026-11-30T15:11:08.222005+00:00"
   },
   "CiscoDevNet/voice-gateway-api-tcl-vxml-sample-scripts": {
    "ficheros": {
@@ -1381,7 +1383,7 @@
    "default_branch": "master",
    "descripcion": "TCL IVR sample scripts for Cisco Voice Gateway API",
    "estrellas": 8,
-   "actualizado": "2026-11-23T14:50:07.921972+00:00"
+   "actualizado": "2026-11-30T15:11:08.923279+00:00"
   },
   "CiscoDevNet/xapi-samples": {
    "ficheros": {
@@ -1404,7 +1406,7 @@
    "default_branch": "master",
    "descripcion": "Examples of UI Extensions, Macros and Node.js scripts for Webex devices and Cisco Collaboration Endpoints",
    "estrellas": 49,
-   "actualizado": "2026-11-23T14:50:08.686661+00:00"
+   "actualizado": "2026-11-30T15:11:09.845252+00:00"
   },
   "CiscoDevNet/axl-python-zeep-samples": {
    "ficheros": {
@@ -1413,7 +1415,7 @@
    "default_branch": "master",
    "descripcion": "",
    "estrellas": 64,
-   "actualizado": "2026-11-23T14:50:09.393388+00:00"
+   "actualizado": "2026-11-30T15:11:10.521047+00:00"
   },
   "CiscoDevNet/serviceability-python-zeep-samples": {
    "ficheros": {
@@ -1422,7 +1424,7 @@
    "default_branch": "master",
    "descripcion": "Sample scripts demonstrating usage of various Cisco CUCM Serviceability APIs using Python and the Zeep SOAP library",
    "estrellas": 19,
-   "actualizado": "2026-11-23T14:50:10.088568+00:00"
+   "actualizado": "2026-11-30T15:11:11.247276+00:00"
   },
   "CiscoDevNet/unity-connection-apis-python-samples": {
    "ficheros": {
@@ -1431,7 +1433,7 @@
    "default_branch": "master",
    "descripcion": "Sample scripts demonstrating usage of Cisco Unity Connection APIs with Python",
    "estrellas": 10,
-   "actualizado": "2026-11-23T14:50:10.782044+00:00"
+   "actualizado": "2026-11-30T15:11:12.004957+00:00"
   },
   "CiscoDevNet/axl-ansible-examples": {
    "ficheros": {
@@ -1441,7 +1443,7 @@
    "default_branch": "main",
    "descripcion": "Examples showing how to use Cisco Communications Manager AXL SOAP to make configuration changes using Ansible playbooks",
    "estrellas": 21,
-   "actualizado": "2026-11-23T14:50:11.441799+00:00"
+   "actualizado": "2026-11-30T15:11:12.754923+00:00"
   },
   "CiscoDevNet/xe-sip-api-code": {
    "ficheros": {
@@ -1459,7 +1461,7 @@
    "default_branch": "master",
    "descripcion": "Basic and advanced sample pages demonstrating the use of the Cisco Jabber Web SDK for voice and video",
    "estrellas": 11,
-   "actualizado": "2026-11-23T14:50:12.763947+00:00"
+   "actualizado": "2026-11-30T15:11:13.724914+00:00"
   }
  }
 }

@@ -1458,10 +1458,10 @@
     "sha": "c392da41e536603ac2e27956eace02778e238223"
   },
   "webex-contact-center.json": {
-    "actualizado": "2026-11-16T12:36:51.228703+00:00",
+    "actualizado": "2026-11-30T15:10:47.012686+00:00",
     "api": "Webex Contact Center",
     "api_version": "1.0.0",
-    "content_sha": "c8c8a7aff274de565129789ce62c34be405ef0a2f95fad6e067e99f20b26ff42",
+    "content_sha": "4259d8467f657d24315bbee91e999cc43139a81f4862fb51d3dc1d21fcb772c9",
     "deprecadas": {
       "DELETE /organization/{orgid}/address-book/{id}": true,
       "DELETE /organization/{orgid}/agent-personal-greeting/{id}": true,
@@ -1486,9 +1486,8 @@
       "GET /organization/{orgid}/dial-plan/{id}": true,
       "GET /organization/{orgid}/dial-plan/{id}/incoming-references": true,
       "GET /organization/{orgid}/entry-point": true,
-      "GET /organization/{orgid}/entry-point/bulk-export": true,
       "GET /organization/{orgid}/generated-summaries/{id}": true,
-      "GET /organization/{orgid}/multimedia-profile/bulk-export": true,
+      "GET /organization/{orgid}/multimedia-profile": true,
       "GET /organization/{orgid}/organization-setting": true,
       "GET /organization/{orgid}/site/bulk-export": true,
       "GET /organization/{orgid}/skill": true,
@@ -1636,7 +1635,6 @@
       "GET /organization/{orgid}/dial-plan/{id}": "webex-contact-center-get-organization-orgid-dial-plan-id",
       "GET /organization/{orgid}/dial-plan/{id}/incoming-references": "webex-contact-center-get-organization-orgid-dial-plan-id-incoming-references",
       "GET /organization/{orgid}/entry-point": "webex-contact-center-get-organization-orgid-entry-point",
-      "GET /organization/{orgid}/entry-point/bulk-export": "webex-contact-center-get-organization-orgid-entry-point-bulk-export",
       "GET /organization/{orgid}/entry-point/{id}": "webex-contact-center-get-organization-orgid-entry-point-id",
       "GET /organization/{orgid}/entry-point/{id}/incoming-references": "webex-contact-center-get-organization-orgid-entry-point-id-incoming-references",
       "GET /organization/{orgid}/generated-summaries/{id}": "webex-contact-center-get-organization-orgid-generated-summaries-id",
@@ -1644,7 +1642,6 @@
       "GET /organization/{orgid}/holiday-list/{id}": "webex-contact-center-get-organization-orgid-holiday-list-id",
       "GET /organization/{orgid}/holiday-list/{id}/incoming-references": "webex-contact-center-get-organization-orgid-holiday-list-id-incoming-references",
       "GET /organization/{orgid}/multimedia-profile": "webex-contact-center-get-organization-orgid-multimedia-profile",
-      "GET /organization/{orgid}/multimedia-profile/bulk-export": "webex-contact-center-get-organization-orgid-multimedia-profile-bulk-export",
       "GET /organization/{orgid}/multimedia-profile/{id}": "webex-contact-center-get-organization-orgid-multimedia-profile-id",
       "GET /organization/{orgid}/multimedia-profile/{id}/incoming-references": "webex-contact-center-get-organization-orgid-multimedia-profile-id-incoming-references",
       "GET /organization/{orgid}/organization-setting": "webex-contact-center-get-organization-orgid-organization-setting",
@@ -1793,6 +1790,7 @@
       "PATCH /organization/{orgid}/call-monitoring/{id}": "webex-contact-center-patch-organization-orgid-call-monitoring-id",
       "PATCH /organization/{orgid}/channel/{id}": "webex-contact-center-patch-organization-orgid-channel-id",
       "PATCH /organization/{orgid}/contact-service-queue/bulk": "webex-contact-center-patch-organization-orgid-contact-service-queue-bulk",
+      "PATCH /organization/{orgid}/entry-point/{id}": "webex-contact-center-patch-organization-orgid-entry-point-id",
       "PATCH /organization/{orgid}/organization-setting/{id}": "webex-contact-center-patch-organization-orgid-organization-setting-id",
       "PATCH /organization/{orgid}/resource-collection/bulk": "webex-contact-center-patch-organization-orgid-resource-collection-bulk",
       "PATCH /organization/{orgid}/user/bulk": "webex-contact-center-patch-organization-orgid-user-bulk",
@@ -2012,7 +2010,7 @@
       "PUT /v2/agents/logout": "webex-contact-center-put-v2-agents-logout",
       "PUT /v2/agents/session/state": "webex-contact-center-put-v2-agents-session-state"
     },
-    "sha": "7af315e50726f0abaa5fb12fffcf062750c38a22"
+    "sha": "b43175a5024d5978bfe2983f206b4af34129008b"
   },
   "webex-device.json": {
     "actualizado": "2026-11-16T12:36:51.391868+00:00",

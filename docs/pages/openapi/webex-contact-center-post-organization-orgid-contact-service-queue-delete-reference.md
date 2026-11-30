@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.089204+00:00
+retrieved_at: 2026-11-30T15:10:46.835415+00:00
 ---
 
 # POST /organization/{orgid}/contact-service-queue/delete-reference
@@ -26,7 +26,7 @@ Delete references from Contact Service Queues
 Removes the references to the specified entities (such as teams, sites, or agents) from Contact Service Queues for a given organization.
 
 ## Parámetros
-- `orgid` [path] (string) (**requerido**):
+- `orgid` [path] (string) (**requerido**): Organization ID for which to delete the Contact Service Queue references.
 
 ## Cuerpo de la petición (application/json)
 - `references` (object): Map of entity type to entity identifier whose references must be removed from contact service queues. The key is the referenced entity type (e.g. `team`, `site`, `agent`, `skillProfile`) and the value is its UUID.

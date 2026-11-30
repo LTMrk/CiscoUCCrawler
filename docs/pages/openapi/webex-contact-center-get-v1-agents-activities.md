@@ -10,7 +10,7 @@ tags: Agents
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.182912+00:00
+retrieved_at: 2026-11-30T15:10:46.968049+00:00
 ---
 
 # GET /v1/agents/activities

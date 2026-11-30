@@ -1,5 +1,21 @@
 {
- "added": [],
- "modified": [],
+ "added": [
+  "webex/webex-js-sdk/packages/@webex/plugin-meetings/src/e2ee/DESIGN.md",
+  "webex/webex-js-sdk/packages/calling/src/CallQueue/docs/README.md"
+ ],
+ "modified": [
+  "webex/webex-js-sdk/packages/@webex/contact-center/docs/architecture.md",
+  "webex/webex-js-sdk/packages/@webex/contact-center/src/services/docs/README.md",
+  "webex/webex-js-sdk/packages/@webex/internal-plugin-metrics/src/call-diagnostic/docs/README.md",
+  "webex/webex-js-sdk/packages/@webex/plugin-authorization-browser-first-party/src/docs/README.md",
+  "webex/webex-js-sdk/packages/@webex/webex-core/src/lib/credentials/docs/README.md",
+  "webex/webex-js-sdk/packages/calling/AGENTS.md",
+  "webex/webex-js-sdk/packages/calling/docs/architecture.md",
+  "webex/webex-js-sdk/packages/calling/docs/index.md",
+  "webex/webex-js-sdk/packages/calling/docs/specs/README.md",
+  "webex/webex-js-sdk/packages/calling/src/CallingClient/docs/README.md",
+  "webex/webex-js-sdk/packages/calling/src/Metrics/docs/README.md",
+  "webex/webex-js-sdk/packages/webex/src/docs/README.md"
+ ],
  "removed": []
 }

@@ -10,7 +10,7 @@ tags: Resource Collection
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.135178+00:00
+retrieved_at: 2026-11-30T15:10:46.919776+00:00
 ---
 
 # PATCH /organization/{orgid}/resource-collection/bulk

@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.088814+00:00
+retrieved_at: 2026-11-30T15:10:46.835040+00:00
 ---
 
 # GET /organization/{orgid}/contact-service-queue/by-skill-profile-id/{id}
@@ -28,6 +28,7 @@ Retrieve a list of skill-based Contact Service Queues associated with a given sk
 ## Parámetros
 - `orgid` [path] (string) (**requerido**): Organization ID to be used for this operation. The specified security token must have permission to interact with the organization.
 - `id` [path] (string) (**requerido**): ID of this contact center resource.
+- `includeBusinessHoursName` [query] (boolean): If includeBusinessHoursName is set to true, the API will return businessHoursName in the response when it is requested in attributes, and filtering, searching, and sorting on businessHoursName will also be enabled where applicable. Por defecto: False.
 
 ## Ejemplo de invocación
 ```bash
@@ -51,6 +52,25 @@ curl -X GET '/organization/<orgid>/contact-service-queue/by-skill-profile-id/<id
   - `dynamicSkillsMatch` (boolean): `true` if every dynamic skill requirement defined on the queue is satisfied by the caller's dynamic skill values.
   - `createdTime` (integer/int64): This is the created time of the entity.
   - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
+
+### Ejemplo — respuesta 200
+```json
+{
+  "meta": {},
+  "data": [
+    {
+      "id": "26e2df70-0f77-41b8-8e8f-1d76e92c9638",
+      "name": "SupportQueue",
+      "channelType": "TELEPHONY",
+      "skillScore": 85,
+      "qsrType": "PROFICIENCY",
+      "dynamicSkillScore": 70,
+      "skillProfileSkillsMatch": true,
+      "dynamicSkillsMatch": true
+    }
+  ]
+}
+```
 
 ## Respuestas de error
 - **401**: Unauthorized Operation

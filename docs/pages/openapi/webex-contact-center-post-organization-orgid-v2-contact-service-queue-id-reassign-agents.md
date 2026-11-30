@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.097505+00:00
+retrieved_at: 2026-11-30T15:10:46.843306+00:00
 ---
 
 # POST /organization/{orgid}/v2/contact-service-queue/{id}/reassign-agents
@@ -33,6 +33,18 @@ This API can be used by a contact center supervisor to add or remove agents to o
 - `add` (array): List of Add.
 - `remove` (array): List of Remove.
 
+### Ejemplo — petición
+```json
+{
+  "add": [
+    "660e0a5a-8230-47d7-ae98-047fb180e1ff"
+  ],
+  "remove": [
+    "b0503c7f-d13c-4d74-9eb5-64f3c818b8c7"
+  ]
+}
+```
+
 ## Ejemplo de invocación
 ```bash
 curl -X POST '/organization/<orgid>/v2/contact-service-queue/<id>/reassign-agents' \
@@ -43,8 +55,11 @@ curl -X POST '/organization/<orgid>/v2/contact-service-queue/<id>/reassign-agent
 
 ## Respuestas correctas
 **200**: OK
-- `status` (string): Status of the reassign-agents operation.
-- `message` (string): Human-readable result message.
+
+### Ejemplo — respuesta 200
+```json
+{}
+```
 
 ## Respuestas de error
 - **400**: The request was invalid and cannot be served. An accompanying error message will explain further

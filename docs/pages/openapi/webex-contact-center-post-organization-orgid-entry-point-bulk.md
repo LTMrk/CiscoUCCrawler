@@ -5,69 +5,75 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: POST
 path: /organization/{orgid}/entry-point/bulk
-operation_id: saveAllConfig_12
+operation_id: saveAllConfigEntryPoint
 tags: Entry Point
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.116836+00:00
+retrieved_at: 2026-11-30T15:10:46.860155+00:00
 ---
 
 # POST /organization/{orgid}/entry-point/bulk
 
 **API:** Webex Contact Center
 **Área:** Entry Point
-**operationId:** `saveAllConfig_12`
+**operationId:** `saveAllConfigEntryPoint`
 
 ## Resumen
-Bulk save Entry Point(s)
+Bulk save Entry Points
 
 ## Descripción
-Create, Update or delete Entry Point(s) in bulk in a given organization.
+Create, Update or delete Entry Points in bulk in a given organization.
 
 ## Parámetros
 - `orgid` [path] (string) (**requerido**): Organization ID to be used for this operation. The specified security token must have permission to interact with the organization.
 
 ## Cuerpo de la petición (application/json)
-- `items` (array):
+- `items` (array): List of items in the bulk request.
   - `itemIdentifier` (integer/int32): Unique item identifier for a bulk operation.
-  - `item` (object):
-    - `organizationId` (string/uuid): ID of the contact center organization. It is required to define for the following operations - All bulk save operations Long. max: 36.
+  - `item` (object): Entry Point schema.
+    - `organizationId` (string/uuid): ID of the contact center organization. This field is required for all bulk save operations. Long. max: 36.
     - `id` (string): ID of this contact center resource. It should not be specified when creating a new resource. However, it is mandatory when updating a resource.
     - `version` (integer/int32): The version of this resource. For a newly created resource, it will be 0 unless specified otherwise.
-    - `name` (string) (**requerido**): A unique name for the entry point within the organization. It is required only during a create or an update operation. Long. max: 80.
-    - `description` (string): A short description of the entry point. Long. max: 255.
+    - `name` (string) (**requerido**): A unique name for the entry point within the organization. It is required only during a create or an update operation.
+    - `description` (string): A short description of the entry point.
     - `entryPointType` (string) (**requerido**): Setting to indicate if this entry point is meant for incoming or outgoing contacts. Use uppercase. Can be set to either `INBOUND` or `OUTBOUND`. With Outbound Type, Only Telephony channel is supported. It is required only during a create or an update operation. Valores: INBOUND, OUTBOUND.
-    - `channelType` (string) (**requerido**): Setting to indicate the channel type. Use uppercase. Supported channel types are:    TELEPHONY, EMAIL, VIDEO, SOCIAL_CHANNEL, FAX, CHAT and OTHERS.  It is required only during a create or an update operation. Valores: TELEPHONY, EMAIL, FAX, CHAT, VIDEO, OTHERS, SOCIAL_CHANNEL.
-    - `socialChannelType` (string) (**requerido**): Setting to indicate the type of Social Channel.This setting is available only when channel type is SOCIAL_CHANNEL.Use uppercase. Can be set to either `MESSAGEBIRD` or `MESSENGER`. Valores: MESSAGEBIRD, MESSENGER, WHATSAPP, APPLE_BUSINESS_CHAT, GOOGLE_BUSINESS_MESSAGES.
+    - `channelType` (string) (**requerido**): Setting to indicate the channel type. Use uppercase. Supported channel types are:  `TELEPHONY`, `EMAIL`, `VIDEO`, `SOCIAL_CHANNEL`, `FAX`, `CHAT`, `WORK_ITEM` and `OTHERS`.  It is required only during a create or an update operation. Valores: TELEPHONY, EMAIL, FAX, CHAT, VIDEO, OTHERS, SOCIAL_CHANNEL, WORK_ITEM, CUSTOM_MESSAGING.
+    - `socialChannelType` (string): Setting to indicate the type of Social Channel.This setting is available only when channel type is `SOCIAL_CHANNEL`.Use uppercase. Can be set to either `MESSAGEBIRD` or `MESSENGER`. Valores: MESSAGEBIRD, MESSENGER, WHATSAPP, APPLE_BUSINESS_CHAT, GOOGLE_BUSINESS_MESSAGES.
     - `active` (boolean) (**requerido**): Used to toggle the state of the entrypoint from active to inactive and vice-versa. It is required only during a create or an update operation.
     - `serviceLevelThreshold` (integer/int32) (**requerido**): Allows to set the time that a customer request can be in a queue before the system flags it as outside the service level.    If the agent completes a customer service request within this time interval, the system considers it within the service level.  It is required only for a create or an update operation.
     - `maximumActiveContacts` (integer/int32) (**requerido**): Caps the maximum number of simultaneous calls for this entry point.  The system busies out any additional calls when the number of active calls exceeds this number.  It is required only for a create or an update operation.
-    - `controlFlowScriptUrl` (string) (**requerido**): The system automatically populates this field with the URL for this entry point or the default control script of the queue.It happens when you don’t configure the control script using the Webex Contact Center Routing Strategy module.This setting is available for the Telephony channel type.
-    - `overflowNumber` (string) (**requerido**): Allows to set the destination phone number to which the system diverts the customer calls when they exceed the Maximum Time in Queue   that has been set in the routing strategy.  This setting is applicable only for the Telephony channel type. Long. max: 40.
+    - `controlFlowScriptUrl` (string): The system automatically populates this field with the URL for this entry point or the default control script of the queue.It happens when you don’t configure the control script using the Webex Contact Center Routing Strategy module.This setting is available for the Telephony channel type.
+    - `overflowNumber` (string): Allows to set the destination phone number to which the system diverts the customer calls when they exceed the Maximum Time in Queue   that has been set in the routing strategy.  This setting is applicable only for the Telephony channel type.
     - `timezone` (string): (Optional) Any routing strategy for this entry point uses the time zone that you select here.
-    - `imiOrgType` (string) (**requerido**): Refers to the type of digital channels used by the org. It takes two values: IMI (if all channels used are IMI) and MIXED_MODE (if both native and IMI channels are used). Valores: MIXED_MODE, IMI.
-    - `assetId` (string) (**requerido**): ID of the asset in IMI that corresponds to this entrypoint.
+    - `imiOrgType` (string): Refers to the type of digital channels used by the org. It takes two values: IMI (if all channels used are IMI) and MIXED_MODE (if both native and IMI channels are used). Valores: MIXED_MODE, IMI.
+    - `assetId` (string): ID of the asset in IMI that corresponds to this entrypoint.
+    - `channelId` (string): ID of the custom channel (required when channelType is WORK_ITEM or CUSTOM_MESSAGING)
+    - `channelAssetId` (string): ID of the custom channel specific asset (required when channelType is WORK_ITEM or CUSTOM_MESSAGING)
     - `xspVersion` (string): (Optional) Used to subscribe for recording events. Long. max: 80.
     - `subscriptionId` (string): (Optional) Used to subscribe for recording events. Long. max: 80.
     - `routePointId` (string): The identifier of a route point of WxC which is similar to entry point of WxCC
-    - `flowId` (string):
-    - `flowTagId` (string):
-    - `musicOnHoldId` (string):
-    - `outdialQueueId` (string):
+    - `flowId` (string): Flow Id.
+    - `flowTagId` (string): Flow Tag Id.
+    - `musicOnHoldId` (string): Music On Hold Id.
+    - `outdialQueueId` (string): Outdial Queue Id.
     - `systemDefault` (boolean): Indicates whether the created resource is system created or not
     - `callbackEnabled` (boolean): Indicates whether the created resource is call back enabled or not
+    - `systemInternal` (boolean): Indicates whether the created resource is system created internal or not
     - `outdialTransferToQueueEnabled` (boolean): Indicates whether the resource is Default Outdial Transfer to Queue.
-    - `dnEpMappingCount` (integer/int64):
-    - `flowOverrideSettings` (array): Add a Flow override settings to entry-point. This feature enables non-flow developers and designers including Contact Center Supervisors and other Contact Center personnel to modify settings such as business hours and audio prompts within Control Hub using configurable parameters, bypassing the complexity of flow editing. Note that flow override settings are applicable only for telephony entry-point.
-      - `name` (string) (**requerido**):
-      - `type` (string) (**requerido**):
-      - `entityType` (string):
-      - `entityId` (string):
-      - `value` (string):
-    - `createdTime` (integer/int64) (solo lectura): Creation time(in epoch millis) of this resource.
-    - `lastUpdatedTime` (integer/int64) (solo lectura): Time(in epoch millis) when this resource was last updated.
-  - `requestAction` (string): Identifier for action type. Possible values can be SAVE and DELETE.
+    - `dnEpMappingCount` (integer/int64): Dn Ep Mapping Count.
+    - `logoType` (string): Logo type of the linked channel (present only when includeCustomChannelImageInfo=true) Valores: MOMENTUM, LOGO_URL.
+    - `logoIconName` (string): Momentum icon name of the linked channel (present only when includeCustomChannelImageInfo=true)
+    - `logoUrlVersioned` (string): Versioned logo URL of the linked channel (present only when includeCustomChannelImageInfo=true)
+    - `flowOverrideSettings` (array): List of Flow Override Settings.
+      - `name` (string) (**requerido**): Name.
+      - `type` (string) (**requerido**): Type.
+      - `entityType` (string): Entity Type.
+      - `entityId` (string): Entity Id.
+      - `value` (string): Value.
+    - `createdTime` (integer/int64): This is the created time of the entity.
+    - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
+  - `requestAction` (string): Identifier for action type. Possible values are `SAVE` and `DELETE`.
 
 ## Ejemplo de invocación
 ```bash
@@ -90,11 +96,119 @@ curl -X POST '/organization/<orgid>/entry-point/bulk' \
 
 ## Respuestas de error
 - **400**: The request was invalid and cannot be served. An accompanying error message will explain further
+  Ejemplo:
+```json
+{
+  "trackingId": "ccconfig_af9eecc5-0472-4549-9a83-2afdae0d4ba0",
+  "error": {
+    "key": "400",
+    "reason": "Test reason",
+    "message": [
+      {
+        "description": "Test error",
+        "code": "400",
+        "entity": "cc_user",
+        "references": []
+      }
+    ]
+  }
+}
+```
 - **401**: Unauthorized Operation
+  Ejemplo:
+```json
+{
+  "trackingId": "ccconfig_af9eecc5-0472-4549-9a83-2afdae0d4ba0",
+  "error": {
+    "key": "401",
+    "reason": "Test reason",
+    "message": [
+      {
+        "description": "Test error",
+        "code": "401",
+        "entity": "cc_user",
+        "references": []
+      }
+    ]
+  }
+}
+```
 - **403**: Operation is forbidden
+  Ejemplo:
+```json
+{
+  "trackingId": "ccconfig_af9eecc5-0472-4549-9a83-2afdae0d4ba0",
+  "error": {
+    "key": "403",
+    "reason": "Test reason",
+    "message": [
+      {
+        "description": "Test error",
+        "code": "403",
+        "entity": "cc_user",
+        "references": []
+      }
+    ]
+  }
+}
+```
 - **409**: Similar entity is already present
+  Ejemplo:
+```json
+{
+  "trackingId": "ccconfig_af9eecc5-0472-4549-9a83-2afdae0d4ba0",
+  "error": {
+    "key": "409",
+    "reason": "Test reason",
+    "message": [
+      {
+        "description": "Test error",
+        "code": "409",
+        "entity": "cc_user",
+        "references": []
+      }
+    ]
+  }
+}
+```
 - **429**: Too many requests have been sent in a given amount of time and the request has been rate limited
+  Ejemplo:
+```json
+{
+  "trackingId": "ccconfig_af9eecc5-0472-4549-9a83-2afdae0d4ba0",
+  "error": {
+    "key": "429",
+    "reason": "Test reason",
+    "message": [
+      {
+        "description": "Test error",
+        "code": "429",
+        "entity": "cc_user",
+        "references": []
+      }
+    ]
+  }
+}
+```
 - **500**: An Unexpected Error Occurred
+  Ejemplo:
+```json
+{
+  "trackingId": "ccconfig_af9eecc5-0472-4549-9a83-2afdae0d4ba0",
+  "error": {
+    "key": "500",
+    "reason": "Test reason",
+    "message": [
+      {
+        "description": "Test error",
+        "code": "500",
+        "entity": "cc_user",
+        "references": []
+      }
+    ]
+  }
+}
+```
 
 ## Contexto de la API
 The Webex Contact Center APIs allow developers to deeply integrate, configure, and manage cloud-based contact center solutions. These APIs cover agent lifecycle management, queue and routing configuration, customer journey tracking, and access to real-time and historical analytics. Use cases include embedding agent controls in custom UIs, automating workforce management, integrating with CRM and ticketing systems, and building custom reporting dashboards. The APIs empower organizations to deliver personalized, efficient customer experiences and optimize contact center operations.

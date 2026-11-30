@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.090537+00:00
+retrieved_at: 2026-11-30T15:10:46.836689+00:00
 ---
 
 # POST /organization/{orgid}/contact-service-queue/fetch-manually-assignable-queues
@@ -50,7 +50,7 @@ curl -X POST '/organization/<orgid>/contact-service-queue/fetch-manually-assigna
 
 ## Respuestas correctas
 **200**: Successfully fetched the manually assignable contact service queues for the given agent and team.
-- `data` (array): List of manually assignable contact service queues for the given agent and team.
+- `data` (array): Contact service queues eligible for manual contact assignment.
   - `organizationId` (string/uuid): ID of the contact center organization. This field is required for all bulk save operations. Long. max: 36.
   - `id` (string/uuid): Unique identifier of the contact service queue.
   - `version` (integer/int32): The version of this resource. For a newly created resource, it will be 0 unless specified otherwise.
@@ -58,6 +58,19 @@ curl -X POST '/organization/<orgid>/contact-service-queue/fetch-manually-assigna
   - `name` (string): Display name of the contact service queue.
   - `createdTime` (integer/int64): This is the created time of the entity.
   - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
+
+### Ejemplo — respuesta 200
+```json
+{
+  "data": [
+    {
+      "id": "26e2df70-0f77-41b8-8e8f-1d76e92c9638",
+      "name": "SupportQueue",
+      "channelType": "TELEPHONY"
+    }
+  ]
+}
+```
 
 ## Respuestas de error
 - **400**: The request was invalid and cannot be served. An accompanying error message will explain further

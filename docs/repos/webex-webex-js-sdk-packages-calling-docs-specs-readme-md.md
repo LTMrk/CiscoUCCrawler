@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/calling/doc
 repo: webex/webex-js-sdk
 ruta: packages/calling/docs/specs/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:55.642299+00:00
+retrieved_at: 2026-11-30T15:10:50.335369+00:00
 ---
 
 # webex-js-sdk — packages/calling/docs/specs/README.md
@@ -53,8 +53,8 @@ package is a library published to npm, so that artifact is omitted in `.sdd/mani
 | -------- | ---- | -------------- | ----- | ------ | ------------- |
 | Package | Architecture | `docs/architecture.md` | @webex/web-sdk | Active | 2026-11-16 |
 | Package | Agent entry | `AGENTS.md` | @webex/web-sdk | Active | 2026-11-16 |
-| 13 modules | Module | listed in the Module registry below | @webex/web-sdk | Active | 2026-11-16 |
-| `calling-client-sdk`, `line-sdk`, `call-sdk`, `call-history-sdk`, `call-recording-sdk`, `call-settings-sdk`, `contacts-sdk`, `voicemail-sdk`, `sdk-connector-sdk` | Contract (published) | `package.json` | @webex/web-sdk | Active | 2026-11-16 |
+| 14 modules | Module | listed in the Module registry below | @webex/web-sdk | Active | 2026-11-16 |
+| `calling-client-sdk`, `line-sdk`, `call-sdk`, `call-history-sdk`, `call-recording-sdk`, `call-queue-sdk`, `call-settings-sdk`, `contacts-sdk`, `voicemail-sdk`, `sdk-connector-sdk` | Contract (published) | `package.json` | @webex/web-sdk | Active | 2026-11-16 |
 | `registration-internal`, `caller-id-internal`, `metrics-internal`, `sdk-connector-internal`, `mobius-socket-internal` | Contract (internal) | each module's `types.ts`, indexed in the architecture | @webex/web-sdk | Active | 2026-11-16 |
 
 No repository-local incident/RCA index was found under `packages/calling/`. Add references here when an authoritative incident source is supplied.
@@ -65,6 +65,7 @@ No repository-local incident/RCA index was found under `packages/calling/`. Add 
 |---|---|---|---|
 | `src/CallHistory/` | createCallHistoryClient(webex, logger) -> ICallHistory | Partial | `src/CallHistory/docs/README.md` |
 | `src/CallRecording/` | createCallRecordingClient(webex, logger) -> ICallRecording | Partial | `src/CallRecording/docs/README.md` |
+| `src/CallQueue/` | createCallQueueClient(webex, logger, options) -> CallQueueClient | Untracked | `src/CallQueue/docs/README.md` |
 | `src/CallSettings/` | createCallSettingsClient(webex, logger) -> ICallSettings | Partial | `src/CallSettings/docs/README.md` |
 | `src/CallingClient/` | async createClient(webex, config?) resolves an ICallingClient | Partial | `src/CallingClient/docs/README.md` |
 | ↳ `src/CallingClient/calling/` | ICall and CallManager call lifecycle operations | Partial | `src/CallingClient/calling/docs/README.md` |

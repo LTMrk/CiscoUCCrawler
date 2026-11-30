@@ -10,7 +10,7 @@ tags: Address Book
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.062362+00:00
+retrieved_at: 2026-11-30T15:10:46.808772+00:00
 ---
 
 # GET /organization/{orgid}/v3/address-book

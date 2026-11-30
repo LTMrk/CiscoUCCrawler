@@ -13,10 +13,10 @@
     "https://developer.cisco.com/docs/axl-schema-reference/": {
       "content_sha": null,
       "doc_id": "developer-cisco-com-docs-axl-schema-reference-9b0bc00eea",
-      "fail_count": 7,
+      "fail_count": 8,
       "first_seen": "2026-09-27T10:51:53.947636+00:00",
-      "last_seen": "2026-11-16T12:37:54.479146+00:00",
-      "next_check": "2026-11-30T12:37:54.479149+00:00",
+      "last_seen": "2026-11-30T15:11:20.092247+00:00",
+      "next_check": "2026-12-14T15:11:20.092251+00:00",
       "status": "failed",
       "unchanged_runs": 0
     },
@@ -23521,6 +23521,26 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/14074-in-dial-peer-match.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-call-routing-dial-plans-14074-in-dial-peer-match-mobi-a470c175a0",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:11:33.544441+00:00",
+      "last_seen": "2026-11-30T15:11:33.544451+00:00",
+      "next_check": "2026-12-01T15:11:33.544454+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/42720-configuring-cor.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-call-routing-dial-plans-42720-configuring-cor-epub-a901aca6e7",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:11:37.899859+00:00",
+      "last_seen": "2026-11-30T15:11:37.899872+00:00",
+      "next_check": "2026-12-01T15:11:37.899876+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/42720-configuring-cor.html": {
       "content_sha": "16f4fc409756b9390fe546a47212b3b8a7bbf22e4b2e1f2735d087047c86886d",
       "doc_id": "www-cisco-com-c-en-us-support-docs-voice-call-routing-dial-plans-42720-configuring-cor-html-832089bfb1",
@@ -23534,6 +23554,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/42720-configuring-cor.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-call-routing-dial-plans-42720-configuring-cor-mobi-08c4206f1d",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:11:42.143902+00:00",
+      "last_seen": "2026-11-30T15:11:42.143916+00:00",
+      "next_check": "2026-12-01T15:11:42.143921+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/61083-voice-transla-rules.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-call-routing-dial-plans-61083-voice-transla-rules-epub-19b856061a",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:11:46.439823+00:00",
+      "last_seen": "2026-11-30T15:11:46.439833+00:00",
+      "next_check": "2026-12-01T15:11:46.439836+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/61083-voice-transla-rules.html": {
       "content_sha": "09021dbf7ef4d59a91e4634eb8fbe5c9d4618a4f681781e25f10fac5ca7839f3",
       "doc_id": "www-cisco-com-c-en-us-support-docs-voice-call-routing-dial-plans-61083-voice-transla-rules-html-2b7677e467",
@@ -23545,6 +23585,16 @@
       "last_seen": "2026-09-28T10:49:40.688371+00:00",
       "next_check": "2026-09-29T10:49:40.688371+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/61083-voice-transla-rules.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-call-routing-dial-plans-61083-voice-transla-rules-mobi-6fd7248c76",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:11:50.618020+00:00",
+      "last_seen": "2026-11-30T15:11:50.618030+00:00",
+      "next_check": "2026-12-01T15:11:50.618034+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/voice/call-routing-dial-plans/64020-number-voice-translation-profiles.html": {
@@ -23584,6 +23634,16 @@
       "last_seen": "2026-09-27T12:53:13.681687+00:00",
       "next_check": "2026-09-28T12:53:13.681687+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/support/docs/voice/digital-ccs/14072-direct-inward-dial.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-docs-voice-digital-ccs-14072-direct-inward-dial-epub-dc862fe1c5",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T15:11:54.789547+00:00",
+      "last_seen": "2026-11-30T15:11:54.789560+00:00",
+      "next_check": "2026-12-01T15:11:54.789565+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/voice/digital-ccs/14072-direct-inward-dial.html": {
@@ -25463,8 +25523,8 @@
       "fail_count": 0,
       "first_seen": "2026-09-27T15:05:28.936156+00:00",
       "http_status": 302,
-      "last_seen": "2026-11-23T14:22:46.323782+00:00",
-      "next_check": "2026-11-24T14:22:46.323782+00:00",
+      "last_seen": "2026-11-30T15:11:24.944531+00:00",
+      "next_check": "2026-12-01T15:11:24.944531+00:00",
       "redirect_to": "https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/series.html",
       "status": "redirect",
       "unchanged_runs": 0
@@ -25657,8 +25717,8 @@
       "fail_count": 0,
       "first_seen": "2026-08-24T22:16:54.567413+00:00",
       "http_status": 302,
-      "last_seen": "2026-11-23T14:22:50.099488+00:00",
-      "next_check": "2026-11-24T14:22:50.099488+00:00",
+      "last_seen": "2026-11-30T15:11:29.128503+00:00",
+      "next_check": "2026-12-01T15:11:29.128503+00:00",
       "redirect_to": "https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/series.html",
       "status": "redirect",
       "unchanged_runs": 0
@@ -114422,10 +114482,10 @@
       "first_seen": "2026-08-21T01:10:47.336569+00:00",
       "last_changed": "2026-11-23T14:22:54.360614+00:00",
       "last_modified": null,
-      "last_seen": "2026-11-23T14:22:54.360614+00:00",
-      "next_check": "2026-11-24T14:22:54.360614+00:00",
+      "last_seen": "2026-11-30T15:11:33.304577+00:00",
+      "next_check": "2026-12-02T15:11:33.304577+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_roadmap.html": {
       "content_sha": "1871145ef4245ba8365e368b3b33378896d6c5fc976f238c7d74c11b0d5ebb2e",
@@ -185603,5 +185663,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-23T14:50:51.845390+00:00"
+  "updated_at": "2026-11-30T15:11:54.867077+00:00"
 }

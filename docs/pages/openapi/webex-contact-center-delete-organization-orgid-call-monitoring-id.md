@@ -10,7 +10,7 @@ tags: Call Monitoring Request
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.080233+00:00
+retrieved_at: 2026-11-30T15:10:46.825620+00:00
 ---
 
 # DELETE /organization/{orgid}/call-monitoring/{id}

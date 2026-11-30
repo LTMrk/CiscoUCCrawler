@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/calling/doc
 repo: webex/webex-js-sdk
 ruta: packages/calling/docs/index.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:55.474930+00:00
+retrieved_at: 2026-11-30T15:10:50.148939+00:00
 ---
 
 # webex-js-sdk — packages/calling/docs/index.md
@@ -34,6 +34,7 @@ Doc map for developers and agents.
 - WebRTC call management (dial, answer, hold, transfer, mute, DTMF)
 - Call history retrieval and management
 - Call recording retrieval and deletion
+- Call queue agent status, membership, and events
 - Call settings (forwarding, voicemail configuration)
 - Contacts resolution (SCIM, People API)
 - Voicemail management (list, playback, delete, transcription)
@@ -81,6 +82,7 @@ flowchart TD
     SDK --> CC[CallingClient]
     SDK --> CH[CallHistory]
     SDK --> CR[CallRecording]
+    SDK --> CQ[CallQueue]
     SDK --> CS[CallSettings]
     SDK --> CT[Contacts]
     SDK --> VM[Voicemail]
