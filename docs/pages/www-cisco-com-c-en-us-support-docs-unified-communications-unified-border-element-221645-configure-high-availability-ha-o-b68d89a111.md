@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-border-element-221645-configure-high-availability-ha-o-b68d89a111
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube.html
-retrieved_at: 2026-08-16T15:55:17.802428+00:00
+retrieved_at: 2026-11-30T15:38:30.597625+00:00
 ---
 
 Configure High Availability (HA) on CUBE Routers
@@ -232,3 +232,43 @@ Initial Release
 |---|---|---|
 | 2.0 | 07-Aug-2026 | Updated Introduction, spelling, grammar, inserted horizontal lines to separate sections for readability, updated alt text, fixed CCW errors. |
 | 1.0 | 07-Feb-2024 | Initial Release |
+
+## Figuras
+
+![note-icon](https://www.cisco.com/c/dam/en/us/td/i/templates/note.gif)
+
+![Network Diagram](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-00.png)
+
+![Checkpointing Configuration on CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-01.png)
+
+![Interface Status Tracking Commands on CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-02.png)
+
+![Interface Status Tracking Commands on CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-03.png)
+
+![Assign Tracked Interfaces to the Redundancy Group on CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-04.png)
+
+![Assign the Tracked Interfaces to the Redundancy Group on CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-05.png)
+
+![LAN-Side Virtual IP (VIP) Configuration on CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-06.png)
+
+![LAN-Side Virtual IP (VIP) Configuration on CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-07.png)
+
+![WAN Side Virtual IP (VIP) Configuration on CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-08.png)
+
+![WAN Side Virtual IP (VIP) Configuration on CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-09.png)
+
+![Enable CUBE Redundancy on CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-10.png)
+
+![Enable CUBE Redundancy on CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-11.png)
+
+![Save Configuration and Reboot CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-12.png)
+
+![Save Configuration and Reboot CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-13.png)
+
+![Output of Command 'show redundancy application group 1' from CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-14.png)
+
+![Output of Command 'show redundancy application group 1' from CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-15.png)
+
+![Output of Command 'show redundancy application if-mgr group 1' from CUBE-1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-16.png)
+
+![Output of Command 'show redundancy application if-mgr group 1' from CUBE-2](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/221645-configure-high-availability-ha-on-cube-17.png)

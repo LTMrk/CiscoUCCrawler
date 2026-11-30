@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-border-element-200412-dtmf-relay-and-interworking-on-c-3cb74fdb8a
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE.html
-retrieved_at: 2026-08-16T15:55:55.482124+00:00
+retrieved_at: 2026-11-30T15:38:22.697208+00:00
 ---
 
 Configure DTMF Relay on CUBE
@@ -661,3 +661,19 @@ Initial Release
 | 2.0 | 15-May-2023 | Added Alt Text and Background Info.
 Updated Introduction, Branding Requirements, SEO, Machine Translation, Style Requirements, Gerunds, and Formatting |
 | 1.0 | 30-Mar-2016 | Initial Release |
+
+## Figuras
+
+![Digit-Drop Interworking Table](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE-00.jpeg)
+
+![SIP Unsolicited](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE-01.png)
+
+![MTP Resources Required by CUCM](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE-02.png)
+
+![DTMF Relay Negotiation](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE-03.png)
+
+![DTMF Relay Transmission](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE-04.png)
+
+![DTMF Relay Negotiation](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE-05.png)
+
+![DTMF Relay Transmission](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/200412-DTMF-Relay-and-Interworking-on-CUBE-06.png)

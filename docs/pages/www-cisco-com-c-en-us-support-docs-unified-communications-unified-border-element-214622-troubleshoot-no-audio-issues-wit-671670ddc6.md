@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-border-element-214622-troubleshoot-no-audio-issues-wit-671670ddc6
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-border-element/214622-troubleshoot-no-audio-issues-with-hairpi.html
-retrieved_at: 2026-09-08T02:03:55.499924+00:00
+retrieved_at: 2026-11-30T15:38:52.271073+00:00
 ---
 
 Troubleshoot No-way Audio Issue with Hairpin Calls on CUBE
@@ -222,3 +222,17 @@ Initial Release
 | Revision | Publish Date | Comments |
 |---|---|---|
 | 1.0 | 19-Jul-2023 | Initial Release |
+
+## Figuras
+
+![topology](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/214622-troubleshoot-no-audio-issues-with-hairpi-00.png)
+
+![Topology 1](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/214622-troubleshoot-no-audio-issues-with-hairpi-01.png)
+
+![mtp](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/214622-troubleshoot-no-audio-issues-with-hairpi-02.png)
+
+![rtp](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/214622-troubleshoot-no-audio-issues-with-hairpi-03.png)
+
+![RTP flow](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/214622-troubleshoot-no-audio-issues-with-hairpi-04.png)
+
+![RTP flow](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/214622-troubleshoot-no-audio-issues-with-hairpi-05.png)

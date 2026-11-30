@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-117300-configure-cu-3efce511c6
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00.html
-retrieved_at: 2026-08-16T15:56:24.144642+00:00
+retrieved_at: 2026-11-30T15:38:01.786391+00:00
 ---
 
 Configure CUCM to CUBE Integration - Configuration Example
@@ -109,3 +109,29 @@ Initial Release
 | Revision | Publish Date | Comments |
 |---|---|---|
 | 1.0 | 13-Feb-2014 | Initial Release |
+
+## Figuras
+
+![117300-configure-cube-01](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-00.jpeg)
+
+![117300-configure-cube-02](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-01.jpeg)
+
+![117300-configure-cube-03](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-02.jpeg)
+
+![117300-configure-cube-04](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-03.jpeg)
+
+![117300-configure-cube-05](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-04.jpeg)
+
+![117300-configure-cube-06](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-05.jpeg)
+
+![117300-configure-cube-07](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-06.jpeg)
+
+![117300-configure-cube-08](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-07.jpeg)
+
+![117300-configure-cube-09](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-08.jpeg)
+
+![117300-configure-cube-10](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-09.jpeg)
+
+![117300-configure-cube-11](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-10.jpeg)
+
+![117300-configure-cube-12](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/117300-configure-cube-00-11.jpeg)

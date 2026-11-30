@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-conferencing-meeting-server-210530-configure-cisco-meeting-server-call-brid-html-5f609a650f
 source_url: https://www.cisco.com/c/en/us/support/docs/conferencing/meeting-server/210530-configure-cisco-meeting-server-call-brid.html
-retrieved_at: 2026-08-18T23:48:25.394534+00:00
+retrieved_at: 2026-11-30T15:35:24.403625+00:00
 ---
 
 Configure Meeting Server (CMS) Call Bridge Database Cluster
@@ -231,3 +231,13 @@ Initial Release
 | Revision | Publish Date | Comments |
 |---|---|---|
 | 1.0 | 20-Oct-2017 | Initial Release |
+
+## Figuras
+
+![alt-tag-for-image](https://www.cisco.com/c/dam/en/us/support/docs/conferencing/meeting-server/210530-configure-cisco-meeting-server-call-brid-00.png)
+
+![alt-tag-for-image](https://www.cisco.com/c/dam/en/us/support/docs/conferencing/meeting-server/210530-configure-cisco-meeting-server-call-brid-01.png)
+
+![alt-tag-for-image](https://www.cisco.com/c/dam/en/us/support/docs/conferencing/meeting-server/210530-configure-cisco-meeting-server-call-brid-02.png)
+
+![alt-tag-for-image](https://www.cisco.com/c/dam/en/us/support/docs/conferencing/meeting-server/210530-configure-cisco-meeting-server-call-brid-03.png)

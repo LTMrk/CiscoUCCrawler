@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-conferencing-meeting-server-214618-generate-csr-and-apply-certificates-to-c-html-b1dd16cd27
 source_url: https://www.cisco.com/c/en/us/support/docs/conferencing/meeting-server/214618-generate-csr-and-apply-certificates-to-c.html
-retrieved_at: 2026-08-18T23:48:59.400467+00:00
+retrieved_at: 2026-11-30T15:35:20.480722+00:00
 ---
 
 Generate CSR and Apply Certificates to CMS
@@ -256,3 +256,9 @@ Initial Release
 | 3.0 | 20-Aug-2024 | Formatting for recertification. |
 | 2.0 | 24-Apr-2023 | Recertification. |
 | 1.0 | 06-Oct-2021 | Initial Release |
+
+## Figuras
+
+![Full Chain](https://www.cisco.com/c/dam/en/us/support/docs/conferencing/meeting-server/214618-generate-csr-and-apply-certificates-to-c-00.png)
+
+![note-icon](https://www.cisco.com/c/dam/en/us/td/i/templates/note.gif)

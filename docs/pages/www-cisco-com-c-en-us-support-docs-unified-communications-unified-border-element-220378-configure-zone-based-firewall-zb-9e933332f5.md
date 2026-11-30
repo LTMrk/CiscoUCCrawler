@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-border-element-220378-configure-zone-based-firewall-zb-9e933332f5
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-border-element/220378-configure-zone-based-firewall-zbfw-co.html
-retrieved_at: 2026-09-08T02:03:50.938322+00:00
+retrieved_at: 2026-11-30T15:38:47.581577+00:00
 ---
 
 Configure Zone-Based Firewall (ZBFW) co-located with Cisco Unified Border Element (CUBE) Enterprise
@@ -321,3 +321,7 @@ Initial Release
 | Revision | Publish Date | Comments |
 |---|---|---|
 | 1.0 | 10-Apr-2023 | Initial Release |
+
+## Figuras
+
+![Bug-Preview for CSCwe66293](https://techzone.cisco.com/html/assets/mag.gif)

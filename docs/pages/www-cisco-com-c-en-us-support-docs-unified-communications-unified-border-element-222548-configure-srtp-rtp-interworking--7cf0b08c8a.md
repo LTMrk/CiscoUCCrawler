@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-unified-communications-unified-border-element-222548-configure-srtp-rtp-interworking--7cf0b08c8a
 source_url: https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-border-element/222548-configure-srtp-rtp-interworking-on-cube.html
-retrieved_at: 2026-08-16T15:55:46.996522+00:00
+retrieved_at: 2026-11-30T15:38:43.419653+00:00
 ---
 
 Configure SRTP-RTP Interworking on CUBE
@@ -341,3 +341,9 @@ Initial Release
 | Revision | Publish Date | Comments |
 |---|---|---|
 | 1.0 | 28-Oct-2024 | Initial Release |
+
+## Figuras
+
+![note-icon](https://www.cisco.com/c/dam/en/us/td/i/templates/note.gif)
+
+![Network Diagram](https://www.cisco.com/c/dam/en/us/support/docs/unified-communications/unified-border-element/222548-configure-srtp-rtp-interworking-on-cube-00.png)
