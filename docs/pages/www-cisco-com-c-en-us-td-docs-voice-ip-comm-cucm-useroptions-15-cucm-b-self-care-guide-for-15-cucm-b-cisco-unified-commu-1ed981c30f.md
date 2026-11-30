@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-useroptions-15-cucm-b-self-care-guide-for-15-cucm-b-cisco-unified-commu-1ed981c30f
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/useroptions/15/cucm_b_self-care-guide-for-15/cucm_b_cisco-unified-communications-self-care_125SU1_chapter_01.html
-retrieved_at: 2026-08-16T20:52:56.467632+00:00
+retrieved_at: 2026-11-30T16:02:25.385775+00:00
 ---
 
 Cisco Unified Communications Self Care Portal User Guide, Release 15
@@ -114,3 +114,7 @@ Edit a phone setting, update the name and description of your additional phone, 
 |  | Linked | Share an updated setting with your other phones. |
 |  | Unlinked | Unshare an updated setting with your other phones. |
 |  | Settings | Edit a phone setting, update the name and description of your additional phone, and download a phone manual. |
+
+## Figuras
+
+![Figure 1. Self Care Portal Interface](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394048.tif/_jcr_content/renditions/394048.jpg)

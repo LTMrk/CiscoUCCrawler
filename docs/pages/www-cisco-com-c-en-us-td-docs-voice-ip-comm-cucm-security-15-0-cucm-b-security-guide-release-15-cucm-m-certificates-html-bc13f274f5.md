@@ -1,14 +1,14 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-security-15-0-cucm-b-security-guide-release-15-cucm-m-certificates-html-bc13f274f5
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/15_0/cucm_b_security-guide-release-15/cucm_m_certificates.html
-retrieved_at: 2026-09-14T14:18:23.856906+00:00
+retrieved_at: 2026-11-30T16:01:05.918915+00:00
 ---
 
 Security Guide for Cisco Unified Communications Manager, Release 15 and SUs
 
 # Security Guide for Cisco Unified Communications Manager, Release 15 and SUs
 
-Updated: April 6, 2026
+Updated: October 14, 2026
 
 Chapter: Certificates
 
@@ -99,7 +99,7 @@ Manufacture Installed Certificate (MIC)
 
 MICs are signed by Cisco Manufacturing CA and we automatically install this certificate in supported Cisco Unified IP Phone .
 
-MICs authenticate with CiscoCertificate Authority Proxy Function (CAPF) for Locally Significant Certificates (LSC) installation
+MICs authenticate with Cisco Certificate Authority Proxy Function (CAPF) for Locally Significant Certificates (LSC) installation
                                                 or download an encrypted configuration file. Cannot use after expiry, as administrators can’t modify, delete, or revoke the
                                                 certificates.
 
@@ -139,6 +139,11 @@ ACT2_SUDI_CA
 MIC root certificates that stay in the CAPF trust store get used for certificate upgrades. For information on updating the Unified Communications Manager trust store and managing certificates, see Administration Guide for Cisco Unified Communications Manager .
 
 CAP-RTP-001 and CAP-RTP-002 certificates are removed from Unified Communications Manager.
+
+In Unified Communications Manager Release 12.5.1SU2 and earlier, the Secure Onboarding feature doesn’t work if you remove
+                                                the Cisco Manufacturing certificates from the CallManger-trust store, because it can’t validate the Manufacture Installed
+                                                Certificates (MICs) from phones. However, this feature works from Unified Communications Manager Release 12.5.1SU3 onwards,
+                                                because it uses the CAPF-trust store to validate the MICs from phones.
 
 #### Server Certificate Types
 
@@ -368,6 +373,192 @@ Y
 
 Important
 
+The following table is applicable from Release 15SU5 onwards.
+
+Multi server
+
+Extended Key Usage
+
+Key Usage
+
+Server Authentication
+
+(1.3.6.1.5.5.7.3.1)
+
+Client Authentication
+
+(1.3.6.1.5.5.7.3.2)
+
+IP security end system
+
+(1.3.6.1.5.5.7.3.5)
+
+Digital Signature
+
+Key Encipherment
+
+Data Encipherment
+
+Key Cert Sign
+
+Key Agreement
+
+CallManager
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+Y
+
+CallManager-client
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+Y
+
+CallManager-ECDSA
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+CallManager-client-ECDSA
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+CAPF (publisher only)
+
+N
+
+Y
+
+Y
+
+Y
+
+N
+
+Y
+
+ipsec
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+tomcat
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+tomcat-client
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+tomcat-ECDSA
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+tomcat-client-ECDSA
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+TVS
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Important
+
 The following table is applicable only until Release 15SU4.
 
 Ensure that ‘Data Encipherment’ bit is not changed or removed as part of the CA-signing certificate process.
@@ -523,6 +714,262 @@ Y
 tomcat-ECDSA
 
 Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+Important
+
+The following table is applicable from Release 15SU5 onwards.
+
+Multi server
+
+Extended Key Usage
+
+Key Usage
+
+Server Authentication
+
+(1.3.6.1.5.5.7.3.1)
+
+Client Authentication
+
+(1.3.6.1.5.5.7.3.2)
+
+IP security end system
+
+(1.3.6.1.5.5.7.3.5)
+
+Digital Signature
+
+Key Encipherment
+
+Data Encipherment
+
+Key Cert Sign
+
+Key Agreement
+
+cup
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+cup-ECDSA
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+cup-xmpp
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+cup-xmpp-ECDSA
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+cup-xmpp-s2s
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+cup-xmpp-s2s-ECDSA
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+ipsec
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+tomcat
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+tomcat-ECDSA
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+tomcat-client
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+tomcat-client-ECDSA
+
+Y
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+cup-client
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+cup-client-ECDSA
+
+N
+
+Y
+
+Y
+
+Y
+
+N
+
+N
+
+cup-xmpp-s2s-client
+
+N
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+cup-xmpp-s2s-client-ECDSA
+
+N
 
 Y
 
@@ -807,6 +1254,34 @@ Callmanager-ecdsa common name: <host-name>-EC-ms.<domain>
 Callmanager common name: <host-name>-ms.<domain>
 ```
 
+Important
+
+From Release 15SU5 onwards, a few client-units have been added.
+
+```
+CallManager-client-ECDSA 
+common name: <hostname>-client-EC-ms.<domain>
+```
+
+When you select this field to add a Tomcat-client-ECDSA certificate for multi server, the syntax is:
+
+```
+Tomcat-client-ECDSA
+common name: <hostname>-client-EC-ms.<domain>
+```
+
+When you select this field to add a Tomcat-client-ECDSA certificate for a single server the syntax is:
+
+```
+Tomcat-client-ECDSA single san csr
+common name: <hostname>-client-EC.<domain>
+```
+
+```
+Tomcat-client single san csr 
+common name: <hostname>-client.<domain>
+```
+
 Common Name / Common Name_SerialNumber
 
 Important
@@ -817,6 +1292,10 @@ Displays the common name or the common name appended with the serial number of t
                                                    is the file name of the certificate.
 
 Shows the name of the Unified Communications Manager application that you selected in the Distribution field by default.
+
+Important
+
+From Release 15SU5 onwards, this field cannot be edited.
 
 Include OU in CSR
 
@@ -951,11 +1430,29 @@ CAPF
 
 TVS
 
+Important
+
+From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to RSA .
+
+tomcat-client
+
+CallManager-client
+
 When you choose any of the following options, the Key Type field is automatically set to EC (Elliptical Curve).
 
 tomcat-ECDSA
 
 CallManager-ECDSA
+
+Important
+
+From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to EC (Elliptical Curve).
+
+tomcat-client-ECDSA
+
+CallManager-client-ECDSA
 
 Distribution
 
@@ -1054,6 +1551,10 @@ Regenerating a
                                                 			 overwrites the existing certificate, including a third-party signed certificate
                                                 			 if one was uploaded.
 
+If the server (tomcat/tomcat-ECDSA) certificate was previously used as a client certificate, you must regenerate both the
+                                                server and client certificates upon server certificate regeneration, unless you intend to continue reusing the server certificate
+                                                as a client.
+
 Step 1
 
 From Cisco
@@ -1115,6 +1616,18 @@ Cisco Tomcat Services,  Cisco Intercluster Lookup Service, Cisco Location Bandwi
 
 If SAML SSO is enabled with Tomcat certificate, you must re-provision the SP metadata on the IDP.
 
+Important
+
+Applicable from Release 15SU5 onwards.
+
+Tomcat-client
+
+Tomcat-client-ECDSA
+
+This certificate contains the Client Authentication EKU and is used by web services for mutual TLS connections.
+
+Cisco Tomcat Services, Cisco UDS Tomcat, and Cisco AXL Tomcat web services.
+
 tomcat-ECDSA
 
 This certificate is used by WebServices, Cisco DRF Services, and Cisco CallManager Services when SIP Oauth mode is enabled.
@@ -1151,6 +1664,20 @@ Restart of the mentioned services after this are applicable from Release 14 SU1 
 CallManager: HAProxy Service - update CTL file if the server is in secure mode.
 
 CallManager-ECDSA: Cisco CallManager Service and HAProxy Service.
+
+Important
+
+Applicable from Release 15SU5 onwards.
+
+CallManager-client
+
+CallManager-client-ECDSA
+
+This is used for SIP, SIP trunk, SCCP, TFTP, and so on.
+
+Restart of the mentioned services after this are applicable from Release 15SU5 onwards:
+
+Cisco CallManager Service and HAProxy Service.
 
 CAPF
 
@@ -1359,6 +1886,11 @@ Phones are uploaded with the new ITLRecovery Certificate after the reset.
 
 ##### Tomcat Certificate
                                  	 Regeneration
+
+Before regenerating the Tomcat or Tomcat-ECDSA certificate, verify that each root and intermediate CA certificate in the trust
+                                                   store has a unique full Subject Distinguished Name (Subject DN); check the full name, not only the Common Name (CN). If two
+                                                   CA certificates have the same Subject DN, the most recently uploaded certificate will be used, and the older certificate will
+                                                   be deleted.
 
 To regenerate the Tomcat certificate, perform the following steps:
 
@@ -1914,7 +2446,7 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 
 | Phone Certificates | Description |
 |---|---|
-| Manufacture Installed Certificate (MIC) | MICs are signed by Cisco Manufacturing CA and we automatically install this certificate in supported Cisco Unified IP Phone . MICs authenticate with CiscoCertificate Authority Proxy Function (CAPF) for Locally Significant Certificates (LSC) installation
+| Manufacture Installed Certificate (MIC) | MICs are signed by Cisco Manufacturing CA and we automatically install this certificate in supported Cisco Unified IP Phone . MICs authenticate with Cisco Certificate Authority Proxy Function (CAPF) for Locally Significant Certificates (LSC) installation
                                                 or download an encrypted configuration file. Cannot use after expiry, as administrators can’t modify, delete, or revoke the
                                                 certificates. |
 | Locally Significant Certificates (LSC) | Cisco Unified IP Phone s require an LSC to operate in secure mode and is used for authentication and encryption. They are signed by CAPF, Online
@@ -1932,9 +2464,9 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 |---|---|
 
 | Note | In Unified Communications Manager Release 12.5.1SU2 and earlier, the Secure Onboarding feature doesn’t work if you remove
-                                             the Cisco Manufacturing certificates from the CallManger-trust store, because it can’t validate the Manufacture Installed
-                                             Certificates (MICs) from phones. However, this feature works from Unified Communications Manager Release 12.5.1SU3 onwards,
-                                             because it uses the CAPF-trust store to validate the MICs from phones. |
+                                                the Cisco Manufacturing certificates from the CallManger-trust store, because it can’t validate the Manufacture Installed
+                                                Certificates (MICs) from phones. However, this feature works from Unified Communications Manager Release 12.5.1SU3 onwards,
+                                                because it uses the CAPF-trust store to validate the MICs from phones. |
 |---|---|
 
 | Certificate Type | Description |
@@ -1967,6 +2499,24 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 | tomcat tomcat-ECDSA | Y | Y | Y |  | Y | N | Y |  |  |
 | TVS | Y | Y | Y |  | Y | Y | Y |  |  |
 
+| Important | The following table is applicable from Release 15SU5 onwards. |
+|---|---|
+
+|  | Multi server | Extended Key Usage | Key Usage |
+|---|---|---|---|
+| Server Authentication (1.3.6.1.5.5.7.3.1) | Client Authentication (1.3.6.1.5.5.7.3.2) | IP security end system (1.3.6.1.5.5.7.3.5) | Digital Signature | Key Encipherment | Data Encipherment | Key Cert Sign | Key Agreement |
+| CallManager | Y | Y | Y |  | Y | N | Y |  |  |
+| CallManager-client | Y | Y | Y |  | Y | N | Y |  |  |
+| CallManager-ECDSA | Y | Y | Y |  | Y | N | N |  |  |
+| CallManager-client-ECDSA | Y | Y | Y |  | Y | N | N |  |  |
+| CAPF (publisher only) | N | Y | Y |  | Y | N |  | Y |  |
+| ipsec | N | Y | Y | Y | Y | Y | Y |  |  |
+| tomcat | Y | Y | Y |  | Y | Y | Y |  |  |
+| tomcat-client | Y | Y | Y |  | Y | Y | Y |  |  |
+| tomcat-ECDSA | Y | Y |  |  | Y | N | N |  |  |
+| tomcat-client-ECDSA | Y | Y | Y |  | Y | N | N |  |  |
+| TVS | Y | Y | Y |  | Y | Y | Y |  |  |
+
 | Important | The following table is applicable only until Release 15SU4. |
 |---|---|
 
@@ -1985,6 +2535,28 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 | ipsec | N | Y | Y | Y | Y | Y | Y |  |  |
 | tomcat | Y | Y | Y |  | Y | Y | Y |  |  |
 | tomcat-ECDSA | Y | Y | Y |  | Y | N | N |  |  |
+
+| Important | The following table is applicable from Release 15SU5 onwards. |
+|---|---|
+
+|  | Multi server | Extended Key Usage | Key Usage |
+|---|---|---|---|
+| Server Authentication (1.3.6.1.5.5.7.3.1) | Client Authentication (1.3.6.1.5.5.7.3.2) | IP security end system (1.3.6.1.5.5.7.3.5) | Digital Signature | Key Encipherment | Data Encipherment | Key Cert Sign | Key Agreement |
+| cup | N | Y | Y | Y | Y | Y | Y |  |  |
+| cup-ECDSA | N | Y | Y | Y | Y | N | N |  |  |
+| cup-xmpp | N | Y | Y | Y | Y | Y | Y |  |  |
+| cup-xmpp-ECDSA | N | Y | Y | Y | Y | N | N |  |  |
+| cup-xmpp-s2s | N | Y | Y | Y | Y | Y | Y |  |  |
+| cup-xmpp-s2s-ECDSA | N | Y | Y | Y | Y | N | N |  |  |
+| ipsec | N | Y | Y | Y | Y | Y | Y |  |  |
+| tomcat | Y | Y | Y |  | Y | Y | Y |  |  |
+| tomcat-ECDSA | Y | Y | Y |  | Y | N | N |  |  |
+| tomcat-client | Y | Y | Y |  | Y | Y | Y |  |  |
+| tomcat-client-ECDSA | Y | Y | Y |  | Y | N | N |  |  |
+| cup-client | N | Y | Y |  | Y | Y | Y |  |  |
+| cup-client-ECDSA | N | Y | Y |  | Y | N | N |  |  |
+| cup-xmpp-s2s-client | N | Y | Y |  | Y | Y | Y |  |  |
+| cup-xmpp-s2s-client-ECDSA | N | Y | Y |  | Y | N | N |  |  |
 
 | Note | The Bulk Certificate Export method only works if both clusters are online with network connectivity while the phones are being
                                                 migrated. |
@@ -2091,10 +2663,24 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 | Field | Description |
 |---|---|
 | Certificate Purpose | From the drop-down list, select a value: tomcat tomcat-ECDSA tomcat-client tomcat-client-ECDSA ipsec CallManager-ECDSA CallManager CallManager-client CallManager-client-ECDSA CAPF TVS |
-| Distribution | Select a Unified Communications Manager server. When you select this field for multiserver for ECDSA, the syntax is: Callmanager-ecdsa common name: <host-name>-EC-ms.<domain> When you select this field for multiserver for RSA, the syntax is: Callmanager common name: <host-name>-ms.<domain> |
+| Distribution | Select a Unified Communications Manager server. When you select this field for multiserver for ECDSA, the syntax is: Callmanager-ecdsa common name: <host-name>-EC-ms.<domain> When you select this field for multiserver for RSA, the syntax is: Callmanager common name: <host-name>-ms.<domain> Important From Release 15SU5 onwards, a few client-units have been added. When you select this field to add a CallManager-client-ECDSA certificate for multi server, the syntax is: CallManager-client-ECDSA 
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for multi server, the syntax is: Tomcat-client-ECDSA
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for a single server the syntax is: Tomcat-client-ECDSA single san csr
+common name: <hostname>-client-EC.<domain> When you select this field to add a Tomcat-client certificate for a single server, the syntax is Tomcat-client single san csr 
+common name: <hostname>-client.<domain> | Important | From Release 15SU5 onwards, a few client-units have been added. When you select this field to add a CallManager-client-ECDSA certificate for multi server, the syntax is: CallManager-client-ECDSA 
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for multi server, the syntax is: Tomcat-client-ECDSA
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for a single server the syntax is: Tomcat-client-ECDSA single san csr
+common name: <hostname>-client-EC.<domain> When you select this field to add a Tomcat-client certificate for a single server, the syntax is Tomcat-client single san csr 
+common name: <hostname>-client.<domain> |
+| Important | From Release 15SU5 onwards, a few client-units have been added. When you select this field to add a CallManager-client-ECDSA certificate for multi server, the syntax is: CallManager-client-ECDSA 
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for multi server, the syntax is: Tomcat-client-ECDSA
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for a single server the syntax is: Tomcat-client-ECDSA single san csr
+common name: <hostname>-client-EC.<domain> When you select this field to add a Tomcat-client certificate for a single server, the syntax is Tomcat-client single san csr 
+common name: <hostname>-client.<domain> |
 | Common Name / Common Name_SerialNumber | Important Supported from Release 14SU1 onwards. Displays the common name or the common name appended with the serial number of the certificate. Common Name or Common Name_SerialNumber
-                                                   is the file name of the certificate. Shows the name of the Unified Communications Manager application that you selected in the Distribution field by default. | Important | Supported from Release 14SU1 onwards. |
+                                                   is the file name of the certificate. Shows the name of the Unified Communications Manager application that you selected in the Distribution field by default. Important From Release 15SU5 onwards, this field cannot be edited. | Important | Supported from Release 14SU1 onwards. | Important | From Release 15SU5 onwards, this field cannot be edited. |
 | Important | Supported from Release 14SU1 onwards. |
+| Important | From Release 15SU5 onwards, this field cannot be edited. |
 | Include OU in CSR | Important Supported from Release 14SU1 onwards. By default, the Organization Unit field is removed from the Certificate Signing Request. Choose this option to include the
                                                    Organization Unit field in the Certificate Signing Request. Note If the Certificate Signing Request has an Organization Unit and the signed CA certificate does not, you can upload the signed
                                                                CA certificate to Unified Communications Manager. | Important | Supported from Release 14SU1 onwards. | Note | If the Certificate Signing Request has an Organization Unit and the signed CA certificate does not, you can upload the signed
@@ -2119,7 +2705,17 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 | Hash Algorithm | Select a value from the Hash Algorithm drop-down list to have stronger hash algorithm as the elliptical curve key length. From the Hash Algorithm drop-down list, select one of the values. Note The values for the Hash Algorithm field change based on the value you select in the Key Length field. If your system is running on FIPS mode, it's mandatory that you select SHA256 as the hashing algorithm. | Note | The values for the Hash Algorithm field change based on the value you select in the Key Length field. If your system is running on FIPS mode, it's mandatory that you select SHA256 as the hashing algorithm. |
 | Note | The values for the Hash Algorithm field change based on the value you select in the Key Length field. If your system is running on FIPS mode, it's mandatory that you select SHA256 as the hashing algorithm. |
 
+| Important | From Release 15SU5 onwards, a few client-units have been added. When you select this field to add a CallManager-client-ECDSA certificate for multi server, the syntax is: CallManager-client-ECDSA 
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for multi server, the syntax is: Tomcat-client-ECDSA
+common name: <hostname>-client-EC-ms.<domain> When you select this field to add a Tomcat-client-ECDSA certificate for a single server the syntax is: Tomcat-client-ECDSA single san csr
+common name: <hostname>-client-EC.<domain> When you select this field to add a Tomcat-client certificate for a single server, the syntax is Tomcat-client single san csr 
+common name: <hostname>-client.<domain> |
+|---|---|
+
 | Important | Supported from Release 14SU1 onwards. |
+|---|---|
+
+| Important | From Release 15SU5 onwards, this field cannot be edited. |
 |---|---|
 
 | Important | Supported from Release 14SU1 onwards. |
@@ -2164,7 +2760,15 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 
 | Field | Description |
 |---|---|
-| Certificate Purpose | Choose the required option from the drop-down list. When you choose any of the following options, the Key Type field is automatically set to RSA . Cisco Tomcat ipsec ITLRecovery CallManager CAPF TVS When you choose any of the following options, the Key Type field is automatically set to EC (Elliptical Curve). tomcat-ECDSA CallManager-ECDSA |
+| Certificate Purpose | Choose the required option from the drop-down list. When you choose any of the following options, the Key Type field is automatically set to RSA . Cisco Tomcat ipsec ITLRecovery CallManager CAPF TVS Important From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to RSA . tomcat-client CallManager-client When you choose any of the following options, the Key Type field is automatically set to EC (Elliptical Curve). tomcat-ECDSA CallManager-ECDSA Important From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to EC (Elliptical Curve). tomcat-client-ECDSA CallManager-client-ECDSA | Important | From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to RSA . tomcat-client CallManager-client | Important | From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to EC (Elliptical Curve). tomcat-client-ECDSA CallManager-client-ECDSA |
+| Important | From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to RSA . tomcat-client CallManager-client |
+| Important | From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to EC (Elliptical Curve). tomcat-client-ECDSA CallManager-client-ECDSA |
 | Distribution | Choose a Unified Communications Manager server from the drop-down list. |
 | Common Name / Common Name_SerialNumber | Displays the common name or the common name appended with the serial number of the certificate. Common Name or Common Name_SerialNumber
                                                    is the file name of the certificate. |
@@ -2189,6 +2793,14 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 | Note | By default, the validity period of all self-signed certificate is five years. When the validity period of a certificate is changed, it does not impact the existing certificates. Only new certificates
                                                                are impacted. |
 
+| Important | From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to RSA . tomcat-client CallManager-client |
+|---|---|
+
+| Important | From Release 15SU5, we have added new client certificates. When you choose any of the following client certificate options,
+                                                               the Key Type field is automatically set to EC (Elliptical Curve). tomcat-client-ECDSA CallManager-client-ECDSA |
+|---|---|
+
 | Note | If the Certificate Signing Request has an Organization Unit and the signed CA certificate does not, you can upload the signed
                                                                CA certificate to Unified Communications Manager. |
 |---|---|
@@ -2210,6 +2822,11 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
                                                 			 certificate can affect your system operations. Regenerating a certificate
                                                 			 overwrites the existing certificate, including a third-party signed certificate
                                                 			 if one was uploaded. |
+|---|---|
+
+| Note | If the server (tomcat/tomcat-ECDSA) certificate was previously used as a client certificate, you must regenerate both the
+                                                server and client certificates upon server certificate regeneration, unless you intend to continue reusing the server certificate
+                                                as a client. |
 |---|---|
 
 | Step 1 | From Cisco
@@ -2251,6 +2868,8 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 | tomcat | This certificate is used by WebServices, Cisco DRF Services, and Cisco CallManager Services when SIP Oauth mode is enabled. | Note Restart of the mentioned services after this are applicable for Release 14 onwards. Cisco Tomcat Services,  Cisco Intercluster Lookup Service, Cisco Location Bandwidth Manager, Cisco Disaster Recovery System
                                                    (DRS) Local and Master Services, Cisco Extension Mobility, and Cisco AXL Tomcat web services. If SAML SSO is enabled with Tomcat certificate, you must re-provision the SP metadata on the IDP. | Note | Restart of the mentioned services after this are applicable for Release 14 onwards. |
 | Note | Restart of the mentioned services after this are applicable for Release 14 onwards. |
+| Important Applicable from Release 15SU5 onwards. Tomcat-client Tomcat-client-ECDSA | Important | Applicable from Release 15SU5 onwards. | This certificate contains the Client Authentication EKU and is used by web services for mutual TLS connections. | Cisco Tomcat Services, Cisco UDS Tomcat, and Cisco AXL Tomcat web services. |
+| Important | Applicable from Release 15SU5 onwards. |
 | tomcat-ECDSA | This certificate is used by WebServices, Cisco DRF Services, and Cisco CallManager Services when SIP Oauth mode is enabled. | Note Restart of the mentioned services after this are applicable for Release 14 onwards. Cisco Tomcat Services, Cisco Disaster Recovery System (DRS) Local and Master Services, Cisco UDS Tomcat, and Cisco AXL Tomcat
                                                    web services. | Note | Restart of the mentioned services after this are applicable for Release 14 onwards. |
 | Note | Restart of the mentioned services after this are applicable for Release 14 onwards. |
@@ -2260,6 +2879,8 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
                                                          the server is in secure mode. Important Restart of the mentioned services after this are applicable from Release 14 SU1 onwards: CallManager: HAProxy Service - update CTL file if the server is in secure mode. CallManager-ECDSA: Cisco CallManager Service and HAProxy Service. | Important | For Release 14, restart the following services: | Important | Restart of the mentioned services after this are applicable from Release 14 SU1 onwards: CallManager: HAProxy Service - update CTL file if the server is in secure mode. CallManager-ECDSA: Cisco CallManager Service and HAProxy Service. |
 | Important | For Release 14, restart the following services: |
 | Important | Restart of the mentioned services after this are applicable from Release 14 SU1 onwards: CallManager: HAProxy Service - update CTL file if the server is in secure mode. CallManager-ECDSA: Cisco CallManager Service and HAProxy Service. |
+| Important Applicable from Release 15SU5 onwards. CallManager-client CallManager-client-ECDSA | Important | Applicable from Release 15SU5 onwards. | This is used for SIP, SIP trunk, SCCP, TFTP, and so on. | Restart of the mentioned services after this are applicable from Release 15SU5 onwards: Cisco CallManager Service and HAProxy Service. |
+| Important | Applicable from Release 15SU5 onwards. |
 | CAPF | Used by the CAPF service running on the Unified Communications Manager Publisher node. This certificate is used to issue LSC
                                                    to the endpoints (except online and offline CAPF mode). | Restart Cisco HAProxy if SIP OAuth is enabled on the cluster node. |
 | TVS | This is used by Trust verification service, which acts as a secondary trust verification mechanism for the phones in case
@@ -2269,6 +2890,9 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 | Note | Restart of the mentioned services after this are applicable for Release 14 onwards. |
 |---|---|
 
+| Important | Applicable from Release 15SU5 onwards. |
+|---|---|
+
 | Note | Restart of the mentioned services after this are applicable for Release 14 onwards. |
 |---|---|
 
@@ -2276,6 +2900,9 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 |---|---|
 
 | Important | Restart of the mentioned services after this are applicable from Release 14 SU1 onwards: CallManager: HAProxy Service - update CTL file if the server is in secure mode. CallManager-ECDSA: Cisco CallManager Service and HAProxy Service. |
+|---|---|
+
+| Important | Applicable from Release 15SU5 onwards. |
 |---|---|
 
 | Note | A new enterprise parameter Phone Interaction on Certificate Update under section Security Parameter is introduced to reset
@@ -2334,6 +2961,12 @@ The CallManager certificate will not be visible in the GUI when you reuse the ce
 
 | Note | From Release 14 onwards, if SIP OAuth is enabled, you must manually reset the phones after tomcat restart that are configured
                                                 to use SIP OAuth. |
+|---|---|
+
+| Note | Before regenerating the Tomcat or Tomcat-ECDSA certificate, verify that each root and intermediate CA certificate in the trust
+                                                   store has a unique full Subject Distinguished Name (Subject DN); check the full name, not only the Common Name (CN). If two
+                                                   CA certificates have the same Subject DN, the most recently uploaded certificate will be used, and the older certificate will
+                                                   be deleted. |
 |---|---|
 
 | Step 1 | Regenerate the

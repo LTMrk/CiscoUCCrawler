@@ -8794,10 +8794,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-8800-series-series-html-665ca7e644",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:28:05.131560+00:00",
-      "last_seen": "2026-09-27T11:28:05.131560+00:00",
-      "next_check": "2026-09-29T11:28:05.131560+00:00",
+      "last_seen": "2026-11-30T16:02:59.747114+00:00",
+      "next_check": "2026-12-04T16:02:59.747114+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-8800-series/tsd-products-support-series-home.html": {
       "content_sha": null,
@@ -10777,17 +10777,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/unified-ip-phone-7900-series/116684-technote-ipphone-00.html": {
-      "content_sha": "2bbef97588b5893e1f375b2ca38f23f6d44122485bd052acacdf04fee92f1bcd",
+      "content_sha": "97603facea37c27d8d6c6eb01343d36e6189baf261428c0ae9da8de2a6b834a4",
       "doc_id": "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-unified-ip-phone-7900-series-116684-technote-ipphone-00-html-5f666bc43b",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:09:17.389007+00:00",
-      "last_changed": "2026-09-14T19:04:09.169253+00:00",
+      "last_changed": "2026-11-30T16:03:28.812843+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-21T23:10:34.371832+00:00",
-      "next_check": "2026-09-29T23:10:34.371832+00:00",
+      "last_seen": "2026-11-30T16:03:28.812843+00:00",
+      "next_check": "2026-12-01T16:03:28.812843+00:00",
       "status": "active",
-      "unchanged_runs": 3
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/unified-ip-phone-7900-series/200410-Troubleshoot-IP-Phone-Unregistration-A.epub": {
       "content_sha": null,
@@ -19902,10 +19902,10 @@
       "first_seen": "2026-08-16T23:42:24.382758+00:00",
       "last_changed": "2026-08-16T23:42:24.382758+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T16:56:52.943089+00:00",
-      "next_check": "2026-09-30T16:56:52.943089+00:00",
+      "last_seen": "2026-11-30T16:01:00.777363+00:00",
+      "next_check": "2026-12-30T16:01:00.777363+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/118886-config-mgcp-00.html": {
       "content_sha": "b885a5f0343f0eb736c35c3d6bd96210d6107752c1c8861bf01689e71e8c5ca6",
@@ -20928,17 +20928,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214134-upgrade-enhancements-in-cisco-unified-c.html": {
-      "content_sha": "2808b4090a109df07e9b0845260963b6e00ab4746596d25aaf1982d86a8fac81",
+      "content_sha": "ad2c0b6580c2e9b2dc7950fa0b214b2c2f14b4a9ef0be040fa136845d5f53ef1",
       "doc_id": "www-cisco-com-c-en-us-support-docs-unified-communications-unified-communications-manager-callmanager-214134-upgrade-enha-a5f31f70e8",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T01:42:45.410076+00:00",
-      "last_changed": "2026-09-07T19:43:08.122271+00:00",
+      "last_changed": "2026-11-30T16:01:47.340740+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-21T02:53:21.255852+00:00",
-      "next_check": "2026-09-29T02:53:21.255852+00:00",
+      "last_seen": "2026-11-30T16:01:47.340740+00:00",
+      "next_check": "2026-12-01T16:01:47.340740+00:00",
       "status": "active",
-      "unchanged_runs": 3
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/unified-communications-manager-callmanager/214137-upgrade-readiness-checks-cop-file-for-cu.html": {
       "content_sha": "23cb3434b9191cfb290069a7831d96c3342d6121262ae26bf1848ea85edb3279",
@@ -25647,10 +25647,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-unified-communications-unified-communications-manager-version-12-5-model-html-c608754161",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:04:46.728036+00:00",
-      "last_seen": "2026-09-27T11:04:46.728036+00:00",
-      "next_check": "2026-09-29T11:04:46.728036+00:00",
+      "last_seen": "2026-11-30T16:00:51.798409+00:00",
+      "next_check": "2026-12-04T16:00:51.798409+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/unified-communications/unified-communications-manager-version-14/model.html": {
       "content_sha": null,
@@ -57818,10 +57818,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-admin-12-5-1su1-admingd-cucm-b-administration-guide-1251su1-html-6bfe6b6117",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:06:11.649166+00:00",
-      "last_seen": "2026-09-27T11:06:11.649166+00:00",
-      "next_check": "2026-09-29T11:06:11.649166+00:00",
+      "last_seen": "2026-11-30T16:00:43.871629+00:00",
+      "next_check": "2026-12-04T16:00:43.871629+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/12_5_1SU1/adminGd/cucm_b_administration-guide-1251SU1/cucm_b_administration-guide-1251SU1_chapter_0100100.html": {
       "content_sha": "ba1ce685bd79e4395fb9907c73df7d4a5d4223d29d60433bd5bbd597040bff84",
@@ -89897,6 +89897,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_0_1/userguide/CPLM_BK_U2C0C808_00_user-guide-rel-1101.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-0-1-userguide-cplm-bk-u2c0c808-00-user-guide-rel-1101-epub-27bc2eeeaa",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:00:02.231725+00:00",
+      "last_seen": "2026-11-30T16:00:02.231735+00:00",
+      "next_check": "2026-12-01T16:00:02.231737+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_0_1/userguide/CPLM_BK_U2C0C808_00_user-guide-rel-1101.html": {
       "content_sha": "6089e6ec8bf3197b4a03489e64ffa469f72c12f27bbdd9d76b21dd311b384294",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-0-1-userguide-cplm-bk-u2c0c808-00-user-guide-rel-1101-html-bf5a7e8066",
@@ -89999,6 +90009,18 @@
       "last_seen": "2026-09-30T18:31:52.824560+00:00",
       "next_check": "2026-10-01T18:31:52.824560+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_0_1/userguide/CPLM_BK_U2C0C808_00_user-guide-rel-1101/www.cisco.com/go/license": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-0-1-userguide-cplm-bk-u2c0c808-00-user-guide-rel-1101-www-cisco--a707737fd1",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:00:08.771914+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T16:00:08.771926+00:00",
+      "next_check": "2026-12-01T16:00:08.771926+00:00",
+      "redirect_to": "https://software.cisco.com",
+      "status": "redirect",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1/releasenotes/CPLM_BK_RBE149CB_00_plm-rn-1151.html": {
@@ -90181,6 +90203,18 @@
       "last_seen": "2026-09-30T18:32:51.154639+00:00",
       "next_check": "2026-10-01T18:32:51.154639+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1/userguide/CPLM_BK_CE0970F4_00_user-guide-rel-1151/www.cisco.com/go/license": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-userguide-cplm-bk-ce0970f4-00-user-guide-rel-1151-www-cisco--8367736251",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:00:13.180423+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T16:00:13.180435+00:00",
+      "next_check": "2026-12-01T16:00:13.180435+00:00",
+      "redirect_to": "https://software.cisco.com",
+      "status": "redirect",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1SU10/cplm-b-release-notes-plm-1151su10.html": {
@@ -90469,6 +90503,18 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU2/userguide/cplm_b_user-guide-1151su2/www.cisco.com/go/license": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su2-userguide-cplm-b-user-guide-1151su2-www-cisco-com-go-lic-2c509a4fea",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:00:16.910427+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T16:00:16.910438+00:00",
+      "next_check": "2026-12-01T16:00:16.910438+00:00",
+      "redirect_to": "https://software.cisco.com",
+      "status": "redirect",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU5/releasenotes/CPLM_b_release-notes-1151-SU5.html": {
       "content_sha": "4b82d4972bde5d55777cc6bc91b791059894a42c018763f42fffa1f492912d64",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su5-releasenotes-cplm-b-release-notes-1151-su5-html-a67f6b4254",
@@ -90521,6 +90567,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU5/userguide/CPLM_b_userguide_1151_SU5.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su5-userguide-cplm-b-userguide-1151-su5-epub-5c74510345",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:00:19.032516+00:00",
+      "last_seen": "2026-11-30T16:00:19.032528+00:00",
+      "next_check": "2026-12-01T16:00:19.032531+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU5/userguide/CPLM_b_userguide_1151_SU5.html": {
       "content_sha": "27fa8a59720a2d30e85ef44b8c68915302ef3e8a5c60f13a0071bd4393da9b1e",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su5-userguide-cplm-b-userguide-1151-su5-html-de4cdd1122",
@@ -90533,6 +90589,16 @@
       "next_check": "2026-10-02T18:34:43.891917+00:00",
       "status": "active",
       "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU5/userguide/CPLM_b_userguide_1151_SU5.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su5-userguide-cplm-b-userguide-1151-su5-mobi-b503c5d372",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:00:23.178864+00:00",
+      "last_seen": "2026-11-30T16:00:23.178876+00:00",
+      "next_check": "2026-12-01T16:00:23.178879+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU5/userguide/CPLM_b_userguide_1151_SU5/CPLM_b_userguide_1151_SU5_appendix_0111.html": {
       "content_sha": "58f663a883bb186824a5cd5779e28bbd7e3380de06b5e03f7c578aefdb2a20f4",
@@ -90623,6 +90689,18 @@
       "last_seen": "2026-09-30T18:35:13.595868+00:00",
       "next_check": "2026-10-01T18:35:13.595868+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU5/userguide/CPLM_b_userguide_1151_SU5/www.cisco.com/go/license": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su5-userguide-cplm-b-userguide-1151-su5-www-cisco-com-go-lic-dd50696626",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:00:31.553398+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T16:00:31.553408+00:00",
+      "next_check": "2026-12-01T16:00:31.553408+00:00",
+      "redirect_to": "https://software.cisco.com",
+      "status": "redirect",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU6/ReleaseNotes/cucm_b_release-notes-plm-1151-su6.html": {
@@ -90779,6 +90857,18 @@
       "last_seen": "2026-09-30T18:36:04.504452+00:00",
       "next_check": "2026-10-01T18:36:04.504452+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU6/userguide/cplm_b_userguide_11_5_1_SU6/www.cisco.com/go/license": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su6-userguide-cplm-b-userguide-11-5-1-su6-www-cisco-com-go-l-85d66ad8cb",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:00:34.525477+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T16:00:34.525490+00:00",
+      "next_check": "2026-12-01T16:00:34.525490+00:00",
+      "redirect_to": "https://software.cisco.com",
+      "status": "redirect",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU7/ReleaseNotes/cplm_b_release-notes-plm-1151-su7.html": {
@@ -91052,6 +91142,18 @@
       "last_seen": "2026-09-30T18:39:10.340494+00:00",
       "next_check": "2026-10-01T18:39:10.340494+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/plm/11_5_1_SU_1/userguide/cplm_b_user-guide-rel-1151SU1/www.cisco.com/go/license": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-plm-11-5-1-su-1-userguide-cplm-b-user-guide-rel-1151su1-www-cisco-com-g-e9ee922f1b",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:00:40.426674+00:00",
+      "http_status": 301,
+      "last_seen": "2026-11-30T16:00:40.426684+00:00",
+      "next_check": "2026-12-01T16:00:40.426684+00:00",
+      "redirect_to": "https://software.cisco.com",
+      "status": "redirect",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/port/10_0_1/CUCM_BK_T537717B_00_tcp-port-usage-guide-100/CUCM_BK_T537717B_00_tcp-port-usage-guide-100_chapter_01.html": {
@@ -92647,10 +92749,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-security-12-5-1su3-cucm-b-security-guide-1251su3-html-48c39fa3c0",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:06:57.968711+00:00",
-      "last_seen": "2026-09-27T11:06:57.968711+00:00",
-      "next_check": "2026-09-29T11:06:57.968711+00:00",
+      "last_seen": "2026-11-30T16:00:47.998638+00:00",
+      "next_check": "2026-12-04T16:00:47.998638+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/12_5_1SU3/cucm_b_security_guide_1251SU3/cucm_b_security-guide-1251SU2_chapter_010000.html": {
       "content_sha": "5d2283b171294b3aa528ccb4b05848f7cac6e81567b104aa3a60a66f67f28803",
@@ -94556,10 +94658,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-security-14su2-cucm-b-security-guide-14su2-html-c42c1046a3",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:55:56.681189+00:00",
-      "last_seen": "2026-09-27T10:55:56.681189+00:00",
-      "next_check": "2026-09-29T10:55:56.681189+00:00",
+      "last_seen": "2026-11-30T16:00:56.781501+00:00",
+      "next_check": "2026-12-04T16:00:56.781501+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/14SU2/cucm_b_security-guide-14su2/cucm_b_security-guide-1251SU2_chapter_010000.html": {
       "content_sha": "a9b7358233f2934815e5c0a24fcb83c7f90f0e0cbde2d10748ce39c24871e2c2",
@@ -94930,10 +95032,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-security-15-0-cucm-b-security-guide-release-15-html-bff7ab5d8b",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:55:39.524212+00:00",
-      "last_seen": "2026-09-27T10:55:39.524212+00:00",
-      "next_check": "2026-09-29T10:55:39.524212+00:00",
+      "last_seen": "2026-11-30T16:01:09.129291+00:00",
+      "next_check": "2026-12-04T16:01:09.129291+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/15_0/cucm_b_security-guide-release-15/cucm_b_security-guide-1251SU2_chapter_010000.html": {
       "content_sha": "3810088e94b4dbcbc3828e6611f4e5b64b519a2f2753025dc23680bd8f22b8c9",
@@ -95001,17 +95103,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/15_0/cucm_b_security-guide-release-15/cucm_m_certificates.html": {
-      "content_sha": "aeaa19db2c8246e43797f8536dd520a60d72bfe594faf0ff84cdf3152b0db2d6",
+      "content_sha": "b32e7551c285bcdc696cd1da80c0c2580a627a8181296feda0722a2f735988ce",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-security-15-0-cucm-b-security-guide-release-15-cucm-m-certificates-html-bc13f274f5",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T20:53:01.902593+00:00",
-      "last_changed": "2026-09-14T14:18:23.856814+00:00",
+      "last_changed": "2026-11-30T16:01:05.918821+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-21T17:16:42.167414+00:00",
-      "next_check": "2026-09-29T17:16:42.167414+00:00",
+      "last_seen": "2026-11-30T16:01:05.918821+00:00",
+      "next_check": "2026-12-01T16:01:05.918821+00:00",
       "status": "active",
-      "unchanged_runs": 3
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/15_0/cucm_b_security-guide-release-15/cucm_m_cipher-management_r_15.html": {
       "content_sha": "078132bf2c0fa4786d4dae14bce446a8c9bd757c2df7b3ae056fb0f0735500cd",
@@ -96038,10 +96140,10 @@
       "first_seen": "2026-08-16T20:51:19.492771+00:00",
       "last_changed": "2026-08-16T20:51:19.492771+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:10:25.605668+00:00",
-      "next_check": "2026-09-30T17:10:25.605668+00:00",
+      "last_seen": "2026-11-30T16:01:13.569990+00:00",
+      "next_check": "2026-12-30T16:01:13.569990+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/12_5_1/rtmt/cucm_b_cisco-unified-rtmt-administration-1251/cucm_mp_afb1795d_00_administration-overview.html": {
       "content_sha": "6ddfde84e105db9f43747ca3e63dc8829a4b845598f9885dfd0400485776ecbe",
@@ -96181,10 +96283,10 @@
       "first_seen": "2026-08-16T20:51:36.787554+00:00",
       "last_changed": "2026-08-16T20:51:36.787554+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:10:42.449891+00:00",
-      "next_check": "2026-09-30T17:10:42.449891+00:00",
+      "last_seen": "2026-11-30T16:01:17.475755+00:00",
+      "next_check": "2026-12-30T16:01:17.475755+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/12_5_1SU1/rtmt/cucm_b_cisco-unified-rtmt-administration-1251su1/cucm_b_cisco-unified-rtmt-administration-1251su1_appendix_01001.html": {
       "content_sha": "795d380054d011ff8aab32bbb3700332cd928f359773e0644c11bbbd3dc5090d",
@@ -96324,10 +96426,10 @@
       "first_seen": "2026-08-16T20:51:28.343224+00:00",
       "last_changed": "2026-08-16T20:51:28.343224+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:10:33.880752+00:00",
-      "next_check": "2026-09-30T17:10:33.880752+00:00",
+      "last_seen": "2026-11-30T16:01:21.948136+00:00",
+      "next_check": "2026-12-30T16:01:21.948136+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/12_5_1SU3/rtmt/cucm_b_cisco-unified-real-time-monitoring-1251su3/cucm_b_cisco-unified-rtmt-administration-1251su2_appendix_01001.html": {
       "content_sha": "dde58cf72f13d5a20c6eaa508f5fb2af3fd9b66574c2815c8939e7c21e03d061",
@@ -96467,10 +96569,10 @@
       "first_seen": "2026-08-16T20:51:23.838630+00:00",
       "last_changed": "2026-08-16T20:51:23.838630+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:10:29.750158+00:00",
-      "next_check": "2026-09-30T17:10:29.750158+00:00",
+      "last_seen": "2026-11-30T16:01:26.202851+00:00",
+      "next_check": "2026-12-30T16:01:26.202851+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/12_5_1SU4/rtmt/cucm_b_cisco-unified-real-time-monitoring-1251su4/cucm_b_cisco-unified-rtmt-administration-1251su2_appendix_01001.html": {
       "content_sha": "23e42a45c22865b527ff8e7fe89ca725273b4b6553104f1ca869550c7955829f",
@@ -96610,10 +96712,10 @@
       "first_seen": "2026-08-16T20:51:32.502393+00:00",
       "last_changed": "2026-08-16T20:51:32.502393+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:10:38.501602+00:00",
-      "next_check": "2026-09-30T17:10:38.501602+00:00",
+      "last_seen": "2026-11-30T16:01:30.181256+00:00",
+      "next_check": "2026-12-30T16:01:30.181256+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/12_5_1_su2/rtmt/cucm_b_cisco-unified-rtmt-administration-1251su2/cucm_b_cisco-unified-rtmt-administration-1251su2_appendix_01001.html": {
       "content_sha": "dffce66c2272150999e1e44074cdaa318c46cb9fc0620a97680bd197c6d6296e",
@@ -96753,10 +96855,10 @@
       "first_seen": "2026-08-16T17:58:10.069890+00:00",
       "last_changed": "2026-08-16T17:58:10.069890+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:09:14.263899+00:00",
-      "next_check": "2026-09-30T17:09:14.263899+00:00",
+      "last_seen": "2026-11-30T16:01:34.799099+00:00",
+      "next_check": "2026-12-30T16:01:34.799099+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/14SU2/rtmt/cucm_b_cisco-unified-rtmt-administration-14Su2/cucm_b_cisco-unified-rtmt-administration-1251su2_appendix_01001.html": {
       "content_sha": "9dee5c23607a77e4043a234ca416997401b4b83769881164fe333e5f47269715",
@@ -96902,17 +97004,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/15/rtmt/cucm_b_cisco-unified-rtmt-administration-15.html": {
-      "content_sha": "ed4ba13b256434ae41eb4f8ae615a0f439de27dce12a34a226cf4191d30851b5",
+      "content_sha": "4175910bb4d2f775f17bca55366d4e3c47903e6f6822bf8b1e7dc45afa7d855d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-service-15-rtmt-cucm-b-cisco-unified-rtmt-administration-15-html-5177781d32",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T17:58:14.918566+00:00",
-      "last_changed": "2026-08-16T17:58:14.918566+00:00",
+      "last_changed": "2026-11-30T16:01:38.846613+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:08:44.898567+00:00",
-      "next_check": "2026-09-30T17:08:44.898567+00:00",
+      "last_seen": "2026-11-30T16:01:38.846613+00:00",
+      "next_check": "2026-12-01T16:01:38.846613+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/15/rtmt/cucm_b_cisco-unified-rtmt-administration-15/cucm_b_cisco-unified-rtmt-administration-1251su2_chapter_01.html": {
       "content_sha": "0ef4090d12ff415a33b36d670754bbac0122c1034f7e300793533492299fdb3d",
@@ -98348,10 +98450,10 @@
       "first_seen": "2026-08-16T17:54:26.689930+00:00",
       "last_changed": "2026-08-16T17:54:26.689930+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:45:26.482532+00:00",
-      "next_check": "2026-09-30T18:45:26.482532+00:00",
+      "last_seen": "2026-11-30T16:01:55.892476+00:00",
+      "next_check": "2026-12-30T16:01:55.892476+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/upgrade/12_5_1/cucm_b_upgrade-migration-guide-1251su6/cucm_b_upgrade-guide-1251su2_chapter_00.html": {
       "content_sha": "453840341881724105af0979284cb599233d3dba4b1cbb38ef5b02fc74874063",
@@ -98490,10 +98592,10 @@
       "first_seen": "2026-08-16T17:54:22.583792+00:00",
       "last_changed": "2026-08-16T17:54:22.583792+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:45:22.357239+00:00",
-      "next_check": "2026-09-30T18:45:22.357239+00:00",
+      "last_seen": "2026-11-30T16:01:59.738763+00:00",
+      "next_check": "2026-12-30T16:01:59.738763+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/upgrade/12_5_1/cucm_b_upgrade-migration-guide-1251su7/cucm_b_upgrade-guide-1251su2_chapter_00.html": {
       "content_sha": "c901c7efb07c76b99dba627517a25646a2bec703f2646689f8c3eaea3a490bb9",
@@ -98632,10 +98734,10 @@
       "first_seen": "2026-08-16T17:54:05.699175+00:00",
       "last_changed": "2026-08-16T17:54:05.699175+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:45:05.403544+00:00",
-      "next_check": "2026-09-30T18:45:05.403544+00:00",
+      "last_seen": "2026-11-30T16:01:42.987018+00:00",
+      "next_check": "2026-12-30T16:01:42.987018+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/upgrade/12_5_1/cucm_b_upgrade-migration-guide-125x/cucm_b_upgrade-guide-1251su2_chapter_00.html": {
       "content_sha": "c830dda06f529306e3d674120d569d6b6b66d8886224e9e7484ba6bce8a5676a",
@@ -98786,10 +98888,10 @@
       "first_seen": "2026-08-16T17:53:49.028806+00:00",
       "last_changed": "2026-08-16T17:53:49.028806+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:44:48.529237+00:00",
-      "next_check": "2026-09-30T18:44:48.529237+00:00",
+      "last_seen": "2026-11-30T16:01:51.604133+00:00",
+      "next_check": "2026-12-30T16:01:51.604133+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/upgrade/14_0_1/cucm_b_upgrade-and-migration-guide_14/cucm_b_upgrade-guide-1251su2_chapter_00.html": {
       "content_sha": "c751927304be5e154f33147af87bd3e1fee993c4a3c3e04ac84045c842fda7ed",
@@ -98928,10 +99030,10 @@
       "first_seen": "2026-08-16T17:53:53.038856+00:00",
       "last_changed": "2026-08-16T17:53:53.038856+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:44:52.780837+00:00",
-      "next_check": "2026-09-30T18:44:52.780837+00:00",
+      "last_seen": "2026-11-30T16:02:04.220255+00:00",
+      "next_check": "2026-12-30T16:02:04.220255+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/upgrade/14_0_1/cucm_b_upgrade-and-migration-guide_14su3/cucm_b_upgrade-guide-1251su2_chapter_00.html": {
       "content_sha": "276d443dbed3ce2c126f928c5aeaa7b9f70b406a13d728325bfb6236b5ae1954",
@@ -99249,10 +99351,10 @@
       "first_seen": "2026-08-16T17:58:01.687086+00:00",
       "last_changed": "2026-08-16T17:58:01.687086+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:46:04.203616+00:00",
-      "next_check": "2026-09-30T18:46:04.203616+00:00",
+      "last_seen": "2026-11-30T16:02:08.822718+00:00",
+      "next_check": "2026-12-30T16:02:08.822718+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/useroptions/12_5_1/cucm_b_cisco-unified-communications-self-care_125SU1/cucm_b_cisco-unified-communications-self-care_125SU1_chapter_01.html": {
       "content_sha": "0d7e308e9ebca2de361bf683e5a81b920f4e6f1a3994d44174dac9ca544fbbc6",
@@ -99314,10 +99416,10 @@
       "first_seen": "2026-08-16T17:57:57.727873+00:00",
       "last_changed": "2026-08-16T17:57:57.727873+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:46:00.512433+00:00",
-      "next_check": "2026-09-30T18:46:00.512433+00:00",
+      "last_seen": "2026-11-30T16:02:12.902390+00:00",
+      "next_check": "2026-12-30T16:02:12.902390+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/useroptions/12_5_1/cucm_b_selfcare-user-guide-1251/cucm_m_additional-settings.html": {
       "content_sha": "a2ec967257bf5a4db23d182da60c2fff8170d7fa7eff4f83ff6a959555d63c7b",
@@ -99366,10 +99468,10 @@
       "first_seen": "2026-08-16T17:57:53.460161+00:00",
       "last_changed": "2026-08-16T17:57:53.460161+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:45:56.341854+00:00",
-      "next_check": "2026-09-30T18:45:56.341854+00:00",
+      "last_seen": "2026-11-30T16:02:17.129794+00:00",
+      "next_check": "2026-12-30T16:02:17.129794+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/useroptions/14/cucm_b_self-care-guide-for-14/cucm_b_cisco-unified-communications-self-care_125SU1_chapter_01.html": {
       "content_sha": "a4ba42cd4cf9143f614210efd93841b95f48b48f137718c3f3d09d39b6a486ed",
@@ -99427,27 +99529,27 @@
       "content_sha": "0cd05db514bdf3654682f700de3c6d6b01ca96659cf81b17562cd8565914a7f1",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-useroptions-15-cucm-b-self-care-guide-for-15-html-9b1060d894",
       "etag": null,
-      "fail_count": 5,
+      "fail_count": 0,
       "first_seen": "2026-08-16T17:57:49.167579+00:00",
       "last_changed": "2026-08-16T17:57:49.167579+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-01T19:44:43.288549+00:00",
-      "next_check": "2026-09-29T01:41:22.453740+00:00",
-      "status": "active",
-      "unchanged_runs": 3
+      "last_seen": "2026-11-30T16:02:21.147549+00:00",
+      "next_check": "2026-12-16T16:02:21.147549+00:00",
+      "status": "discovery",
+      "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/useroptions/15/cucm_b_self-care-guide-for-15/cucm_b_cisco-unified-communications-self-care_125SU1_chapter_01.html": {
-      "content_sha": "6ceb0c48ce7860b7d0cb999bd974fdaf66ad95170c05b8a9d13a10c11d0e383e",
+      "content_sha": "452633168dcabe9a8ab3dbfc5404452cfac6fb0a908c730ba18d48f610c5df26",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-useroptions-15-cucm-b-self-care-guide-for-15-cucm-b-cisco-unified-commu-1ed981c30f",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T20:52:56.467509+00:00",
-      "last_changed": "2026-08-16T20:52:56.467509+00:00",
+      "last_changed": "2026-11-30T16:02:25.385703+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:12:10.986569+00:00",
-      "next_check": "2026-09-30T17:12:10.986569+00:00",
+      "last_seen": "2026-11-30T16:02:25.385703+00:00",
+      "next_check": "2026-12-01T16:02:25.385703+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/useroptions/15/cucm_b_self-care-guide-for-15/cucm_b_cisco-unified-communications-self-care_125SU1_chapter_010.html": {
       "content_sha": "72df06337449ec1f587568abad396d5005e87510884980d6580bc2828518b24b",
@@ -99457,10 +99559,10 @@
       "first_seen": "2026-08-16T20:52:52.751992+00:00",
       "last_changed": "2026-08-16T20:52:52.751992+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:12:06.791130+00:00",
-      "next_check": "2026-09-30T17:12:06.791130+00:00",
+      "last_seen": "2026-11-30T16:02:29.524933+00:00",
+      "next_check": "2026-12-30T16:02:29.524933+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/useroptions/15/cucm_b_self-care-guide-for-15/cucm_b_cisco-unified-communications-self-care_125SU1_chapter_0100.html": {
       "content_sha": "81a5571d2343832208f7522b947d0b6dfda854d97acd0e6a890b97655a09fb81",
@@ -99483,10 +99585,10 @@
       "first_seen": "2026-08-16T20:52:48.967585+00:00",
       "last_changed": "2026-08-16T20:52:48.967585+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T17:12:02.531227+00:00",
-      "next_check": "2026-09-30T17:12:02.531227+00:00",
+      "last_seen": "2026-11-30T16:02:33.992008+00:00",
+      "next_check": "2026-12-30T16:02:33.992008+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/virtual/CHCS_BK_C7C7ED05_00_cisco-collaboration-on-virtual-servers/CHCS_BK_C7C7ED05_00_cisco-collaboration-on-virtual-servers_chapter_01.html": {
       "content_sha": null,
@@ -100469,10 +100571,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucme-bcs-installation-guide-bcsvd-in-html-6102b15b6a",
       "fail_count": 0,
       "first_seen": "2026-09-27T15:38:13.267677+00:00",
-      "last_seen": "2026-09-27T15:38:13.267677+00:00",
-      "next_check": "2026-09-29T15:38:13.267677+00:00",
+      "last_seen": "2026-11-30T16:02:37.897134+00:00",
+      "next_check": "2026-12-04T16:02:37.897134+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucme/bcs/installation/guide/bcsvd_in/AppBUtil.html": {
       "content_sha": "f59c6b4d5bcfe0804c54f4346ad9b4b745b84e8353660fe25f0504280bdbe458",
@@ -100583,10 +100685,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucme-command-reference-cme-cr-html-876698321b",
       "fail_count": 0,
       "first_seen": "2026-09-27T15:37:46.804797+00:00",
-      "last_seen": "2026-09-27T15:37:46.804797+00:00",
-      "next_check": "2026-09-29T15:37:46.804797+00:00",
+      "last_seen": "2026-11-30T16:02:41.819682+00:00",
+      "next_check": "2026-12-04T16:02:41.819682+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucme/command/reference/cme_cr/cme_c1ht.html": {
       "content_sha": "5e59ce1c874266f49d70aff95bdbba13aacbeff413c0df4bb3ff101427d9d65f",
@@ -100600,6 +100702,16 @@
       "next_check": "2026-10-01T18:59:42.382105+00:00",
       "status": "active",
       "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucme/command/reference/cme_cr/cme_cr_CLT_chapter.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucme-command-reference-cme-cr-cme-cr-clt-chapter-html-90a97990b6",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:02:46.063227+00:00",
+      "last_seen": "2026-11-30T16:02:46.063227+00:00",
+      "next_check": "2026-12-02T16:02:46.063227+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucme/command/reference/cme_cr/cme_cr_chapter_00.html": {
       "content_sha": "1db3bab2a0b3076461f38491947ba6e936654021e25a6addb59b6d27e60aeac1",
@@ -101236,10 +101348,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucme-srnd-design-guide-cmesrnd-html-c2ca0ed62a",
       "fail_count": 0,
       "first_seen": "2026-09-27T15:38:08.804205+00:00",
-      "last_seen": "2026-09-27T15:38:08.804205+00:00",
-      "next_check": "2026-09-29T15:38:08.804205+00:00",
+      "last_seen": "2026-11-30T16:02:49.966423+00:00",
+      "next_check": "2026-12-04T16:02:49.966423+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucme/srnd/design/guide/cmesrnd/clproc.html": {
       "content_sha": "386dd6f100eb7a24e1b136d78fdb188f8d3837b18820c4bf4856edb88659e099",
@@ -101475,6 +101587,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/10_0/english/admin_guide/IP05_BK_A6E3F5AB_00_adminguide-3905-10_0.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-10-0-english-admin-guide-ip05-bk-a6e3f5ab-00-adminguide-3905-10--64fa7b5b63",
+      "fail_count": 0,
+      "first_seen": "2026-11-30T16:02:54.387413+00:00",
+      "last_seen": "2026-11-30T16:02:54.387413+00:00",
+      "next_check": "2026-12-02T16:02:54.387413+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/10_0/english/admin_guide/IP05_BK_A6E3F5AB_00_adminguide-3905-10_0/IP05_BK_A6E3F5AB_00_adminguide-3905-10_0_chapter_01.html": {
       "content_sha": "5ba671370f3ec2a9993b4f2c9713fc7096161254c156b1935a1f1af47e7c1bc8",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-10-0-english-admin-guide-ip05-bk-a6e3f5ab-00-adminguide-3905-10--dc1710dac3",
@@ -101644,6 +101766,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/10_0/english/user_guide/IP05_BK_U2FC56CE_00_user-guide-3905_10_0.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-10-0-english-user-guide-ip05-bk-u2fc56ce-00-user-guide-3905-10-0-118744544c",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:00.047821+00:00",
+      "last_seen": "2026-11-30T16:03:00.047832+00:00",
+      "next_check": "2026-12-01T16:03:00.047834+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/10_0/english/user_guide/IP05_BK_U2FC56CE_00_user-guide-3905_10_0.html": {
       "content_sha": "3a3417a69c30de0c6ce8e75f647a46d293e3ea9793e57fbe8f0b1674bdcf1d9a",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-10-0-english-user-guide-ip05-bk-u2fc56ce-00-user-guide-3905-10-0-5f8b471619",
@@ -101656,6 +101788,16 @@
       "next_check": "2026-10-08T19:04:26.273239+00:00",
       "status": "active",
       "unchanged_runs": 3
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/10_0/english/user_guide/IP05_BK_U2FC56CE_00_user-guide-3905_10_0.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-10-0-english-user-guide-ip05-bk-u2fc56ce-00-user-guide-3905-10-0-3a119580f6",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:04.383800+00:00",
+      "last_seen": "2026-11-30T16:03:04.383813+00:00",
+      "next_check": "2026-12-01T16:03:04.383816+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/10_0/english/user_guide/IP05_BK_U2FC56CE_00_user-guide-3905_10_0/IP05_BK_U2FC56CE_00_user-guide-3905_10_0_chapter_00.html": {
       "content_sha": "ca13744cead5877c6d5d2f8352a5997e161a9e7a2a3e7d67b9af79df745b3750",
@@ -101761,6 +101903,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR1/english/releasenotes/IP05_BK_304441DA_00_3905-rn-941-sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr1-english-releasenotes-ip05-bk-304441da-00-3905-7c14bcb445",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:08.848772+00:00",
+      "last_seen": "2026-11-30T16:03:08.848787+00:00",
+      "next_check": "2026-12-01T16:03:08.848790+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR1/english/releasenotes/IP05_BK_304441DA_00_3905-rn-941-sr1.html": {
       "content_sha": "01e7bef2374246a45513d5b6a93adeed92c6d1182bc3049f1ed931377046987a",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr1-english-releasenotes-ip05-bk-304441da-00-3905-8834e11339",
@@ -101773,6 +101925,16 @@
       "next_check": "2026-10-08T19:07:00.873582+00:00",
       "status": "active",
       "unchanged_runs": 3
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR1/english/releasenotes/IP05_BK_304441DA_00_3905-rn-941-sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr1-english-releasenotes-ip05-bk-304441da-00-3905-ff5f513a0c",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:12.938653+00:00",
+      "last_seen": "2026-11-30T16:03:12.938667+00:00",
+      "next_check": "2026-12-01T16:03:12.938669+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR1/english/releasenotes/IP05_BK_304441DA_00_3905-rn-941-sr1/IP05_BK_304441DA_00_3905-rn-941-sr1_chapter_00.html": {
       "content_sha": "e8fdc0192027d4add419ca79f597d2e753d8104175289252e550221f58b25059",
@@ -101800,6 +101962,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR2/releasenotes/ip05_b_3905-release-notes-941sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr2-releasenotes-ip05-b-3905-release-notes-941sr2-00ff316033",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:17.118935+00:00",
+      "last_seen": "2026-11-30T16:03:17.118946+00:00",
+      "next_check": "2026-12-01T16:03:17.118948+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR2/releasenotes/ip05_b_3905-release-notes-941sr2.html": {
       "content_sha": "5819efc99ceaaff4934e14479a7d3969511d28a366c084e5312247e0e5a83506",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr2-releasenotes-ip05-b-3905-release-notes-941sr2-e9384a4ad1",
@@ -101811,6 +101983,26 @@
       "last_seen": "2026-09-30T19:07:17.175921+00:00",
       "next_check": "2026-10-01T19:07:17.175921+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR2/releasenotes/ip05_b_3905-release-notes-941sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr2-releasenotes-ip05-b-3905-release-notes-941sr2-ec33c65913",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:21.285436+00:00",
+      "last_seen": "2026-11-30T16:03:21.285445+00:00",
+      "next_check": "2026-12-01T16:03:21.285447+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR3/releasenotes/ip05_b_3905-release-notes-941sr3.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr3-releasenotes-ip05-b-3905-release-notes-941sr3-14b44d0c8e",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:29.536389+00:00",
+      "last_seen": "2026-11-30T16:03:29.536399+00:00",
+      "next_check": "2026-12-01T16:03:29.536401+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR3/releasenotes/ip05_b_3905-release-notes-941sr3.html": {
@@ -101826,6 +102018,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR3/releasenotes/ip05_b_3905-release-notes-941sr3.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr3-releasenotes-ip05-b-3905-release-notes-941sr3-6d57ecb4e6",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:34.368040+00:00",
+      "last_seen": "2026-11-30T16:03:34.368052+00:00",
+      "next_check": "2026-12-01T16:03:34.368054+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR4/releasenotes/ip05_b_3905-release-notes-941sr4.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr4-releasenotes-ip05-b-3905-release-notes-941sr4-98f59a698f",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:38.307988+00:00",
+      "last_seen": "2026-11-30T16:03:38.307998+00:00",
+      "next_check": "2026-12-01T16:03:38.308000+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR4/releasenotes/ip05_b_3905-release-notes-941sr4.html": {
       "content_sha": "59b3427f1d7c30e3efd4f63f95e0ba159ee0b2b24cc83037ca94cd326df1aa21",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr4-releasenotes-ip05-b-3905-release-notes-941sr4-a76496ddd1",
@@ -101837,6 +102049,16 @@
       "last_seen": "2026-09-30T19:07:25.079509+00:00",
       "next_check": "2026-10-01T19:07:25.079509+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9-4-1-SR4/releasenotes/ip05_b_3905-release-notes-941sr4.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-3905-firmware-9-4-1-sr4-releasenotes-ip05-b-3905-release-notes-941sr4-4ec325756b",
+      "fail_count": 1,
+      "first_seen": "2026-11-30T16:03:42.815696+00:00",
+      "last_seen": "2026-11-30T16:03:42.815707+00:00",
+      "next_check": "2026-12-01T16:03:42.815710+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/3905/firmware/9_2_2/english/release/notes/3905_922.html": {
@@ -187295,5 +187517,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-30T15:57:10.508858+00:00"
+  "updated_at": "2026-11-30T16:03:42.881896+00:00"
 }

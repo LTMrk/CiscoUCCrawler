@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-collaboration-endpoints-unified-ip-phone-7900-series-116684-technote-ipphone-00-html-5f666bc43b
 source_url: https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/unified-ip-phone-7900-series/116684-technote-ipphone-00.html
-retrieved_at: 2026-09-14T19:04:09.169330+00:00
+retrieved_at: 2026-11-30T16:03:28.812924+00:00
 ---
 
 Cisco IP Phone Firmware Support Policy
@@ -65,3 +65,9 @@ Cisco TAC Engineer
 Kenneth Russell
 
 Cisco TAC Engineer
+
+## Figuras
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)
