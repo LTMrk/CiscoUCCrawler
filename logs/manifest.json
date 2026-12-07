@@ -8781,6 +8781,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-8800-series/products-implementation-design-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-8800-series-products-implementation-design-guides-69bda987cd",
+      "fail_count": 0,
+      "first_seen": "2026-12-07T15:32:41.272691+00:00",
+      "last_seen": "2026-12-07T15:32:41.272691+00:00",
+      "next_check": "2026-12-09T15:32:41.272691+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-8800-series/products-programming-reference-guides-list.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-8800-series-products-programming-reference-guides-4dfcb045e6",
@@ -10401,17 +10411,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint.html": {
-      "content_sha": "75a6027dd433bf53f1d948056c29c1df01f8b8f03900b56c990753098ed44463",
+      "content_sha": "5afc37418aefb7e13892759de30c98689877f984533975a6e26f0d88a2980bd6",
       "doc_id": "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-8800-series-200770-how-to-collect-a-collaboration-en-a6db615845",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T22:56:34.681080+00:00",
-      "last_changed": "2026-08-16T22:56:34.681080+00:00",
+      "last_changed": "2026-12-07T15:33:08.802229+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T18:57:21.737981+00:00",
-      "next_check": "2026-09-30T18:57:21.737981+00:00",
+      "last_seen": "2026-12-07T15:33:08.802229+00:00",
+      "next_check": "2026-12-08T15:33:08.802229+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/211425-Perform-a-Hard-Factory-Reset-on-an-8831.html": {
       "content_sha": "f301bcec98d6318186f85963ad9b3c62f79a8ed5d31106b94a8f7ce3c15fa04a",
@@ -105954,15 +105964,25 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/11-0-1/releasenotes/p881_b_cisco-ip-phone-8800-series.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-11-0-1-releasenotes-p881-b-cisco-ip-phone-8800-se-d84567589c",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:32:34.303593+00:00",
+      "last_seen": "2026-12-07T15:32:34.303605+00:00",
+      "next_check": "2026-12-08T15:32:34.303609+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/adminguide/P881_BK_C136782F_00_cisco-ip-phone-8800_series.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-adminguide-p881-bk-c136782f-00-cisco-ip-phone-880-52c11edbe0",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:41.882373+00:00",
-      "last_seen": "2026-09-27T10:57:41.882373+00:00",
-      "next_check": "2026-09-29T10:57:41.882373+00:00",
+      "last_seen": "2026-12-07T15:32:45.803738+00:00",
+      "next_check": "2026-12-11T15:32:45.803738+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/adminguide/P881_BK_C136782F_00_cisco-ip-phone-8800_series/P881_BK_C136782F_00_cisco-ip-phone-8800_series_chapter_010010.html": {
       "content_sha": "d5ce172c5f7433414c66098c83db5c2658940ef7afd1d04092a719245edbdd93",
@@ -106172,6 +106192,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/releasenotes/P881_BK_CAB208A2_00_cisco-ip-phone-8800-series.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-releasenotes-p881-bk-cab208a2-00-cisco-ip-phone-8-4a0414750f",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:09.075525+00:00",
+      "last_seen": "2026-12-07T15:33:09.075537+00:00",
+      "next_check": "2026-12-08T15:33:09.075540+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/releasenotes/P881_BK_CAB208A2_00_cisco-ip-phone-8800-series.html": {
       "content_sha": "7f11ebde4600a1fa7ed43e5477f2a6892d9f4ea17c73370a8cdd5f5c18b0bc41",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-releasenotes-p881-bk-cab208a2-00-cisco-ip-phone-8-4e850b6898",
@@ -106185,41 +106215,71 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/releasenotes/P881_BK_CAB208A2_00_cisco-ip-phone-8800-series.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-releasenotes-p881-bk-cab208a2-00-cisco-ip-phone-8-d4c852a9a3",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:13.217348+00:00",
+      "last_seen": "2026-12-07T15:33:13.217362+00:00",
+      "next_check": "2026-12-08T15:33:13.217366+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-95419b8c2d",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:27.274962+00:00",
+      "last_seen": "2026-12-07T15:33:27.274973+00:00",
+      "next_check": "2026-12-08T15:33:27.274977+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-53a4222440",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:37.804089+00:00",
-      "last_seen": "2026-09-27T10:57:37.804089+00:00",
-      "next_check": "2026-09-29T10:57:37.804089+00:00",
+      "last_seen": "2026-12-07T15:33:21.202600+00:00",
+      "next_check": "2026-12-11T15:33:21.202600+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-d59e55db6c",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:31.734227+00:00",
+      "last_seen": "2026-12-07T15:33:31.734243+00:00",
+      "next_check": "2026-12-08T15:33:31.734248+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide_chapter_00.html": {
-      "content_sha": "381dfb10aca43cae48f2109f6dd0ed6d90a4d7b62fbabc39a428c923643e8970",
+      "content_sha": "913cff1e39ed8b7d500c066f92618d9e3afd385d9aa20240ae15cd783f0ed048",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-46265b2ed6",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:11:03.145568+00:00",
-      "last_changed": "2026-08-17T01:11:03.145568+00:00",
+      "last_changed": "2026-12-07T15:32:51.690248+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T13:31:41.776220+00:00",
-      "next_check": "2026-09-30T13:31:41.776220+00:00",
+      "last_seen": "2026-12-07T15:32:51.690248+00:00",
+      "next_check": "2026-12-08T15:32:51.690248+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide_chapter_01.html": {
-      "content_sha": "fdbe91bf7f70184da1c301a41d15b55c95a1b1d43580877e5494b0771cd6f08b",
+      "content_sha": "f85230c7fd8e4e46a84f36e84669443c6bf14fee8462574a516c064ecaea2b80",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-7ae9d76fdc",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:11:08.255028+00:00",
-      "last_changed": "2026-08-17T01:11:08.255028+00:00",
+      "last_changed": "2026-12-07T15:32:56.474282+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:04:40.178464+00:00",
-      "next_check": "2026-09-30T19:04:40.178464+00:00",
+      "last_seen": "2026-12-07T15:32:56.474282+00:00",
+      "next_check": "2026-12-08T15:32:56.474282+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide_chapter_010.html": {
       "content_sha": "011ce5366ae0680c3cdb8e32c35abc278a3967dfaf05d12cd6b4564585a54a08",
@@ -106229,10 +106289,10 @@
       "first_seen": "2026-08-17T01:11:21.428286+00:00",
       "last_changed": "2026-08-17T01:11:21.428286+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:04:53.345334+00:00",
-      "next_check": "2026-09-30T19:04:53.345334+00:00",
+      "last_seen": "2026-12-07T15:33:04.868869+00:00",
+      "next_check": "2027-01-06T15:33:04.868869+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide_chapter_01001.html": {
       "content_sha": "c022b314fbf83b969d64e38fb45a2e927a6993810069b9bea9921e6423e38029",
@@ -106281,23 +106341,33 @@
       "first_seen": "2026-08-17T01:11:17.849101+00:00",
       "last_changed": "2026-08-17T01:11:17.849101+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:04:49.000570+00:00",
-      "next_check": "2026-09-30T19:04:49.000570+00:00",
+      "last_seen": "2026-12-07T15:33:00.233050+00:00",
+      "next_check": "2027-01-06T15:33:00.233050+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide_chapter_0111.html": {
-      "content_sha": "c302b1ef6b4d09555ca61cecc8dd64a3c4a622224c456bf7a4441694373aa997",
+      "content_sha": "8037b8c4490da03b0baa04b2fe84bd488f936c5789dade9f927106de5ad01d77",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-253bce7bec",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:11:13.766852+00:00",
-      "last_changed": "2026-08-17T01:11:13.766852+00:00",
+      "last_changed": "2026-12-07T15:33:27.049472+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:04:45.377620+00:00",
-      "next_check": "2026-09-30T19:04:45.377620+00:00",
+      "last_seen": "2026-12-07T15:33:27.049472+00:00",
+      "next_check": "2026-12-08T15:33:27.049472+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/11-5-1-SR1/release_notes/p881_b_release-notes-8800-series-1151sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-11-5-1-sr1-release-notes-p881-b-release-notes-88-f09e8edcf3",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:36.012347+00:00",
+      "last_seen": "2026-12-07T15:33:36.012359+00:00",
+      "next_check": "2026-12-08T15:33:36.012363+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/11-5-1-SR1/release_notes/p881_b_release-notes-8800-series-1151sr1.html": {
       "content_sha": "b67ac3f480ae62155c1540671d731dacf265ac014f098cbb303652d0981dd614",
@@ -106310,6 +106380,16 @@
       "last_seen": "2026-09-30T19:24:01.218978+00:00",
       "next_check": "2026-10-01T19:24:01.218978+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/11-5-1-SR1/release_notes/p881_b_release-notes-8800-series-1151sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-11-5-1-sr1-release-notes-p881-b-release-notes-88-c7803b7338",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:40.085984+00:00",
+      "last_seen": "2026-12-07T15:33:40.085997+00:00",
+      "next_check": "2026-12-08T15:33:40.086001+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/11-7-1/Release_Notes/p881_b_8800-release-notes-for-1171.html": {
@@ -106325,6 +106405,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-0-1-SR1/releasenotes/p881_b_8800-series-RN-for-12_0_1_SR1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-0-1-sr1-releasenotes-p881-b-8800-series-rn-fo-d23611c2e2",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:44.483504+00:00",
+      "last_seen": "2026-12-07T15:33:44.483519+00:00",
+      "next_check": "2026-12-08T15:33:44.483524+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-0-1-SR1/releasenotes/p881_b_8800-series-RN-for-12_0_1_SR1.html": {
       "content_sha": "24287363a818c7fb57eef84bc1d373218171c2ffac740d8af6c9da530f1e46be",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-0-1-sr1-releasenotes-p881-b-8800-series-rn-fo-e0f478bf17",
@@ -106336,6 +106426,16 @@
       "last_seen": "2026-09-30T19:24:09.751179+00:00",
       "next_check": "2026-10-01T19:24:09.751179+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-0-1-SR1/releasenotes/p881_b_8800-series-RN-for-12_0_1_SR1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-0-1-sr1-releasenotes-p881-b-8800-series-rn-fo-7e92851f22",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:33:48.630244+00:00",
+      "last_seen": "2026-12-07T15:33:48.630258+00:00",
+      "next_check": "2026-12-08T15:33:48.630263+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-0-1/release_notes/p881_b_8800-series-RN-for_12_0_1.html": {
@@ -188430,5 +188530,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-07T15:30:19.461480+00:00"
+  "updated_at": "2026-12-07T15:33:48.716328+00:00"
 }

@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-8800-series-200770-how-to-collect-a-collaboration-en-a6db615845
 source_url: https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint.html
-retrieved_at: 2026-08-16T22:56:34.681191+00:00
+retrieved_at: 2026-12-07T15:33:08.802319+00:00
 ---
 
 Collect Collaboration Endpoint PRT File for 78XX and 88XX IP Phones
@@ -199,3 +199,43 @@ Initial Release
 | 4.0 | 17-Jul-2026 | Recertification - Updated Grammar and Formatting |
 | 3.0 | 06-May-2024 | Recertification |
 | 1.0 | 06-Oct-2021 | Initial Release |
+
+## Figuras
+
+![Main Screen](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-00.png)
+
+![Settings Button](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-01.png)
+
+![Phone Information](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-02.png)
+
+![Report Button](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-03.png)
+
+![Date and Time](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-04.png)
+
+![ProblemDes Phone](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-05.png)
+
+![ProblemDes Phone Selected](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-06.png)
+
+![Submit Button](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-07.png)
+
+![GatheringLogs](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-08.png)
+
+![Error](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-09.png)
+
+![ConsoleLogs](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-10.png)
+
+![PRT_LOGS](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-11.png)
+
+![Save File](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-12.png)
+
+![8821 Screenshot 1](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-13.png)
+
+![8821 Screenshot 3](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-14.png)
+
+![8821 Screenshot 5](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-15.png)
+
+![8821 Screenshot 6](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-16.png)
+
+![8821 Screenshot 7](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-17.png)
+
+![8821 Screenshot 8](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint-18.png)

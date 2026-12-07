@@ -1,13 +1,16 @@
 {
-  "run_at": "2026-12-07T15:30:19.623450+00:00",
+  "run_at": "2026-12-07T15:33:48.890159+00:00",
   "modo": "incremental",
   "added": [],
   "modified": [
-    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-userguide-w800-b-wireless-800-user-guide-w800-m-accessorie-8a9ad88a25"
+    "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-8800-series-200770-how-to-collect-a-collaboration-en-a6db615845",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-253bce7bec",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-46265b2ed6",
+    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-7ae9d76fdc"
   ],
   "removed": [],
   "blocked": [],
-  "unchanged_count": 0,
+  "unchanged_count": 2,
   "redirected": [],
   "semillas_encoladas": 0
 }

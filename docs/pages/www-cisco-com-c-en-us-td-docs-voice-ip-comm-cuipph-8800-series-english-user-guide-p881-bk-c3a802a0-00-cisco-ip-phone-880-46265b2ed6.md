@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-46265b2ed6
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide_chapter_00.html
-retrieved_at: 2026-08-17T01:11:03.145691+00:00
+retrieved_at: 2026-12-07T15:32:51.690350+00:00
 ---
 
 Cisco IP Phone 8800 Series User Guide
@@ -2885,3 +2885,71 @@ Your formal Warranty Statement, including the warranties and license agreements 
 | Step 4 | Enter the date and time that you experienced the problem in the Date of problem and Time of problem fields. |
 | Step 5 | Select Problem description . |
 | Step 6 | Select a description from the displayed list, then press Submit . |
+
+## Figuras
+
+![Figure 1. The Cisco IP Phone 8800 Series](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394033.tif/_jcr_content/renditions/394033.jpg)
+
+![Figure 2. Adjust the Handset Rest](https://www.cisco.com/c/dam/en/us/td/i/100001-200000/190001-200000/192001-193000/192897.eps/_jcr_content/renditions/192897.jpg)
+
+![Figure 3. Cisco IP Phone 8845 Buttons and Hardware](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393088.eps/_jcr_content/renditions/393088.jpg)
+
+![Programmable feature buttons and line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/380001-390000/381001-382000/381329.tif/_jcr_content/renditions/381329.jpg)
+
+![Softkey button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/380001-390000/381001-382000/381339.tif/_jcr_content/renditions/381339.jpg)
+
+![Volume](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/370001-380000/371001-372000/371854.tif/_jcr_content/renditions/371854.jpg)
+
+![Figure 4. Navigation Cluster](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393112.eps/_jcr_content/renditions/393112.jpg)
+
+![Line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393038.eps/_jcr_content/renditions/393038.jpg)
+
+![Line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393039.eps/_jcr_content/renditions/393039.jpg)
+
+![Line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393040.eps/_jcr_content/renditions/393040.jpg)
+
+![Figure 5. Cisco IP Phone 8800 Screen](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393478.eps/_jcr_content/renditions/393478.jpg)
+
+![handset](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393200.tif/_jcr_content/renditions/393200.jpg)
+
+![handset with bars to the left](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393201.tif/_jcr_content/renditions/393201.jpg)
+
+![up and down arrows](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393203.tif/_jcr_content/renditions/393203.jpg)
+
+![two vertical bars](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393204.tif/_jcr_content/renditions/393204.jpg)
+
+![handset with audio arcs](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/440001-450000/444001-445000/444298.eps/_jcr_content/renditions/444298.jpg)
+
+![handset with upward lines](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393196.tif/_jcr_content/renditions/393196.jpg)
+
+![red handset with audio arcs](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393197.tif/_jcr_content/renditions/393197.jpg)
+
+![handset with left arrow](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393210.tif/_jcr_content/renditions/393210.jpg)
+
+![handset with right arrow](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393211.tif/_jcr_content/renditions/393211.jpg)
+
+![handset with left arrow over the top](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/440001-450000/444001-445000/444297.eps/_jcr_content/renditions/444297.jpg)
+
+![Bluetooth icon](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393177.tif/_jcr_content/renditions/393177.jpg)
+
+![dark oval with Bluetooth icon](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393178.tif/_jcr_content/renditions/393178.jpg)
+
+![outlined oval with Bluetooth icon](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393179.tif/_jcr_content/renditions/393179.jpg)
+
+![wi-fi icon with 4 active bars](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393180.tif/_jcr_content/renditions/393180.jpg)
+
+![wi-fi icon with 3 active bars](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393183.tif/_jcr_content/renditions/393183.jpg)
+
+![wi-fi icon with 2 active bars](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393182.tif/_jcr_content/renditions/393182.jpg)
+
+![wi-fi icon with 1 active bar](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393181.tif/_jcr_content/renditions/393181.jpg)
+
+![wi-fi icon with no active bars](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393184.tif/_jcr_content/renditions/393184.jpg)
+
+![Figure 6. Hearing-Impaired Accessibility Features—Cisco IP Phone 8861 Shown](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394030.eps/_jcr_content/renditions/394030.jpg)
+
+![Figure 7. Vision-Impaired and Blind Accessibility Features—Cisco IP Phone 8861 Shown](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394031.eps/_jcr_content/renditions/394031.jpg)
+
+![Figure 8. Mobility-Impaired Accessibility Features—Cisco IP Phone 8861 Shown](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394032.eps/_jcr_content/renditions/394032.jpg)
+
+![Figure 9. Side View of the Phone Installed with the Wall Mount Kit](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/370001-380000/372001-373000/372316.eps/_jcr_content/renditions/372316.jpg)

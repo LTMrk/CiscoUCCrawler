@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-english-user-guide-p881-bk-c3a802a0-00-cisco-ip-phone-880-253bce7bec
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/user-guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide/P881_BK_C3A802A0_00_cisco-ip-phone-8800-user_guide_chapter_0111.html
-retrieved_at: 2026-08-17T01:11:13.766963+00:00
+retrieved_at: 2026-12-07T15:33:27.049577+00:00
 ---
 
 Cisco IP Phone 8800 Series User Guide
@@ -2774,3 +2774,87 @@ Put the cover back on the phone.
 
 | Note | Use a low-strength cleaning agent to prolong the life and look of the case. |
 |---|---|
+
+## Figuras
+
+![Figure 1. Cisco Headset 521](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393954.tif/_jcr_content/renditions/393954.jpg)
+
+![Figure 2. Cisco Headset 522](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393955.tif/_jcr_content/renditions/393955.jpg)
+
+![Figure 3. Cisco Headset 531](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393957.tif/_jcr_content/renditions/393957.jpg)
+
+![Figure 4. Cisco Headset 532](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393956.tif/_jcr_content/renditions/393956.jpg)
+
+![Figure 5. Cisco Headset 561](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393952.tif/_jcr_content/renditions/393952.jpg)
+
+![Figure 6. Cisco Headset 562](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393953.tif/_jcr_content/renditions/393953.jpg)
+
+![Figure 7. Cisco Headset 521 and 522 Controller](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393936.eps/_jcr_content/renditions/393936.jpg)
+
+![Figure 8. Cisco Headset USB Adapter](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393906.eps/_jcr_content/renditions/393906.jpg)
+
+![Figure 9. Cisco Headset 561 and 562 Headset Buttons](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393935.eps/_jcr_content/renditions/393935.jpg)
+
+![Figure 10. LED Display on the Standard Base for Cisco 561 and 562 Headset](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393905.eps/_jcr_content/renditions/393905.jpg)
+
+![Figure 11. Multibase LEDs](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393996.eps/_jcr_content/renditions/393996.jpg)
+
+![Desk Phone icon](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393997.tif/_jcr_content/renditions/393997.jpg)
+
+![USB to USB or Y-Cable connection](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393945.eps/_jcr_content/renditions/393945.jpg)
+
+![Laptop icon](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393999.tif/_jcr_content/renditions/393999.jpg)
+
+![Mini-USB connection](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393944.eps/_jcr_content/renditions/393944.jpg)
+
+![Mobile Phone icon](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393998.tif/_jcr_content/renditions/393998.jpg)
+
+![Bluetooth connection](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393177.tif/_jcr_content/renditions/393177.jpg)
+
+![Figure 12. Left and Right Sides of the Cisco Headset 730](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394287.eps/_jcr_content/renditions/394287.jpg)
+
+![Figure 13. Standard Headset Connection](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393116.eps/_jcr_content/renditions/393116.jpg)
+
+![the applications button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/370001-380000/371001-372000/371845.tif/_jcr_content/renditions/371845.jpg)
+
+![mute button](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/420001-430000/425001-426000/425657.eps/_jcr_content/renditions/425657.jpg)
+
+![Figure 14. No Audio Workflow](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393937.eps/_jcr_content/renditions/393937.jpg)
+
+![Figure 15. Poor Audio](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393938.eps/_jcr_content/renditions/393938.jpg)
+
+![Figure 16. Cisco Headset 561 and 562 Headset Placement](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393932.tif/_jcr_content/renditions/393932.jpg)
+
+![Figure 17. Cisco IP Phone 8861 with Three Cisco IP Phone 8800 Key Expansion
+                                 					Modules](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394036.jpg)
+
+![Figure 18. Cisco IP Phone 8865 with Three Cisco IP Phone 8865 Key Expansion
+                                 					Modules](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394035.jpg)
+
+![Figure 19. Cisco IP Phone Key Expansion Module Buttons and Hardware](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/420001-430000/421001-422000/421618.eps/_jcr_content/renditions/421618.jpg)
+
+![Figure 19. Cisco IP Phone Key Expansion Module Buttons and Hardware](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/420001-430000/421001-422000/421619.eps/_jcr_content/renditions/421619.jpg)
+
+![Line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/380001-390000/381001-382000/381329.tif/_jcr_content/renditions/381329.jpg)
+
+![Line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393038.eps/_jcr_content/renditions/393038.jpg)
+
+![Line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393040.eps/_jcr_content/renditions/393040.jpg)
+
+![Line button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393039.eps/_jcr_content/renditions/393039.jpg)
+
+![Page 1 button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393123.eps/_jcr_content/renditions/393123.jpg)
+
+![Page 1 button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393126.eps/_jcr_content/renditions/393126.jpg)
+
+![Page 1 button](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393124.eps/_jcr_content/renditions/393124.jpg)
+
+![Figure 20. Key Expansion Module with One Column](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393625.tif/_jcr_content/renditions/393625.jpg)
+
+![Figure 21. Key Expansion Module with Two Columns](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/410001-420000/415001-416000/415833.jpg)
+
+![Silicone case installation](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/450001-460000/455001-456000/455568.jpg)
+
+![Cisco IP Phone handset silicone case](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/450001-460000/455001-456000/455569.jpg)
+
+![Cisco IP phone handset case installation](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/450001-460000/455001-456000/455570.jpg)
