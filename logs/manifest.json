@@ -106187,10 +106187,10 @@
       "first_seen": "2026-08-17T01:11:25.378415+00:00",
       "last_changed": "2026-08-17T01:11:25.378415+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:04:57.205817+00:00",
-      "next_check": "2026-09-30T19:04:57.205817+00:00",
+      "last_seen": "2026-12-07T15:36:27.968442+00:00",
+      "next_check": "2027-01-06T15:36:27.968442+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/english/releasenotes/P881_BK_CAB208A2_00_cisco-ip-phone-8800-series.epub": {
       "content_sha": null,
@@ -106451,6 +106451,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-1-1-SR1/releasenotes/p881_b_8800-series-release-notes-1211SR1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-1-1-sr1-releasenotes-p881-b-8800-series-relea-d58376ca0c",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:35:56.505645+00:00",
+      "last_seen": "2026-12-07T15:35:56.505655+00:00",
+      "next_check": "2026-12-08T15:35:56.505658+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-1-1-SR1/releasenotes/p881_b_8800-series-release-notes-1211SR1.html": {
       "content_sha": "dad4c4f3073145f732437299e3e7ea55293343555a526d9d3cb9ab0dbbb1c2bc",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-1-1-sr1-releasenotes-p881-b-8800-series-relea-e9f71c6e2e",
@@ -106462,6 +106472,26 @@
       "last_seen": "2026-09-30T19:24:17.704990+00:00",
       "next_check": "2026-10-01T19:24:17.704990+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-1-1-SR1/releasenotes/p881_b_8800-series-release-notes-1211SR1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-1-1-sr1-releasenotes-p881-b-8800-series-relea-b876332ea6",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:35:59.683970+00:00",
+      "last_seen": "2026-12-07T15:35:59.683983+00:00",
+      "next_check": "2026-12-08T15:35:59.683987+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-1-1/releasenotes/p881_b_8800-series-release-notes-1211.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-1-1-releasenotes-p881-b-8800-series-release-n-a29e26d6fb",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:36:04.036365+00:00",
+      "last_seen": "2026-12-07T15:36:04.036377+00:00",
+      "next_check": "2026-12-08T15:36:04.036381+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-1-1/releasenotes/p881_b_8800-series-release-notes-1211.html": {
@@ -106477,6 +106507,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-1-1/releasenotes/p881_b_8800-series-release-notes-1211.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-1-1-releasenotes-p881-b-8800-series-release-n-f909cdfc3a",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:36:08.143394+00:00",
+      "last_seen": "2026-12-07T15:36:08.143407+00:00",
+      "next_check": "2026-12-08T15:36:08.143412+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-5-1SR2/releasenotes/p881_b_synergy-lite-1251sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-5-1sr2-releasenotes-p881-b-synergy-lite-1251s-b114145f80",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:36:12.516876+00:00",
+      "last_seen": "2026-12-07T15:36:12.516889+00:00",
+      "next_check": "2026-12-08T15:36:12.516893+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-5-1SR2/releasenotes/p881_b_synergy-lite-1251sr2.html": {
       "content_sha": "8339a52496dc0064bb2bbe0400399f0fcf7abb40c075532f97097fdb46106156",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-5-1sr2-releasenotes-p881-b-synergy-lite-1251s-f93a758c15",
@@ -106488,6 +106538,16 @@
       "last_seen": "2026-09-30T19:24:26.164594+00:00",
       "next_check": "2026-10-01T19:24:26.164594+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-5-1SR2/releasenotes/p881_b_synergy-lite-1251sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-5-1sr2-releasenotes-p881-b-synergy-lite-1251s-3a4409293f",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:36:16.697804+00:00",
+      "last_seen": "2026-12-07T15:36:16.697815+00:00",
+      "next_check": "2026-12-08T15:36:16.697818+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-5-1SR3/releasenotes/p881_b_8800-release-notes-1251sr3.html": {
@@ -106542,6 +106602,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-7-1SR1/p881_b_rns-8800-1271sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-7-1sr1-p881-b-rns-8800-1271sr1-epub-2f53231309",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:36:29.484822+00:00",
+      "last_seen": "2026-12-07T15:36:29.484834+00:00",
+      "next_check": "2026-12-08T15:36:29.484838+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-7-1SR1/p881_b_rns-8800-1271sr1.html": {
       "content_sha": "e6cae0f6e3ec823ece48a36db680775930fb4a867b2bce16dc93c976e5e98b31",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-7-1sr1-p881-b-rns-8800-1271sr1-html-b95d6ca2d2",
@@ -106553,6 +106623,16 @@
       "last_seen": "2026-09-30T19:24:47.161007+00:00",
       "next_check": "2026-10-01T19:24:47.161007+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-7-1SR1/p881_b_rns-8800-1271sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8800-series-firmware-12-7-1sr1-p881-b-rns-8800-1271sr1-mobi-11914e9c5f",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:36:33.809515+00:00",
+      "last_seen": "2026-12-07T15:36:33.809526+00:00",
+      "next_check": "2026-12-08T15:36:33.809529+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8800-series/firmware/12-8-1-SR1/p881_b_rns-8800-1281sr1.html": {
@@ -188042,10 +188122,10 @@
       "first_seen": "2026-08-16T18:26:31.063627+00:00",
       "last_changed": "2026-08-16T18:26:31.063627+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T13:18:53.894741+00:00",
-      "next_check": "2026-09-30T13:18:53.894741+00:00",
+      "last_seen": "2026-12-07T15:36:24.574822+00:00",
+      "next_check": "2027-01-06T15:36:24.574822+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/uc_system/unified/communications/system/Compatibility/TLS/TLS1-3-Compatibility-Matrix.html": {
       "content_sha": "d2b2f95af3377f76b696510f0b69d9922ea32870030e2d9c4c8aa9616b40137f",
@@ -188530,5 +188610,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-07T15:33:48.716328+00:00"
+  "updated_at": "2026-12-07T15:36:33.876423+00:00"
 }
