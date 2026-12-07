@@ -79363,17 +79363,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/compat/Devpacks_admin/CMDP_BK_CD82F19C_00_cisco-unified-communications-manager-device/Cisco_Unified_Communications_Manager_Device_Package_Installation_and_Administration.html": {
-      "content_sha": "33d06a14ff89c1bbcf890eb4c7fc57441dd6dbed475973cc63cd44494ede3c52",
+      "content_sha": "7d5739f53d91e4811231691cbd70435ce2cbce341e224ceed0012babe5457506",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-compat-devpacks-admin-cmdp-bk-cd82f19c-00-cisco-unified-communications--26ad2faee5",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-16T23:48:14.820498+00:00",
-      "last_changed": "2026-08-16T23:48:14.820498+00:00",
+      "last_changed": "2026-12-07T15:14:24.765582+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T16:49:17.342365+00:00",
-      "next_check": "2026-09-30T16:49:17.342365+00:00",
+      "last_seen": "2026-12-07T15:14:24.765582+00:00",
+      "next_check": "2026-12-08T15:14:24.765582+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/compat/devpack_comp_mtx.html": {
       "content_sha": null,
@@ -103885,6 +103885,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-8-1-sr1/pa2d_b_7800-release-notes-1281sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-12-8-1-sr1-pa2d-b-7800-release-notes-1281sr1-epu-09a6d2c468",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:13:47.960467+00:00",
+      "last_seen": "2026-12-07T15:13:47.960480+00:00",
+      "next_check": "2026-12-08T15:13:47.960482+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-8-1-sr1/pa2d_b_7800-release-notes-1281sr1.html": {
       "content_sha": "9973f3ece89ce5ee70d737d1c30550b1773392a886e3d70ce9e1a492f8fa574b",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-12-8-1-sr1-pa2d-b-7800-release-notes-1281sr1-htm-ccce42fe27",
@@ -103898,6 +103908,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-8-1-sr1/pa2d_b_7800-release-notes-1281sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-12-8-1-sr1-pa2d-b-7800-release-notes-1281sr1-mob-a5b00f3afc",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:13:51.707785+00:00",
+      "last_seen": "2026-12-07T15:13:51.707796+00:00",
+      "next_check": "2026-12-08T15:13:51.707799+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-8-1/pa2d_b_rns-7800-1281.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-12-8-1-pa2d-b-rns-7800-1281-epub-0220ff8619",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:13:56.050418+00:00",
+      "last_seen": "2026-12-07T15:13:56.050430+00:00",
+      "next_check": "2026-12-08T15:13:56.050433+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-8-1/pa2d_b_rns-7800-1281.html": {
       "content_sha": "15eb82ec8dcebf728ae7433aa9319c174e4101da6e5e0c3b5bf2ae4384b513f7",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-12-8-1-pa2d-b-rns-7800-1281-html-d4a1990e3e",
@@ -103909,6 +103939,16 @@
       "last_seen": "2026-09-30T19:14:19.507995+00:00",
       "next_check": "2026-10-01T19:14:19.507995+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-8-1/pa2d_b_rns-7800-1281.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-12-8-1-pa2d-b-rns-7800-1281-mobi-4065acf63a",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:14:00.411654+00:00",
+      "last_seen": "2026-12-07T15:14:00.411667+00:00",
+      "next_check": "2026-12-08T15:14:00.411670+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/14-0-1SR3/pa2d_b_cisco-ip-phone-7800-release.html": {
@@ -103976,6 +104016,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/14_2_1SR1/Cisco-IP-Phone-7800-Release-Notes-for-Firmware-14-2-1SR1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-14-2-1sr1-cisco-ip-phone-7800-release-notes-for--6ff4784551",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:14:04.914730+00:00",
+      "last_seen": "2026-12-07T15:14:04.914744+00:00",
+      "next_check": "2026-12-08T15:14:04.914746+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/14_2_1SR1/Cisco-IP-Phone-7800-Release-Notes-for-Firmware-14-2-1SR1.html": {
       "content_sha": "c5128cbb87fe3c002a1c21276f7840bbbbbd91a91da43ee276863d0916e4a944",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-14-2-1sr1-cisco-ip-phone-7800-release-notes-for--1e80d3744b",
@@ -103989,6 +104039,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/14_2_1SR1/Cisco-IP-Phone-7800-Release-Notes-for-Firmware-14-2-1SR1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-14-2-1sr1-cisco-ip-phone-7800-release-notes-for--153bb0cae0",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:14:09.074461+00:00",
+      "last_seen": "2026-12-07T15:14:09.074473+00:00",
+      "next_check": "2026-12-08T15:14:09.074475+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/releasenotes/pa2d_b_cisco-ip-phone-7800-series.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-releasenotes-pa2d-b-cisco-ip-phone-7800-series-e-6b2d515305",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:14:13.523631+00:00",
+      "last_seen": "2026-12-07T15:14:13.523644+00:00",
+      "next_check": "2026-12-08T15:14:13.523647+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/releasenotes/pa2d_b_cisco-ip-phone-7800-series.html": {
       "content_sha": "5df4fe9986a8f937d75cc737f08647ebfdabd5c6002994d540fcd9f4f29e6054",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-releasenotes-pa2d-b-cisco-ip-phone-7800-series-h-4465e2b4ee",
@@ -104000,6 +104070,16 @@
       "last_seen": "2026-09-30T19:14:44.760462+00:00",
       "next_check": "2026-10-01T19:14:44.760462+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/releasenotes/pa2d_b_cisco-ip-phone-7800-series.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-firmware-releasenotes-pa2d-b-cisco-ip-phone-7800-series-m-693505b7f8",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:14:17.467609+00:00",
+      "last_seen": "2026-12-07T15:14:17.467624+00:00",
+      "next_check": "2026-12-08T15:14:17.467626+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7821_7841_7861/10_1/english/os_license/Cisco_IP_Phone_7821-_7841-_and_7861_10-1-1-_Open_Source_Documentation.html": {
@@ -104091,6 +104171,16 @@
       "last_seen": "2026-09-30T19:17:20.820820+00:00",
       "next_check": "2026-10-01T19:17:20.820820+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7821_7841_7861/firmware/10-1-1SR2/english/releasenotes/PA2D_BK_R264634B_00_rn-7821-7841-7861-10_1_1_sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7821-7841-7861-firmware-10-1-1sr2-english-releasenotes-pa2d-bk-r26463-a6a9540168",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:14:25.993586+00:00",
+      "last_seen": "2026-12-07T15:14:25.993602+00:00",
+      "next_check": "2026-12-08T15:14:25.993608+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7821_7841_7861/firmware/10-1-1SR2/english/releasenotes/PA2D_BK_R264634B_00_rn-7821-7841-7861-10_1_1_sr2.html": {
@@ -187840,5 +187930,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-07T15:11:58.203576+00:00"
+  "updated_at": "2026-12-07T15:14:26.054767+00:00"
 }

@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-compat-devpacks-admin-cmdp-bk-cd82f19c-00-cisco-unified-communications--26ad2faee5
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/compat/Devpacks_admin/CMDP_BK_CD82F19C_00_cisco-unified-communications-manager-device/Cisco_Unified_Communications_Manager_Device_Package_Installation_and_Administration.html
-retrieved_at: 2026-08-16T23:48:14.820605+00:00
+retrieved_at: 2026-12-07T15:14:24.765671+00:00
 ---
 
 Cisco Unified Communications Manager Device Package Installation Guide
@@ -282,3 +282,7 @@ You may want to bookmark the web pages for the phone models that are deployed in
 | Tip | You may want to bookmark the web pages for the phone models that are deployed in your company and send these URLs to your
                                           users. |
 |---|---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)
