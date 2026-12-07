@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-all-models-xsi-9-1-1-cuip-bk-p82b3b16-00-phones-services-application--a34f62a84f
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/all_models/xsi/9-1-1/CUIP_BK_P82B3B16_00_phones-services-application-development-notes/CUIP_BK_P82B3B16_00_phones-services-application-development-notes_chapter_011.html
-retrieved_at: 2026-08-16T18:01:39.154881+00:00
+retrieved_at: 2026-12-07T15:46:08.200805+00:00
 ---
 
 Cisco Unified IP Phone Services Application Development Notes for Cisco Unified Communications Manager and Multiplatform Phones
@@ -2314,3 +2314,23 @@ Status="0"/>
 
 | Note | If a Notify URI is used as the event handler, a notification is sent with this default data: <notifyApplicationEvent appId="appId" type="closed"/> |
 |---|---|
+
+## Figuras
+
+![Figure 1. Example of text message display on Cisco Video Phone 8875](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/470001-480000/476001-477000/476701.jpg)
+
+![Figure 2. Example of CiscoIPPhoneInput Object Display on Cisco Video Phone 8875](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/470001-480000/476001-477000/476700.jpg)
+
+![Figure 3. Example of CiscoIPPhoneDirectory Object Display on Cisco Video Phone 8875](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/470001-480000/476001-477000/476699.jpg)
+
+![Figure 4. Example of CiscoIPPhoneImage Object Display on Cisco Video Phone 8875](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/470001-480000/476001-477000/476697.jpg)
+
+![Figure 5. Packed Pixel Translation Example](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/340001-350000/346001-347000/346991.eps/_jcr_content/renditions/346991.jpg)
+
+![Figure 6. Example of CiscoIPPhoneImageFile Object Display on Cisco Video Phone 8875](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/470001-480000/476001-477000/476696.jpg)
+
+![Figure 7. Example of CiscoIPPhoneIconMenu on Cisco Video Phone 8875](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/470001-480000/476001-477000/476695.jpg)
+
+![Figure 8. Example of CiscoIPPhoneIconFileMenu Object Display on Cisco Video Phone 8875](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/470001-480000/476001-477000/476694.jpg)
+
+![Figure 9. Application Status Window Elements](https://www.cisco.com/c/dam/en/us/td/i/200001-300000/230001-240000/236001-237000/236337.tif/_jcr_content/renditions/236337.jpg)
