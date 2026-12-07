@@ -18696,10 +18696,10 @@
       "first_seen": "2026-08-21T12:40:07.837807+00:00",
       "last_changed": "2026-09-28T06:17:13.805638+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-28T06:17:13.805638+00:00",
-      "next_check": "2026-09-29T06:17:13.805638+00:00",
+      "last_seen": "2026-12-07T15:22:09.738701+00:00",
+      "next_check": "2026-12-09T15:22:09.738701+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/support/docs/unified-communications/paging-server/216177-configure-and-troubleshoot-informacast.mobi": {
       "content_sha": null,
@@ -104841,6 +104841,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-8-1-sr1/cs78_b_7832-release-notes-1281sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-8-1-sr1-cs78-b-7832-release-notes-1281sr1-mobi-3784561957",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:21:24.384064+00:00",
+      "last_seen": "2026-12-07T15:21:24.384077+00:00",
+      "next_check": "2026-12-08T15:21:24.384080+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-8-1/cs78_b_rns-7832-1281.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-8-1-cs78-b-rns-7832-1281-epub-bd999a49b3",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:21:28.251745+00:00",
+      "last_seen": "2026-12-07T15:21:28.251757+00:00",
+      "next_check": "2026-12-08T15:21:28.251760+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-8-1/cs78_b_rns-7832-1281.html": {
       "content_sha": "8b83a8e51640737cc375f2ac221f41e50a2da1be980312738ea5ab171066efa4",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-8-1-cs78-b-rns-7832-1281-html-b083150fbf",
@@ -104852,6 +104872,16 @@
       "last_seen": "2026-09-30T19:19:52.620068+00:00",
       "next_check": "2026-10-01T19:19:52.620068+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-8-1/cs78_b_rns-7832-1281.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-8-1-cs78-b-rns-7832-1281-mobi-7ca09d5755",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:21:32.248644+00:00",
+      "last_seen": "2026-12-07T15:21:32.248656+00:00",
+      "next_check": "2026-12-08T15:21:32.248659+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/14_0_1/14_0_1SR2/cs78_b_cisco-ip-phone-7832-release.html": {
@@ -104919,6 +104949,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/adminguide/w800_b_wireless-800-administration-guide.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-adminguide-w800-b-wireless-800-administration-guide-epub-be5e2e1e69",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:21:47.675047+00:00",
+      "last_seen": "2026-12-07T15:21:47.675061+00:00",
+      "next_check": "2026-12-08T15:21:47.675065+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/adminguide/w800_b_wireless-800-administration-guide.html": {
       "content_sha": "c2de6155fc38d5043960100c05572a673f081514b37a3be0bd0b0f1b4b92cda5",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-adminguide-w800-b-wireless-800-administration-guide-html-d92f131aa5",
@@ -104931,6 +104971,16 @@
       "next_check": "2026-10-01T15:41:28.881873+00:00",
       "status": "active",
       "unchanged_runs": 2
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/adminguide/w800_b_wireless-800-administration-guide.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-adminguide-w800-b-wireless-800-administration-guide-mobi-89e3462984",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:21:52.158743+00:00",
+      "last_seen": "2026-12-07T15:21:52.158759+00:00",
+      "next_check": "2026-12-08T15:21:52.158763+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/adminguide/w800_b_wireless-800-administration-guide/w800_m_accessories.html": {
       "content_sha": "7d2f3f3467db75e6a0b89675e53bd417d9224287fb8af5a02301112d57d83feb",
@@ -104972,28 +105022,28 @@
       "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/adminguide/w800_b_wireless-800-administration-guide/w800_m_configuration-on-a-mobile-device.html": {
-      "content_sha": "a0c7a0e8fd72319cc9cb7dd7ad3bf528dd9e3ba56b5398adb388038448bb132a",
+      "content_sha": "007d59b8dae3af5942ea1b59a5a5b8cfbc9f6a0d32af151cb564792ef6f7e1cb",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-adminguide-w800-b-wireless-800-administration-guide-w800-m-c1e30f77a9",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T09:58:44.981362+00:00",
-      "last_changed": "2026-09-27T15:40:14.835407+00:00",
+      "last_changed": "2026-12-07T15:21:47.332280+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T15:40:14.835407+00:00",
-      "next_check": "2026-09-28T15:40:14.835407+00:00",
+      "last_seen": "2026-12-07T15:21:47.332280+00:00",
+      "next_check": "2026-12-08T15:21:47.332280+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/adminguide/w800_b_wireless-800-administration-guide/w800_m_configuration-on-the-phone.html": {
-      "content_sha": "fbe57744aa84a7fdcc05ec2bbc0bd03472f7a19c28e75ace510a1cb2c124a27c",
+      "content_sha": "69f2e0eb81840f196a61a625ee5972fe8c1c1b80a72cc882a716ef53b36fc2a2",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-adminguide-w800-b-wireless-800-administration-guide-w800-m-0c47317de1",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T09:58:39.324802+00:00",
-      "last_changed": "2026-09-27T15:40:09.035863+00:00",
+      "last_changed": "2026-12-07T15:21:40.510379+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T15:40:09.035863+00:00",
-      "next_check": "2026-09-28T15:40:09.035863+00:00",
+      "last_seen": "2026-12-07T15:21:40.510379+00:00",
+      "next_check": "2026-12-08T15:21:40.510379+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
@@ -105512,10 +105562,10 @@
       "first_seen": "2026-08-21T23:26:30.407002+00:00",
       "last_changed": "2026-09-27T15:40:18.630315+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T15:40:18.630315+00:00",
-      "next_check": "2026-09-28T15:40:18.630315+00:00",
+      "last_seen": "2026-12-07T15:22:05.119946+00:00",
+      "next_check": "2026-12-09T15:22:05.119946+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/userguide/w800_b_wireless-800-user-guide/w800_m_push-to-talk-app.html": {
       "content_sha": "3638159084e264419f30036c2ca8dd5bda672e05316b0b71aab22b9405878e94",
@@ -105564,10 +105614,10 @@
       "first_seen": "2026-08-21T09:58:27.457752+00:00",
       "last_changed": "2026-09-27T15:39:56.244266+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T15:39:56.244266+00:00",
-      "next_check": "2026-09-28T15:39:56.244266+00:00",
+      "last_seen": "2026-12-07T15:22:00.643225+00:00",
+      "next_check": "2026-12-09T15:22:00.643225+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/userguide/w800_b_wireless-800-user-guide/w88x_m_product-safety-and-security.html": {
       "content_sha": "3e5ae38d9cb51d08b5882af8c5973cfab36840a30ab6d3625d129a3358bfedfe",
@@ -188110,5 +188160,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-07T15:19:27.156240+00:00"
+  "updated_at": "2026-12-07T15:22:09.824500+00:00"
 }

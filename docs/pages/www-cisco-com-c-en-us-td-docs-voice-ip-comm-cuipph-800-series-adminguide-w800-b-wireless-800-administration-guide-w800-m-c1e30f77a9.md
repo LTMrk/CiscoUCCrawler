@@ -1,14 +1,14 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-adminguide-w800-b-wireless-800-administration-guide-w800-m-c1e30f77a9
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/adminguide/w800_b_wireless-800-administration-guide/w800_m_configuration-on-a-mobile-device.html
-retrieved_at: 2026-09-27T15:40:14.835494+00:00
+retrieved_at: 2026-12-07T15:21:47.332380+00:00
 ---
 
 Cisco Wireless Phone 840 and 860 Administration Guide for Cisco Unified Communications Manager
 
 # Cisco Wireless Phone 840 and 860 Administration Guide for Cisco Unified Communications Manager
 
-Updated: August 13, 2026
+Updated: November 2, 2026
 
 Chapter: Cisco app configuration
 
