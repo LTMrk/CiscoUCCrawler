@@ -104196,6 +104196,16 @@
       "status": "active",
       "unchanged_runs": 3
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7821_7841_7861/firmware/10-1-1SR2/english/releasenotes/PA2D_BK_R264634B_00_rn-7821-7841-7861-10_1_1_sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7821-7841-7861-firmware-10-1-1sr2-english-releasenotes-pa2d-bk-r26463-1e38eb204a",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:21.510758+00:00",
+      "last_seen": "2026-12-07T15:16:21.510768+00:00",
+      "next_check": "2026-12-08T15:16:21.510771+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7821_7841_7861/firmware/10-1-1SR2/english/releasenotes/PA2D_BK_R264634B_00_rn-7821-7841-7861-10_1_1_sr2/PA2D_BK_R264634B_00_rn-7821-7841-7861-10_1_1_sr2_chapter_00.html": {
       "content_sha": "8046b560186de1161a4854dfbdb23e39e589d680cece987979c8233e04a4b674",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7821-7841-7861-firmware-10-1-1sr2-english-releasenotes-pa2d-bk-r26463-f431bb6d05",
@@ -104261,6 +104271,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832-mpp/11-0-1/firmware/releasenotes/cs78_b_7832-mpp-rn.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-mpp-11-0-1-firmware-releasenotes-cs78-b-7832-mpp-rn-epub-e087a2d66e",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:25.307478+00:00",
+      "last_seen": "2026-12-07T15:16:25.307491+00:00",
+      "next_check": "2026-12-08T15:16:25.307495+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832-mpp/11-0-1/firmware/releasenotes/cs78_b_7832-mpp-rn.html": {
       "content_sha": "51265e1fbc7b41f30e23c79b634947334b8fce32da89a8f1989e50e10ce6eea3",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-mpp-11-0-1-firmware-releasenotes-cs78-b-7832-mpp-rn-html-487b238edf",
@@ -104274,15 +104294,25 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832-mpp/11-0-1/firmware/releasenotes/cs78_b_7832-mpp-rn.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-mpp-11-0-1-firmware-releasenotes-cs78-b-7832-mpp-rn-mobi-b9f8697c73",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:29.711605+00:00",
+      "last_seen": "2026-12-07T15:16:29.711618+00:00",
+      "next_check": "2026-12-08T15:16:29.711623+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/english/adminguide/cs78_b_conference-7832-admin-guide-cucm.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-english-adminguide-cs78-b-conference-7832-admin-guide-cucm-html-ba9bce0f63",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:12.501268+00:00",
-      "last_seen": "2026-09-27T10:57:12.501268+00:00",
-      "next_check": "2026-09-29T10:57:12.501268+00:00",
+      "last_seen": "2026-12-07T15:16:37.190425+00:00",
+      "next_check": "2026-12-11T15:16:37.190425+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/english/adminguide/cs78_b_conference-7832-admin-guide-cucm/cs78_b_conference-7832-admin-guide-cucm_chapter_00.html": {
       "content_sha": "3068b8cd608e6e58a922f1ce82208a743b20973482168e843df85fd4d134f6b3",
@@ -104474,10 +104504,10 @@
       "first_seen": "2026-08-17T01:08:55.163138+00:00",
       "last_changed": "2026-08-17T01:08:55.163138+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:03:52.684938+00:00",
-      "next_check": "2026-09-30T19:03:52.684938+00:00",
+      "last_seen": "2026-12-07T15:16:41.105331+00:00",
+      "next_check": "2027-01-06T15:16:41.105331+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/english/userguide/cs78_b_conference-7832-user-guide-cucm/cs78_b_conference-7832-user-guide-cucm_chapter_00.html": {
       "content_sha": "488765be5c6b88aea2383da84a30456966903520cd99da9595b1b58cbfaa1836",
@@ -104557,6 +104587,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-0-1/cs78_b_conference-7832-rns-12_00_01.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-0-1-cs78-b-conference-7832-rns-12-00-01-epub-6fbc0f3ffd",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:42.128746+00:00",
+      "last_seen": "2026-12-07T15:16:42.128757+00:00",
+      "next_check": "2026-12-08T15:16:42.128761+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-0-1/cs78_b_conference-7832-rns-12_00_01.html": {
       "content_sha": "92fa9468696f44ec4f0375a4c96b2d948a1690a00f2b6a495afea498708ced5b",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-0-1-cs78-b-conference-7832-rns-12-00-01-html-84148a541a",
@@ -104570,6 +104610,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-0-1/cs78_b_conference-7832-rns-12_00_01.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-0-1-cs78-b-conference-7832-rns-12-00-01-mobi-96b97d809b",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:46.276608+00:00",
+      "last_seen": "2026-12-07T15:16:46.276620+00:00",
+      "next_check": "2026-12-08T15:16:46.276624+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-1-1/cs78_b_conference-7832-rn-for-12_1_1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-1-1-cs78-b-conference-7832-rn-for-12-1-1-epub-f3307eeea7",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:50.457759+00:00",
+      "last_seen": "2026-12-07T15:16:50.457770+00:00",
+      "next_check": "2026-12-08T15:16:50.457772+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-1-1/cs78_b_conference-7832-rn-for-12_1_1.html": {
       "content_sha": "85463d66a4f51f3236ee618ab2c3ef832bacd4cc7df7137ae97184a8bef927f3",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-1-1-cs78-b-conference-7832-rn-for-12-1-1-html-34ca1ab644",
@@ -104581,6 +104641,26 @@
       "last_seen": "2026-09-30T19:19:23.265408+00:00",
       "next_check": "2026-10-01T19:19:23.265408+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-1-1/cs78_b_conference-7832-rn-for-12_1_1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-1-1-cs78-b-conference-7832-rn-for-12-1-1-mobi-5c1e9e240d",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:54.509617+00:00",
+      "last_seen": "2026-12-07T15:16:54.509628+00:00",
+      "next_check": "2026-12-08T15:16:54.509631+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-5-1SR2/releasenotes/cs78_b_conference-7832-rn-1251sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7832-firmware-12-5-1sr2-releasenotes-cs78-b-conference-7832-rn-1251sr-125bcdb5ad",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:16:59.069083+00:00",
+      "last_seen": "2026-12-07T15:16:59.069094+00:00",
+      "next_check": "2026-12-08T15:16:59.069097+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7832/firmware/12-5-1SR2/releasenotes/cs78_b_conference-7832-rn-1251sr2.html": {
@@ -187930,5 +188010,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-07T15:14:26.054767+00:00"
+  "updated_at": "2026-12-07T15:16:59.138408+00:00"
 }
