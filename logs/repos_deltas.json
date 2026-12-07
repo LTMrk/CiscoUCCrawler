@@ -1,39 +1,5 @@
 {
- "added": [
-  "webex/webex-js-sdk/packages/@webex/webex-core/src/lib/services-v2/README.md",
-  "webex/webex-js-sdk/packages/calling/src/CallingClient/line/ai-docs/line-spec.md",
-  "webex/webex-js-sdk/packages/calling/src/CallingClient/registration/ai-docs/registration-spec.md",
-  "webex/webex-js-sdk/packages/calling/src/mobius-socket/ai-docs/mobius-socket-spec.md"
- ],
- "modified": [
-  "webex/webex-js-sdk/README.md",
-  "webex/webex-js-sdk/packages/@webex/contact-center/src/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/contact-center/src/services/agent/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/contact-center/src/services/config/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/contact-center/src/services/core/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/internal-plugin-board/src/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/internal-plugin-llm/docs/architecture.md",
-  "webex/webex-js-sdk/packages/@webex/internal-plugin-llm/src/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/internal-plugin-mercury/docs/architecture.md",
-  "webex/webex-js-sdk/packages/@webex/internal-plugin-mercury/src/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/internal-plugin-metrics/src/call-diagnostic/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/plugin-authorization-browser/src/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/plugin-authorization-node/src/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/plugin-meetings/docs/getting-started.md",
-  "webex/webex-js-sdk/packages/@webex/test-users/README.md",
-  "webex/webex-js-sdk/packages/@webex/webex-core/README.md",
-  "webex/webex-js-sdk/packages/@webex/webex-core/src/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/webex-core/src/lib/services-v2/docs/README.md",
-  "webex/webex-js-sdk/packages/@webex/webex-core/src/lib/services/docs/README.md",
-  "webex/webex-js-sdk/packages/calling/docs/architecture.md",
-  "webex/webex-js-sdk/packages/calling/src/CallingClient/ai-docs/calling-client-spec.md",
-  "webex/webex-js-sdk/packages/calling/src/CallingClient/calling/docs/README.md",
-  "webex/webex-js-sdk/packages/calling/src/CallingClient/docs/README.md",
-  "webex/webex-js-sdk/packages/calling/src/CallingClient/registration/docs/README.md",
-  "webex/webex-js-sdk/packages/legacy/tools/README.md",
-  "webex/webex-js-sdk/packages/webex-node/src/docs/README.md",
-  "webex/webex-js-sdk/packages/webex/src/docs/README.md",
-  "webex/webexconnect-ios-sdk/README.md"
- ],
+ "added": [],
+ "modified": [],
  "removed": []
 }

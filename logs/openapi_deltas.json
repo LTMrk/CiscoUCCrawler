@@ -1,12 +1,7 @@
 {
-  "run_at": "2026-12-07T15:00:09.507179+00:00",
+  "run_at": "2026-12-07T15:10:58.876308+00:00",
   "added": [],
   "removed": [],
   "deprecated": [],
-  "specs_cambiados": [
-    "webex-admin.json",
-    "webex-cloud-calling.json",
-    "webex-meeting.json",
-    "webex-messaging.json"
-  ]
+  "specs_cambiados": []
 }

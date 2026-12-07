@@ -1,13 +1,3 @@
-[2026-09-20T08:01:31.782800] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/pcdadmin/14/cucm_b_pcd-admin-guide-1401.html
-[2026-09-20T08:01:36.038480] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/14SU2/cucm_b_security-guide-14su2.html
-[2026-09-20T08:01:40.260625] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/bat/12_5_1SU4/cucm_b_bulk-administration-guide-1251su4.html
-[2026-09-20T08:01:44.406328] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/bat/12_5_1_SU2/cucm_b_bulk-administration-guide-1251su2.html
-[2026-09-20T08:01:48.585834] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/12_5_1/Car/cucm_b_cdr-analysis-reporting-admin-guide-1251.html
-[2026-09-20T08:01:52.711627] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/12_5_1/admin/cucm_b_administration-guide-1251.html
-[2026-09-20T08:01:57.163936] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/12_5_1SU6/adminGd/cucm_b_administration-guide-1251su6.html
-[2026-09-20T08:02:01.366337] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/12_5_1SU4/cucm_b_administration-guide-1251su4.html
-[2026-09-20T08:02:05.563167] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/12_5_1SU3/adminGd/cucm_b_administration-guide-1251su3.html
-[2026-09-20T08:02:09.557716] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/12_5_1SU1/adminGd/cucm_b_administration-guide-1251SU1.html
 [2026-09-20T08:02:13.876611] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/bat/12_5_1/cucm_b_bulk-administration-guide-1251.html
 [2026-09-20T08:02:17.953165] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/bat/12_5_SU6/cucm_b_bulk-administration-guide-1251su6.html
 [2026-09-20T08:02:22.099100] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/service/12_5_1/cdrdef/cucm_b_cdr-admin-guide-1251.html
@@ -19998,3 +19988,13 @@
 [2026-12-07T15:08:56.460629] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/3pcc/11-0-1/english/firmware/releasenotes/pa2d_b_ip-phone-7800-release-notes.mobi
 [2026-12-07T15:09:17.148095] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/user-guide/PA2D_BK_I89BE38F_00_ip_phone-7800-series-user-guide.epub
 [2026-12-07T15:09:21.457108] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/user-guide/PA2D_BK_I89BE38F_00_ip_phone-7800-series-user-guide.mobi
+[2026-12-07T15:11:20.964691] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/11-5-1-SR1/release_notes/pa2d_b_release-notes-for-7800.epub
+[2026-12-07T15:11:24.923738] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/11-5-1-SR1/release_notes/pa2d_b_release-notes-for-7800.mobi
+[2026-12-07T15:11:29.174432] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/11-7-1/release_notes/pa2d_b_7800-release-notes-for-1171.epub
+[2026-12-07T15:11:33.253378] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/11-7-1/release_notes/pa2d_b_7800-release-notes-for-1171.mobi
+[2026-12-07T15:11:37.256724] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-0-1/release_notes/pa2d_b_7800-release-notes-for-1201.epub
+[2026-12-07T15:11:41.589754] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-0-1/release_notes/pa2d_b_7800-release-notes-for-1201.mobi
+[2026-12-07T15:11:45.806247] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-1-1/releasenotes/pa2d_b_7800-release-notes-for-firmware.epub
+[2026-12-07T15:11:49.785369] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-1-1/releasenotes/pa2d_b_7800-release-notes-for-firmware.mobi
+[2026-12-07T15:11:53.976101] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-1-1SR1/releasenotes/pa2d_b_synlite-1211sr1-release-notes-7800.epub
+[2026-12-07T15:11:58.120880] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/firmware/12-1-1SR1/releasenotes/pa2d_b_synlite-1211sr1-release-notes-7800.mobi

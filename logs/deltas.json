@@ -1,33 +1,11 @@
 {
-  "run_at": "2026-12-07T15:09:21.725908+00:00",
+  "run_at": "2026-12-07T15:11:58.375310+00:00",
   "modo": "incremental",
   "added": [],
-  "modified": [
-    "developer-cisco-com-docs-customer-voice-portal-f0e76442ce",
-    "developer-cisco-com-docs-enterprise-chat-and-email-5461198a6a",
-    "developer-cisco-com-docs-user-data-services-67db9977e9",
-    "developer-cisco-com-docs-webdialer-37236a2112",
-    "developer-cisco-com-docs-webdialer-docs-72ce18c992",
-    "developer-cisco-com-docs-webex-connect-partner-resources-7053747a1e",
-    "developer-cisco-com-site-contact-center-express-d18fc10653",
-    "developer-cisco-com-site-customer-voice-portal-e161aa4679",
-    "developer-cisco-com-site-finesse-0a4d41be3c",
-    "developer-cisco-com-site-packaged-contact-center-02ed03d3f2",
-    "developer-cisco-com-site-task-routing-4a6a937970",
-    "developer-cisco-com-site-unity-connection-358a4ce30c",
-    "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-7800-series-200850-troubleshoot-cisco-phone-7800-880-765807b18e",
-    "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-7800-series-200903-troubleshoot-one-way-audio-issue--523fbd4eeb",
-    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-apis-pages-b-cisco-unity-connection-apis-html-cff5c4e19d",
-    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-8800-english-accessories-p881-b-accessorie-guide-for-cisco-ip-ht-7c3da8419a",
-    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-0192031caf"
-  ],
+  "modified": [],
   "removed": [],
   "blocked": [],
-  "unchanged_count": 36,
-  "redirected": [
-    "https://developer.cisco.com/site/paws/ -> https://developer.cisco.com",
-    "https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/products-programming-reference-guides-list.html -> https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/series.html",
-    "https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/products-installation-and-configuration-guides-list.html -> https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/series.html"
-  ],
-  "semillas_encoladas": 53
+  "unchanged_count": 0,
+  "redirected": [],
+  "semillas_encoladas": 0
 }
