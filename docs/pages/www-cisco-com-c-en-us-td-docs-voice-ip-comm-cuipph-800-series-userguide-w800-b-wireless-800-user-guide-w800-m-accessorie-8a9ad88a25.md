@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-userguide-w800-b-wireless-800-user-guide-w800-m-accessorie-8a9ad88a25
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/userguide/w800_b_wireless-800-user-guide/w800_m_accessories.html
-retrieved_at: 2026-09-27T15:40:04.246338+00:00
+retrieved_at: 2026-12-07T15:29:45.793410+00:00
 ---
 
 Cisco Wireless Phone 840 and 860 User Guide
@@ -717,3 +717,5 @@ CP-860S-CASE=
 ![Figure 6. Cisco Wireless Phone 840S in the scanner handle](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/450001-460000/457001-458000/457400.jpg)
 
 ![Figure 7. Cisco Wireless Phone 840 and 840S and clips](https://www.cisco.com/c/dam/en/us/td/i/400001-500000/450001-460000/455001-456000/455048.jpg)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)
