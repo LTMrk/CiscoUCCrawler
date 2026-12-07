@@ -8999,10 +8999,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-webex-wireless-phone-series-html-f9dd00298e",
       "fail_count": 0,
       "first_seen": "2026-09-27T15:25:20.500672+00:00",
-      "last_seen": "2026-09-27T15:25:20.500672+00:00",
-      "next_check": "2026-09-29T15:25:20.500672+00:00",
+      "last_seen": "2026-12-07T15:24:28.132336+00:00",
+      "next_check": "2026-12-11T15:24:28.132336+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/wireless-ip-phone-8821-ex/model.html": {
       "content_sha": null,
@@ -105107,10 +105107,10 @@
       "first_seen": "2026-08-21T09:59:51.272043+00:00",
       "last_changed": "2026-09-27T15:41:20.415149+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-27T15:41:20.415149+00:00",
-      "next_check": "2026-09-28T15:41:20.415149+00:00",
+      "last_seen": "2026-12-07T15:24:31.668637+00:00",
+      "next_check": "2026-12-09T15:24:31.668637+00:00",
       "status": "active",
-      "unchanged_runs": 0
+      "unchanged_runs": 1
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/developersguide/w800_b_wireless-800-developers-guide/w800_b_wireless-800-developers-guide_index.html": {
       "content_sha": "fc0bc4182bc827d4d6cc027a32bb03b2cb60b0d6b4ca6bad203fc7a1b9fdfea3",
@@ -105164,6 +105164,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-1-0/w800_b_wireless-800-rln-110.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-1-0-w800-b-wireless-800-rln-110-epub-656ce1f92e",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:24:32.484353+00:00",
+      "last_seen": "2026-12-07T15:24:32.484364+00:00",
+      "next_check": "2026-12-08T15:24:32.484366+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-1-0/w800_b_wireless-800-rln-110.html": {
       "content_sha": "75ccf295a417460eede32c10e09e4202b36c1dd24bf7f227940f35d0ce45bbd9",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-1-0-w800-b-wireless-800-rln-110-html-79a5ff41e0",
@@ -105177,6 +105187,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-1-0/w800_b_wireless-800-rln-110.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-1-0-w800-b-wireless-800-rln-110-mobi-1b10ba73f5",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:24:36.795759+00:00",
+      "last_seen": "2026-12-07T15:24:36.795772+00:00",
+      "next_check": "2026-12-08T15:24:36.795776+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-10-0/w800_b_cisco-wireless-phone-840-and-860_1100.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-10-0-w800-b-cisco-wireless-phone-840-and-860-11-bb74f8bc7d",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:24:41.260410+00:00",
+      "last_seen": "2026-12-07T15:24:41.260422+00:00",
+      "next_check": "2026-12-08T15:24:41.260426+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-10-0/w800_b_cisco-wireless-phone-840-and-860_1100.html": {
       "content_sha": "cbc47036a63638539e2df06e74d8e19a20c38694fffc0e161bdf61d504973b8d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-10-0-w800-b-cisco-wireless-phone-840-and-860-11-c87a6a0ad9",
@@ -105188,6 +105218,16 @@
       "last_seen": "2026-09-30T19:21:03.305209+00:00",
       "next_check": "2026-10-01T19:21:03.305209+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-10-0/w800_b_cisco-wireless-phone-840-and-860_1100.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-10-0-w800-b-cisco-wireless-phone-840-and-860-11-d3e643f007",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:24:45.847023+00:00",
+      "last_seen": "2026-12-07T15:24:45.847033+00:00",
+      "next_check": "2026-12-08T15:24:45.847036+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-10-1/w800_b_cisco-wireless-phone-840-and-860_1101.html": {
@@ -105281,6 +105321,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-2-0/w800_b_wireless-800-rln-120.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-2-0-w800-b-wireless-800-rln-120-epub-1f231f440f",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:24:49.512242+00:00",
+      "last_seen": "2026-12-07T15:24:49.512252+00:00",
+      "next_check": "2026-12-08T15:24:49.512254+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-2-0/w800_b_wireless-800-rln-120.html": {
       "content_sha": "d6288a7a67783a634cb491225a146ddb6c49cdc422b9cb23c5ddb19f85b3d63c",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-2-0-w800-b-wireless-800-rln-120-html-50be013274",
@@ -105294,6 +105344,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-2-0/w800_b_wireless-800-rln-120.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-2-0-w800-b-wireless-800-rln-120-mobi-30fc0420d0",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:24:53.620314+00:00",
+      "last_seen": "2026-12-07T15:24:53.620328+00:00",
+      "next_check": "2026-12-08T15:24:53.620332+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-3-0/w800_b_wireless-800-rln-130.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-3-0-w800-b-wireless-800-rln-130-epub-2ab31a1e97",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:24:57.903210+00:00",
+      "last_seen": "2026-12-07T15:24:57.903224+00:00",
+      "next_check": "2026-12-08T15:24:57.903228+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-3-0/w800_b_wireless-800-rln-130.html": {
       "content_sha": "4a9e3550e6e42c558edaf6ed83d70f8a0e463a24f5d213b82bc73fe03b40abfc",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-3-0-w800-b-wireless-800-rln-130-html-5515469cd5",
@@ -105305,6 +105375,16 @@
       "last_seen": "2026-09-30T19:21:13.105748+00:00",
       "next_check": "2026-10-01T19:21:13.105748+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-3-0/w800_b_wireless-800-rln-130.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-800-series-firmware-1-3-0-w800-b-wireless-800-rln-130-mobi-079d1601d5",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:25:01.975272+00:00",
+      "last_seen": "2026-12-07T15:25:01.975286+00:00",
+      "next_check": "2026-12-08T15:25:01.975290+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/800-series/firmware/1-4-0/w800_b_wireless-800-rln-140.html": {
@@ -188160,5 +188240,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-07T15:22:09.824500+00:00"
+  "updated_at": "2026-12-07T15:25:02.048718+00:00"
 }
