@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-site-finesse-0a4d41be3c
 source_url: https://developer.cisco.com/site/finesse/
-retrieved_at: 2026-08-24T22:14:13.381582+00:00
+retrieved_at: 2026-12-07T15:05:51.839794+00:00
 ---
 
 Finesse
@@ -43,3 +43,11 @@ JOIN THE DISCUSSION
 Finesse Community
 
 Bring your questions to the Finesse community! Engage, collaborate and share with your fellow experts in the developer forum.
+
+## Figuras
+
+![Packaged Contact Center Enterprise 12.6(1) Sandbox (with Finesse)](https://pubhub.devnetcloud.com/media/finesse/site/images/PCCE_12.6.png)
+
+![Developer Support](https://static.production.devnetcloud.com/pubhubsdk/img/support-ticket.png)
+
+![Finesse Community](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)

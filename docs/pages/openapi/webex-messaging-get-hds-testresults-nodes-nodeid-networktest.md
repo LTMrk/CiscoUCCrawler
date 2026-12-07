@@ -10,7 +10,7 @@ tags: Hybrid Data Security
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.541174+00:00
+retrieved_at: 2026-12-07T15:00:09.489573+00:00
 ---
 
 # GET /hds/testResults/nodes/{nodeId}/networkTest

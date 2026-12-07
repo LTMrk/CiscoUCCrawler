@@ -10,7 +10,7 @@ tags: People
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.562802+00:00
+retrieved_at: 2026-12-07T15:00:09.495421+00:00
 ---
 
 # GET /people/me

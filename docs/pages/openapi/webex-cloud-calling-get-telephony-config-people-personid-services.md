@@ -10,7 +10,7 @@ tags: User Call Settings (3/3)
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.035604+00:00
+retrieved_at: 2026-12-07T15:00:08.859087+00:00
 ---
 
 # GET /telephony/config/people/{personId}/services

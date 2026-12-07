@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-7800-series-200903-troubleshoot-one-way-audio-issue--523fbd4eeb
 source_url: https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-7800-series/200903-Troubleshoot-One-Way-Audio-Issue-Using-C.html
-retrieved_at: 2026-08-17T01:09:20.963185+00:00
+retrieved_at: 2026-12-07T15:08:26.486383+00:00
 ---
 
 Troubleshoot One Way Audio Issue Using CLI Debug Outputs from Cisco IP Phone 7800/8800 Series
@@ -242,3 +242,9 @@ Cisco TAC Engineer
 - IP Phone 7800 Series
 
 - IP Phone 8800 Series
+
+## Figuras
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

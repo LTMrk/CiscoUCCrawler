@@ -10,7 +10,7 @@ tags: Messages
 deprecated: false
 scopes: spark:all, spark:messages_write
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.545756+00:00
+retrieved_at: 2026-12-07T15:00:09.492861+00:00
 ---
 
 # PUT /messages/{messageId}

@@ -10,7 +10,7 @@ tags: Groups
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.135674+00:00
+retrieved_at: 2026-12-07T15:00:08.114277+00:00
 ---
 
 # GET /groups/{groupId}

@@ -10,7 +10,7 @@ tags: SCIM 2 Users
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.165061+00:00
+retrieved_at: 2026-12-07T15:00:08.143770+00:00
 ---
 
 # PUT /identity/scim/{orgId}/v2/Users/{userId}

@@ -10,7 +10,7 @@ tags: Partner Tags
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.169818+00:00
+retrieved_at: 2026-12-07T15:00:08.148523+00:00
 ---
 
 # GET /partner/tags/organizations/{orgId}/subscriptions/{subscriptionId}

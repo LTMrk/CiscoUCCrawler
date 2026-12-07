@@ -10,7 +10,7 @@ tags: Identity Organization
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.133802+00:00
+retrieved_at: 2026-12-07T15:00:08.112198+00:00
 ---
 
 # POST /identity/organizations/{orgId}/users/{userId}/actions/generateOtp

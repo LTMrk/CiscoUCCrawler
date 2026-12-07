@@ -10,7 +10,7 @@ tags: Teams
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.569960+00:00
+retrieved_at: 2026-12-07T15:00:09.500422+00:00
 ---
 
 # POST /teams

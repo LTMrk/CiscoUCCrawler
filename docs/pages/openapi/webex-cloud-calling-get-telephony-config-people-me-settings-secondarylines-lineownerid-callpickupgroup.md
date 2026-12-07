@@ -10,7 +10,7 @@ tags: Call Settings For Me
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.676206+00:00
+retrieved_at: 2026-12-07T15:00:08.631827+00:00
 ---
 
 # GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callPickupGroup

@@ -10,7 +10,7 @@ tags: Call Settings For Me With UserHub Phase2
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.720249+00:00
+retrieved_at: 2026-12-07T15:00:08.644305+00:00
 ---
 
 # POST /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events

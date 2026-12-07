@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-docs-webdialer-37236a2112
 source_url: https://developer.cisco.com/docs/webdialer/
-retrieved_at: 2026-08-24T22:13:01.326925+00:00
+retrieved_at: 2026-12-07T15:04:20.701335+00:00
 ---
 
 # Overview
@@ -872,3 +872,11 @@ See the CTI Supported Device Matrix
 | uid | The user on who's behalf to make the call |
 | appid | The proxy user ID |
 | pwd | The proxy user password |
+
+## Figuras
+
+![Make Call](https://pubhub.devnetcloud.com/media/webdialer-developer-guide/docs/documents/developer-guide/images/MakeCallResponse.bmp#developer.cisco.com)
+
+![Make Call Request](https://pubhub.devnetcloud.com/media/webdialer-developer-guide/docs/documents/developer-guide/images/MakeCallRequest.bmp#developer.cisco.com)
+
+![Make Call Request](https://pubhub.devnetcloud.com/media/webdialer-developer-guide/docs/documents/developer-guide/images/MakeCallProxyRequest.bmp#developer.cisco.com)

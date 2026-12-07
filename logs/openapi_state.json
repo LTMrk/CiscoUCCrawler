@@ -1,10 +1,10 @@
 {
   "_schema_version": 2,
   "webex-admin.json": {
-    "actualizado": "2026-11-16T12:36:50.175385+00:00",
+    "actualizado": "2026-12-07T15:00:08.154095+00:00",
     "api": "Webex Admin",
     "api_version": "1.0.0",
-    "content_sha": "3ddc1ece0a6c8d4fdd19459b760cd61f5c10145622e09d0784f645f46cde599c",
+    "content_sha": "54939198a139fdcb7231aa6c9387954ac0241bc4e13af03ba365ed6d8eab76c9",
     "deprecadas": {
       "DELETE /workspaceLocations/{locationId}": true,
       "DELETE /workspaceLocations/{locationId}/floors/{floorId}": true,
@@ -168,7 +168,7 @@
       "PUT /workspaceLocations/{locationId}": "webex-admin-put-workspacelocations-locationid",
       "PUT /workspaceLocations/{locationId}/floors/{floorId}": "webex-admin-put-workspacelocations-locationid-floors-floorid"
     },
-    "sha": "f64abaacf71b36432ad995ba2da084758835e794"
+    "sha": "524640de5c4d08004593bb0a6a28834c84a77b0f"
   },
   "webex-broadworks.json": {
     "actualizado": "2026-11-16T12:36:50.256726+00:00",
@@ -200,10 +200,10 @@
     "sha": "ab709fcec88f9c0ac4a3299be93256b122a93d32"
   },
   "webex-cloud-calling.json": {
-    "actualizado": "2026-11-23T14:21:16.158039+00:00",
+    "actualizado": "2026-12-07T15:00:08.936455+00:00",
     "api": "Webex Cloud Calling",
     "api_version": "1.0.0",
-    "content_sha": "9adee6d91aca0020a00ab48ad33d86b357e44331db7e3c6e7da60264cf07ba4c",
+    "content_sha": "a0976ef846296032e8ea0443abfdc9d85e6ce5762a59a0978be393f62feb7b1d",
     "deprecadas": {
       "GET /people/{personId}/features/applications": true,
       "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers": true,
@@ -1455,7 +1455,7 @@
       "PUT /workspaces/{workspaceId}/features/outgoingPermission/accessCodes": "webex-cloud-calling-put-workspaces-workspaceid-features-outgoingpermission-accesscodes",
       "PUT /workspaces/{workspaceId}/features/outgoingPermission/autoTransferNumbers": "webex-cloud-calling-put-workspaces-workspaceid-features-outgoingpermission-autotransfernumbers"
     },
-    "sha": "c392da41e536603ac2e27956eace02778e238223"
+    "sha": "d8f2355fd6ab19bf88d8c008331e60e2a8dcea28"
   },
   "webex-contact-center.json": {
     "actualizado": "2026-11-30T15:10:47.012686+00:00",
@@ -2135,10 +2135,10 @@
     "sha": "6cd1568d6a046fc4d576229efb1b79e8feb771be"
   },
   "webex-meeting.json": {
-    "actualizado": "2026-11-16T12:36:51.565537+00:00",
+    "actualizado": "2026-12-07T15:00:09.315476+00:00",
     "api": "Webex Meetings",
     "api_version": "1.0.0",
-    "content_sha": "5398de049814af356a1c9eb8ce1a911c24f03f67bfdf669e0bf2c345f1b207e8",
+    "content_sha": "c1a8bd8a1f355dd79bb95fcdeecd22d4ed1bd22c46f9cf35702396d2f504b4c7",
     "deprecadas": {},
     "operaciones": {
       "DELETE /admin/meeting/config/trackingCodes/{trackingCodeId}": "webex-meeting-delete-admin-meeting-config-trackingcodes-trackingcodeid",
@@ -2313,13 +2313,13 @@
       "PUT /people/{personId}": "webex-meeting-put-people-personid",
       "PUT /webhooks/{webhookId}": "webex-meeting-put-webhooks-webhookid"
     },
-    "sha": "6d60fc00b29ae2ad04d41c890e9fde669903ef13"
+    "sha": "258d733992433d480ec5b1d6a4473ff6c6b77f0c"
   },
   "webex-messaging.json": {
-    "actualizado": "2026-11-23T14:21:16.574769+00:00",
+    "actualizado": "2026-12-07T15:00:09.503756+00:00",
     "api": "Webex Messaging",
     "api_version": "1.0.0",
-    "content_sha": "1b3079fdf1e01c88e144ff47991ebf0b7dcb47d71011c0eec28044d5783f316f",
+    "content_sha": "e74940a73c469957f889c336df4be333f5983bf982461d5b97ad1c41b7996de8",
     "deprecadas": {
       "GET /rooms/{roomId}/meetingInfo": true
     },
@@ -2388,7 +2388,7 @@
       "PUT /teams/{teamId}": "webex-messaging-put-teams-teamid",
       "PUT /webhooks/{webhookId}": "webex-messaging-put-webhooks-webhookid"
     },
-    "sha": "c6682560fff258a8ca6fb04c60fdd6cfe5430105"
+    "sha": "37ae12b0193342779604faec36309806488edee7"
   },
   "webex-ucm.json": {
     "actualizado": "2026-11-16T12:36:51.790595+00:00",

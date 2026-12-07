@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-docs-user-data-services-67db9977e9
 source_url: https://developer.cisco.com/docs/user-data-services/
-retrieved_at: 2026-08-24T22:12:49.438446+00:00
+retrieved_at: 2026-12-07T15:03:58.415576+00:00
 ---
 
 # Overview
@@ -519,3 +519,7 @@ Next
 | 409 | A conflict has occurred when attempting to carry out the request. Once source of this error is when a POST method attempts to add information to the database that already exists, for example a duplicate object. |
 | 500 | An internal exception has occurred. |
 | 503 | The server is temporarily overloaded. Please wait and try your request later. |
+
+## Figuras
+
+![CORS config](https://pubhub.devnetcloud.com/media/user-data-services-api-reference/docs/developer-guide/assets/images/cors_ui.png#developer.cisco.com)

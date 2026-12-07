@@ -10,7 +10,7 @@ tags: Webhooks
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.572061+00:00
+retrieved_at: 2026-12-07T15:00:09.501909+00:00
 ---
 
 # GET /webhooks/{webhookId}

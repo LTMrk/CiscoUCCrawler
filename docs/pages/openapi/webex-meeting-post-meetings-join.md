@@ -10,7 +10,7 @@ tags: Meetings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.523852+00:00
+retrieved_at: 2026-12-07T15:00:09.276628+00:00
 ---
 
 # POST /meetings/join

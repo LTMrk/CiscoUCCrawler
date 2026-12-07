@@ -10,7 +10,7 @@ tags: Rooms
 deprecated: false
 scopes: spark:all, spark:rooms_write
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.566857+00:00
+retrieved_at: 2026-12-07T15:00:09.498500+00:00
 ---
 
 # DELETE /rooms/{roomId}

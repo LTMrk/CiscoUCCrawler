@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.560672+00:00
+retrieved_at: 2026-12-07T15:00:08.583261+00:00
 ---
 
 # PUT /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}

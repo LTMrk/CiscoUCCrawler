@@ -10,7 +10,7 @@ tags: Locations
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.950345+00:00
+retrieved_at: 2026-12-07T15:00:08.802553+00:00
 ---
 
 # GET /locations/{locationId}/floors

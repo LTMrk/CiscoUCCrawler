@@ -10,7 +10,7 @@ tags: Meeting Q and A
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.511340+00:00
+retrieved_at: 2026-12-07T15:00:09.264794+00:00
 ---
 
 # GET /meetings/q_and_a/{questionId}/answers

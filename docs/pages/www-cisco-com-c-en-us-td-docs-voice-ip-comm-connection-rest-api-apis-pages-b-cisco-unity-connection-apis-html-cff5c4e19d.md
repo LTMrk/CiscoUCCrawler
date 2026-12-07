@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-apis-pages-b-cisco-unity-connection-apis-html-cff5c4e19d
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/APIs_Pages/b_Cisco_Unity_Connection_APIs.html
-retrieved_at: 2026-08-17T02:20:49.377232+00:00
+retrieved_at: 2026-12-07T15:08:00.950997+00:00
 ---
 
 Cisco Unity Connection APIs
@@ -98,6 +98,10 @@ Troubleshooting
 
 Draft
 
+### This Document Applies to These Products
+
+- Unity Connection
+
 | Note | All the REST APIs support both the IPv4 and IPv6 addresses.
                               		  However, the IPv6 address works only when Connection platform is configured in
                               		  Dual (IPv4/IPv6) mode. For more information see the chapter "Adding or Changing the IPv6
@@ -112,3 +116,7 @@ Draft
                               		  "query=(alias%20is%20Bob%5C%26Smith)". Here a special character "\" is encoded
                               		  to "%5C". |
 |---|---|
+
+## Figuras
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

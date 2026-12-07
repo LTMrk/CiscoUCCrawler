@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-site-task-routing-4a6a937970
 source_url: https://developer.cisco.com/site/task-routing/
-retrieved_at: 2026-08-24T22:15:10.087700+00:00
+retrieved_at: 2026-12-07T15:07:01.888057+00:00
 ---
 
 Task Routing for Contact Center
@@ -59,3 +59,11 @@ JOIN THE DISCUSSION
 Task Routing Community
 
 Bring your questions to the Task Routing community! Engage, collaborate and share with your fellow experts in the developer forum.
+
+## Figuras
+
+![PCCE 12.6 Sandbox](https://pubhub.devnetcloud.com/media/task-routing/site/images/PCCE_12.6.png)
+
+![Developer Support](https://static.production.devnetcloud.com/pubhubsdk/img/support-ticket.png)
+
+![Task Routing Community](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)

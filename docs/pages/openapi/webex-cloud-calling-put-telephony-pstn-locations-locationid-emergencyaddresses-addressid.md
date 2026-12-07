@@ -10,7 +10,7 @@ tags: PSTN
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.973590+00:00
+retrieved_at: 2026-12-07T15:00:08.815830+00:00
 ---
 
 # PUT /telephony/pstn/locations/{locationId}/emergencyAddresses/{addressId}

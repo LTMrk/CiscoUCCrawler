@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/in
 repo: webex/webex-js-sdk
 ruta: packages/@webex/internal-plugin-llm/docs/architecture.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:30.015620+00:00
+retrieved_at: 2026-12-07T15:00:12.500791+00:00
 ---
 
 # webex-js-sdk — packages/@webex/internal-plugin-llm/docs/architecture.md
@@ -35,6 +35,10 @@ plugin registration, the contract index, and how the package meets the rest of t
 
 Related context: [specification registry](specs/README.md) ·
 [package agent instructions](../AGENTS.md)
+
+Current channel lifecycle, replacement notification ordering, and primary-only diagnostics are
+specified in [the channel lifecycle contract](../src/docs/README.md#channel-lifecycle-2026-11-20).
+The older session-map descriptions below predate the per-channel transport/factory model.
 
 ## Applicability
 

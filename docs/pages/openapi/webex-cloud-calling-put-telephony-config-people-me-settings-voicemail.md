@@ -10,7 +10,7 @@ tags: Call Settings For Me
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.677598+00:00
+retrieved_at: 2026-12-07T15:00:08.632643+00:00
 ---
 
 # PUT /telephony/config/people/me/settings/voicemail

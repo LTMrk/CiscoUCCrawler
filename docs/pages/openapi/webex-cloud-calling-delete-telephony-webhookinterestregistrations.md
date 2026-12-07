@@ -10,7 +10,7 @@ tags: Webhook Interest Registrations
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.101101+00:00
+retrieved_at: 2026-12-07T15:00:08.890094+00:00
 ---
 
 # DELETE /telephony/webhookInterestRegistrations

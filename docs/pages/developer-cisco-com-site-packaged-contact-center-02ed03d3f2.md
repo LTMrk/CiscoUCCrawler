@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-site-packaged-contact-center-02ed03d3f2
 source_url: https://developer.cisco.com/site/packaged-contact-center/
-retrieved_at: 2026-08-24T22:14:40.017660+00:00
+retrieved_at: 2026-12-07T15:06:33.781124+00:00
 ---
 
 Packaged Contact Center Enterprise
@@ -33,3 +33,11 @@ JOIN THE DISCUSSION
 Packaged CCE Community
 
 Bring your questions to the Packaged CCE community! Engage, collaborate and share with your fellow experts in the developer forum.
+
+## Figuras
+
+![PCCE 12.6 Sandbox](https://pubhub.devnetcloud.com/media/pcce-microsite/site/images/PCCE_12.6.png)
+
+![Developer Support](https://static.production.devnetcloud.com/pubhubsdk/img/support-ticket.png)
+
+![Packaged CCE Community](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)

@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-site-customer-voice-portal-e161aa4679
 source_url: https://developer.cisco.com/site/customer-voice-portal/
-retrieved_at: 2026-08-24T22:14:00.190369+00:00
+retrieved_at: 2026-12-07T15:05:24.136819+00:00
 ---
 
 Customer Voice Portal
@@ -47,3 +47,11 @@ JOIN THE DISCUSSION
 Customer Voice Portal Product Community
 
 Bring your questions to the Customer Voice Portal product community! Engage, collaborate and share with your fellow experts in the product forum.
+
+## Figuras
+
+![PCCE 12.6 (with CVP) Sandbox](https://pubhub.devnetcloud.com/media/customer-voice-portal--microsite/site/images/PCCE_12.6.png)
+
+![Customer Voice Portal Developer Community](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)
+
+![Customer Voice Portal Product Community](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)

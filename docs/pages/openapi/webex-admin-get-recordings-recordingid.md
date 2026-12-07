@@ -10,7 +10,7 @@ tags: Recordings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.150901+00:00
+retrieved_at: 2026-12-07T15:00:08.129640+00:00
 ---
 
 # GET /recordings/{recordingId}

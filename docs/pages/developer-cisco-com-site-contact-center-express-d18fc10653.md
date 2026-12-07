@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-site-contact-center-express-d18fc10653
 source_url: https://developer.cisco.com/site/contact-center-express/
-retrieved_at: 2026-08-24T22:13:42.625137+00:00
+retrieved_at: 2026-12-07T15:04:55.625161+00:00
 ---
 
 Unified Contact Center Express
@@ -71,3 +71,15 @@ JOIN THE DISCUSSION
 Scripting Community
 
 Bring your questions to the UCCX Scripting community! Engage, collaborate and share with your fellow experts in the developer forum.
+
+## Figuras
+
+![Contact Center Express 12.5(1) SU1 Sandbox](https://pubhub.devnetcloud.com/media/contact-center-express/site/images/Contact_Center_Express_12.5_SU1.png)
+
+![Unified CCX FAQ](https://pubhub.devnetcloud.com/media/contact-center-express/site/images/support-faq.png)
+
+![CTI Protocol Community](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)
+
+![Configuration API Communnity](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)
+
+![Scripting Community](https://static.production.devnetcloud.com/pubhubsdk/img/support-forum.png)

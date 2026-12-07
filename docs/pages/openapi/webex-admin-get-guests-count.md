@@ -10,7 +10,7 @@ tags: Guest Management
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.136576+00:00
+retrieved_at: 2026-12-07T15:00:08.115188+00:00
 ---
 
 # GET /guests/count

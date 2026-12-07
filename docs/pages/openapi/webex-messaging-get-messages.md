@@ -10,7 +10,7 @@ tags: Messages
 deprecated: false
 scopes: spark-compliance:messages_read, spark:all, spark:messages_read
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.544551+00:00
+retrieved_at: 2026-12-07T15:00:09.491881+00:00
 ---
 
 # GET /messages

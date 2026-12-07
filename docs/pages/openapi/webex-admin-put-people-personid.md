@@ -10,7 +10,7 @@ tags: People
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.147173+00:00
+retrieved_at: 2026-12-07T15:00:08.125681+00:00
 ---
 
 # PUT /people/{personId}
@@ -79,7 +79,7 @@ To remove the attendee privilege for a user on a meeting site, remove the `siten
 - `manager` (string): A manager identifier.
 - `managerId` (string): Person ID of the manager.
 - `title` (string): The person's title.
-- `addresses` (array): A person's addresses.
+- `addresses` (array): A person's addresses. Send an array of address objects, even for a single address.
   - `type` (string): The type of address.
   - `country` (string): The user's country.
   - `locality` (string): The user's locality, often city.

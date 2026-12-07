@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-docs-customer-voice-portal-f0e76442ce
 source_url: https://developer.cisco.com/docs/customer-voice-portal/
-retrieved_at: 2026-08-24T22:12:01.013808+00:00
+retrieved_at: 2026-12-07T15:02:49.593731+00:00
 ---
 
 # What is Customer Voice Portal?
@@ -179,3 +179,9 @@ Next
 | Media APIs | These APIs can be used to: Deploy a media file in CVP Media server Update an existing media file in CVP Media server Access the details (current status of the application, the created date and time, last modified date and time, and last operation date and time, etc.) of a particular media file deployed in CVP media server Delete an existing deployed media file from CVP Media Server |
 | Syslog APIs | Syslog APIs are provided to update and delete the syslog server details of already configured syslog server for existing CVP managed devices. The syslog details of the device will be delivered to the syslog server configured through syslog APIs. These APIs can be used to: Update existing syslog server details for CVP managed devices Get syslog server details of a CVP managed device |
 | SNMP Configuration Entities API | SNMP Configuration Entities APIs allows users to update the SNMP community string entities for the CVP managed devices and can be used to: Create/Update/Delete SNMP Configuration Entities (such as Community String, Users, Notification Destinations, etc.) in the specified devices Get details of a SNMP configuration entity Get a list of SNMP Configuration entities details. |
+
+## Figuras
+
+![CVP Custom Elements Architecture](https://pubhub.devnetcloud.com/media/customer-voice-portal-microsite-docs/docs/overview/customer-voice-portal-overview/images/cvp-custom-elements-architecture.svg#developer.cisco.com)
+
+![CVP REST APIs Architecture](https://pubhub.devnetcloud.com/media/customer-voice-portal-microsite-docs/docs/overview/customer-voice-portal-overview/images/cvp-rest-api-architecture.svg#developer.cisco.com)

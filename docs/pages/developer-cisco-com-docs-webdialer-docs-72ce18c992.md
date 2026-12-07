@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-docs-webdialer-docs-72ce18c992
 source_url: https://developer.cisco.com/docs/webdialer-docs/
-retrieved_at: 2026-08-24T22:12:53.680740+00:00
+retrieved_at: 2026-12-07T15:04:05.630031+00:00
 ---
 
 # Overview
@@ -35,3 +35,7 @@ Provides a basic interactive user interface for users to log in, select their de
 Limited functionality; UI is not customizable.
 
 Next
+
+## Figuras
+
+![WebDialer UI](https://pubhub.devnetcloud.com/media/webdialer-docs/docs/overview/../images/make_call_response.png#developer.cisco.com)

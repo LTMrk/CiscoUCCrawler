@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-site-unity-connection-358a4ce30c
 source_url: https://developer.cisco.com/site/unity-connection/
-retrieved_at: 2026-08-24T22:15:28.411841+00:00
+retrieved_at: 2026-12-07T15:07:29.226032+00:00
 ---
 
 ## Get Started with Cisco
@@ -39,3 +39,7 @@ For an example and details on obtaining a Unity Connection SSO token with a web 
 For an example and details on using a Unity Connection SSO token with CUC APIs, click here .
 
 ## Discuss
+
+## Figuras
+
+![SSO Key](https://pubhub.devnetcloud.com/media/cuc/site/images/sso_key.jpg)

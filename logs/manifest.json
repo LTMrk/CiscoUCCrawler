@@ -23,15 +23,15 @@
     "https://developer.cisco.com/docs/axl/": {
       "content_sha": "1f9855c30c39d4fd623224b395e38aa7f143f154844be4a83123d4c66a10217e",
       "doc_id": "developer-cisco-com-docs-axl-26770b8924",
-      "etag": "W/\"09b0876b86e806b701f4ab3604c5afff\"",
+      "etag": "79a18f9e5038fb7275721ef837cfbc67e919f1cec2a1af1ed07927fcdc98fc7c",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:11:30.642220+00:00",
       "last_changed": "2026-08-24T22:11:30.642220+00:00",
-      "last_modified": "Mon, 22 Jun 2026 11:20:57 GMT",
-      "last_seen": "2026-11-02T12:36:26.145542+00:00",
-      "next_check": "2026-12-02T12:36:26.145542+00:00",
+      "last_modified": "2026-12-05 03:36:02.227383727 +0000 UTC m=+12286.289831723",
+      "last_seen": "2026-12-07T15:00:57.174253+00:00",
+      "next_check": "2027-01-06T15:00:57.174253+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/axl/archived-references/": {
       "content_sha": "d3e56035a576722b794b015857c41eaec1f4cc9e24de293d0166a8a42d4d36aa",
@@ -101,28 +101,28 @@
     "https://developer.cisco.com/docs/broadworks/": {
       "content_sha": "582d4531743e3ea279afb089e7de7e59bd1fc0847df8c0c1435454d8262194cb",
       "doc_id": "developer-cisco-com-docs-broadworks-f8e3ccd280",
-      "etag": "W/\"eb90d29580f3d10c3084f9c3e233834f\"",
+      "etag": "143c590edbf7b449914d773f7da425f21c6272564ea6abacfd9e878cbfa4920a",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:11:34.938864+00:00",
       "last_changed": "2026-08-24T22:11:34.938864+00:00",
-      "last_modified": "Mon, 22 Jun 2026 11:00:00 GMT",
-      "last_seen": "2026-11-02T12:36:30.134643+00:00",
-      "next_check": "2026-12-02T12:36:30.134643+00:00",
+      "last_modified": "2026-12-07 15:01:03.042709284 +0000 UTC m=+5939.914177171",
+      "last_seen": "2026-12-07T15:01:07.097811+00:00",
+      "next_check": "2027-01-06T15:01:07.097811+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/cer-config/": {
       "content_sha": "03e3f57fe55bbaf0eed532a06a4f7dbd0f3c36148e9efbd6c583781d146281ff",
       "doc_id": "developer-cisco-com-docs-cer-config-6c04811f22",
-      "etag": "W/\"c3b83c823d20a1906c1941aa303fbd7d\"",
+      "etag": "cb3655a857a4979086868c4cab114a543ee99a283ea1e46192cc7d297f775b27",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:11:38.922873+00:00",
       "last_changed": "2026-08-24T22:11:38.922873+00:00",
-      "last_modified": "Mon, 08 Jun 2026 12:06:54 GMT",
-      "last_seen": "2026-11-02T12:36:34.495042+00:00",
-      "next_check": "2026-12-02T12:36:34.495042+00:00",
+      "last_modified": "2026-12-07 15:01:18.569234973 +0000 UTC m=+5955.440702883",
+      "last_seen": "2026-12-07T15:01:22.624766+00:00",
+      "next_check": "2027-01-06T15:01:22.624766+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/cer-config/user-management/": {
       "content_sha": "f1607c857d8f2fdb0fa1032df9700cc6d7368236af400ee805765d688f306da8",
@@ -140,15 +140,15 @@
     "https://developer.cisco.com/docs/cisco-emergency-responder-configuration-api-v15su1/": {
       "content_sha": "17459154bf1747b374b3d1a8c18f27f2f12d3b276478cdbb1f75a22169687a6f",
       "doc_id": "developer-cisco-com-docs-cisco-emergency-responder-configuration-api-v15su1-230a1cedd8",
-      "etag": "W/\"5a1d36b17230d5a28f97705c0f7bf1f2\"",
+      "etag": "b19f2caa9ec1529490fa2ace4239d9837c00f7fa0f520fa8e90a84342263d5f8",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:11:43.209440+00:00",
       "last_changed": "2026-08-24T22:11:43.209440+00:00",
-      "last_modified": "Mon, 22 Jun 2026 21:20:06 GMT",
-      "last_seen": "2026-11-02T12:36:38.424750+00:00",
-      "next_check": "2026-12-02T12:36:38.424750+00:00",
+      "last_modified": "2026-12-07 15:01:51.535957833 +0000 UTC m=+5988.506032196",
+      "last_seen": "2026-12-07T15:01:55.573442+00:00",
+      "next_check": "2027-01-06T15:01:55.573442+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/cisco-emergency-responder-configuration-api-v15su1/user-management/": {
       "content_sha": "d91e8230a05c56d4a3dd34aee05185fa924bc9aa9680a9a879938456dbff649a",
@@ -166,15 +166,15 @@
     "https://developer.cisco.com/docs/cisco-emergency-responder-configuration-api-v15su2/": {
       "content_sha": "3fc5a3684b1f100c90a02192702df2abe4512f747bb29aa58cddfcdeb03e7d78",
       "doc_id": "developer-cisco-com-docs-cisco-emergency-responder-configuration-api-v15su2-8c14819913",
-      "etag": "W/\"8ca6eaf6eeb9679005504a93144e47e9\"",
+      "etag": "07d7d6c053df5cddf6d81aa7d36e3340ebab73101e5d38f086e86147b4bafa7f",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:11:47.554524+00:00",
       "last_changed": "2026-08-24T22:11:47.554524+00:00",
-      "last_modified": "Mon, 08 Jun 2026 09:41:05 GMT",
-      "last_seen": "2026-11-02T12:36:42.743830+00:00",
-      "next_check": "2026-12-02T12:36:42.743830+00:00",
+      "last_modified": "2026-12-07 15:02:02.278281119 +0000 UTC m=+5999.149749010",
+      "last_seen": "2026-12-07T15:02:06.310580+00:00",
+      "next_check": "2027-01-06T15:02:06.310580+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/cisco-emergency-responder-configuration-api-v15su2/user-management/": {
       "content_sha": "d91e8230a05c56d4a3dd34aee05185fa924bc9aa9680a9a879938456dbff649a",
@@ -192,28 +192,28 @@
     "https://developer.cisco.com/docs/cisco-meeting-server/": {
       "content_sha": "f9da2621a1568824d3bb306abbedcb52a6be1f6c39a89708a837851f00c0e7aa",
       "doc_id": "developer-cisco-com-docs-cisco-meeting-server-bf36c37534",
-      "etag": "W/\"f91637a175e19a7018c2580d46fdee6e\"",
+      "etag": "4bca1a30ae61ab8bf07ef9cdd982191d6143fc9f0945780a3226198e917b0798",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:11:52.064068+00:00",
       "last_changed": "2026-08-24T22:11:52.064068+00:00",
-      "last_modified": "Mon, 22 Jun 2026 14:47:25 GMT",
-      "last_seen": "2026-11-02T12:36:46.912135+00:00",
-      "next_check": "2026-12-02T12:36:46.912135+00:00",
+      "last_modified": "2026-12-07 15:02:19.048295238 +0000 UTC m=+6016.018369604",
+      "last_seen": "2026-12-07T15:02:23.280946+00:00",
+      "next_check": "2027-01-06T15:02:23.280946+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/contact-center-express/": {
       "content_sha": "da4b03fc7ae0d13b3314f264c6c5872b49ad069e491d029cb6b297ddee471984",
       "doc_id": "developer-cisco-com-docs-contact-center-express-10617c8a2d",
-      "etag": "W/\"9c0d1361f257fcf9ad57f9607330f1eb\"",
+      "etag": "afacd8a7d09990e8d928523c0d77acf1257ffdbc74f4508696d31ea715b62618",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:11:56.672911+00:00",
       "last_changed": "2026-08-24T22:11:56.672911+00:00",
-      "last_modified": "Thu, 17 Sep 2026 00:01:22 GMT",
-      "last_seen": "2026-11-02T12:36:51.409176+00:00",
-      "next_check": "2026-12-02T12:36:51.409176+00:00",
+      "last_modified": "2026-12-06 20:48:14.253041844 +0000 UTC m=+1013.809032404",
+      "last_seen": "2026-12-07T15:02:34.098806+00:00",
+      "next_check": "2027-01-06T15:02:34.098806+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/contact-center-express/agent-state-masks/": {
       "content_sha": "428ae146671a778bc1366563e1810f61f4e7fe9796e15e5136781b676ebd8990",
@@ -555,69 +555,69 @@
       "unchanged_runs": 1
     },
     "https://developer.cisco.com/docs/customer-voice-portal/": {
-      "content_sha": "de85272276ad857368efcf70d34e2466edad6fb1af2ac5dbd99bc3fabe1b0309",
+      "content_sha": "d7f24312b95247f66c10ab30db8d4e8d8248773365fef4fbba75c80ea23492a2",
       "doc_id": "developer-cisco-com-docs-customer-voice-portal-f0e76442ce",
-      "etag": "W/\"28193c3987320b358b47d11c38781501\"",
+      "etag": "4e98b76cefb8cd42893e255398de9b8ae94998d59251c68dd853f3d379f31d51",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:01.013701+00:00",
-      "last_changed": "2026-08-24T22:12:01.013701+00:00",
-      "last_modified": "Mon, 08 Jun 2026 06:04:30 GMT",
-      "last_seen": "2026-11-02T12:36:55.339665+00:00",
-      "next_check": "2026-12-02T12:36:55.339665+00:00",
+      "last_changed": "2026-12-07T15:02:49.593652+00:00",
+      "last_modified": "2026-12-07 15:02:45.442507518 +0000 UTC m=+6042.313975429",
+      "last_seen": "2026-12-07T15:02:49.593652+00:00",
+      "next_check": "2026-12-08T15:02:49.593652+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/docs/enterprise-chat-and-email/": {
-      "content_sha": "c0a5b273edc217f064d3addd542d3321e2eb9a65d9ad12dc951f07378de920b8",
+      "content_sha": "3b94ea7ce063a7a70d5d7f17a5c26dc099b29240bc2cb5e4e97e67cd343dc1bc",
       "doc_id": "developer-cisco-com-docs-enterprise-chat-and-email-5461198a6a",
-      "etag": "W/\"adf2ff00714cb9c52faf7a52cb4b62ec\"",
+      "etag": "0f4efc350769cf2710960e44ff376483d6783c0c29e5dc380c4cbc8ea05afb6c",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:05.301970+00:00",
-      "last_changed": "2026-08-24T22:12:05.301970+00:00",
-      "last_modified": "Mon, 22 Jun 2026 11:13:42 GMT",
-      "last_seen": "2026-11-02T12:36:59.609596+00:00",
-      "next_check": "2026-12-02T12:36:59.609596+00:00",
+      "last_changed": "2026-12-07T15:02:54.707681+00:00",
+      "last_modified": "2026-12-07 15:02:50.587215163 +0000 UTC m=+6047.458683071",
+      "last_seen": "2026-12-07T15:02:54.707681+00:00",
+      "next_check": "2026-12-08T15:02:54.707681+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/docs/enterprise-icm-vru-interface-specification/": {
       "content_sha": "f29864ed161131194223ebb3ce10644c2e95cff2fc6a255d595cc491a88d880a",
       "doc_id": "developer-cisco-com-docs-enterprise-icm-vru-interface-specification-a06b143776",
-      "etag": "W/\"2d92508d5af3a0039c5b84736fc267b1\"",
+      "etag": "7b089cf01bdd5232c15ee32689cb05eef17478c89b0dedb5317dda5e88b71bc5",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:09.588326+00:00",
       "last_changed": "2026-08-24T22:12:09.588326+00:00",
-      "last_modified": "Mon, 08 Jun 2026 06:43:52 GMT",
-      "last_seen": "2026-11-02T12:37:03.706098+00:00",
-      "next_check": "2026-12-02T12:37:03.706098+00:00",
+      "last_modified": "2026-12-07 15:02:56.11831612 +0000 UTC m=+6052.989784008",
+      "last_seen": "2026-12-07T15:03:00.074306+00:00",
+      "next_check": "2027-01-06T15:03:00.074306+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/extension-mobility-api/": {
       "content_sha": "0a8125f9bfba8ab08bfc3ca1b0da85ef92a1d2186a40d37812651a5ee64b9a93",
       "doc_id": "developer-cisco-com-docs-extension-mobility-api-ed6fd680a0",
-      "etag": "W/\"ea64971cb21f4ba7b77e25feed433741\"",
+      "etag": "6af6785cc5c99dd44a7b3ecc01272a658723ca3326f2ae1a9f08340320fe58ec",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:13.892573+00:00",
       "last_changed": "2026-08-24T22:12:13.892573+00:00",
-      "last_modified": "Mon, 08 Jun 2026 09:27:06 GMT",
-      "last_seen": "2026-11-02T12:37:07.742340+00:00",
-      "next_check": "2026-12-02T12:37:07.742340+00:00",
+      "last_modified": "2026-12-07 15:03:01.95026711 +0000 UTC m=+6058.920341474",
+      "last_seen": "2026-12-07T15:03:06.047706+00:00",
+      "next_check": "2027-01-06T15:03:06.047706+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/finesse/": {
       "content_sha": "d784961a9ecabb16a6c7c7e9bbd2b1d23528848bccf5e6977e1f06ccb85a34b5",
       "doc_id": "developer-cisco-com-docs-finesse-b2d7493871",
-      "etag": "W/\"e23afcb55af7e26c7de115f4dc7b014a\"",
+      "etag": "cc484e98ebafc047368d0ef8dbbb3fdcf62147f2e522fcb0e0c00b557b368da7",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:18.275177+00:00",
       "last_changed": "2026-08-24T22:12:18.275177+00:00",
-      "last_modified": "Mon, 22 Jun 2026 10:59:31 GMT",
-      "last_seen": "2026-11-02T12:37:12.165735+00:00",
-      "next_check": "2026-12-02T12:37:12.165735+00:00",
+      "last_modified": "2026-12-06 20:48:15.671896261 +0000 UTC m=+1015.227886805",
+      "last_seen": "2026-12-07T15:03:14.045943+00:00",
+      "next_check": "2027-01-06T15:03:14.045943+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/finesse/about-cisco-finesse-notifications/": {
       "content_sha": "3509553b16e4619e3e6826ccc58aa9e8691692cfebf9adc6aa7172d5f57b0fc6",
@@ -934,15 +934,15 @@
     "https://developer.cisco.com/docs/ios-xe-voip/": {
       "content_sha": "7da25860d991bd42e4699cac23af36364d3e9e8a5e111fa5dde2c9adbd6fb7c1",
       "doc_id": "developer-cisco-com-docs-ios-xe-voip-39b2362610",
-      "etag": "W/\"e56e6b298d8ce8e741af6429899a4670\"",
+      "etag": "5081629f1af45c0fb24245fb96d7c3c4852e33c7a76c3c4b8776c9852acf3e5e",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:22.913250+00:00",
       "last_changed": "2026-08-24T22:12:22.913250+00:00",
-      "last_modified": "Mon, 22 Jun 2026 14:01:36 GMT",
-      "last_seen": "2026-11-02T12:37:16.437270+00:00",
-      "next_check": "2026-12-02T12:37:16.437270+00:00",
+      "last_modified": "2026-12-07 15:03:19.409354136 +0000 UTC m=+6076.280822058",
+      "last_seen": "2026-12-07T15:03:23.602273+00:00",
+      "next_check": "2027-01-06T15:03:23.602273+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/ios-xe-voip/global-sip-configurations/": {
       "content_sha": "119d38a038350f18a33e0ad43d0579f11761fcb656e15fdf46167f2d26efbffb",
@@ -999,41 +999,41 @@
     "https://developer.cisco.com/docs/jabber-web/": {
       "content_sha": "9f06700100e94f2f322d2401fd5e072b5a021abfae1e4124c56fbf6e14891f6c",
       "doc_id": "developer-cisco-com-docs-jabber-web-f5378256a2",
-      "etag": "W/\"87b26ac4309c3380448c18c1b3c6ff0f\"",
+      "etag": "34a86b140fa5bbc26b920e00bd50cf3d046699fdd433fae0811542467f8f06eb",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:27.270796+00:00",
       "last_changed": "2026-08-24T22:12:27.270796+00:00",
-      "last_modified": "Mon, 22 Jun 2026 10:54:00 GMT",
-      "last_seen": "2026-11-02T12:37:20.851683+00:00",
-      "next_check": "2026-12-02T12:37:20.851683+00:00",
+      "last_modified": "2026-12-07 15:03:30.095880987 +0000 UTC m=+6086.967348896",
+      "last_seen": "2026-12-07T15:03:34.090277+00:00",
+      "next_check": "2027-01-06T15:03:34.090277+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/multiplatform-phones/": {
       "content_sha": "c863a030490a6e35c85d712f5902791baee98048f3814e198767bb5931b093c0",
       "doc_id": "developer-cisco-com-docs-multiplatform-phones-64597f47b1",
-      "etag": "W/\"e664f7f354e3eea9dd9c6796576ed600\"",
+      "etag": "594349edf769e0d1d99376ffcdcc0641ebc4827523b9aa7e0989b368aef2a6bc",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:31.568703+00:00",
       "last_changed": "2026-08-24T22:12:31.568703+00:00",
-      "last_modified": "Mon, 08 Jun 2026 06:49:15 GMT",
-      "last_seen": "2026-11-02T12:37:25.120065+00:00",
-      "next_check": "2026-12-02T12:37:25.120065+00:00",
+      "last_modified": "2026-12-07 15:03:37.384703345 +0000 UTC m=+6094.256171233",
+      "last_seen": "2026-12-07T15:03:41.315247+00:00",
+      "next_check": "2027-01-06T15:03:41.315247+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/packaged-contact-center/": {
       "content_sha": "7eda407f9a493e7b356effcd28fdd9d6ba1a850a5769bbf145032c9459f941be",
       "doc_id": "developer-cisco-com-docs-packaged-contact-center-2a5fed015d",
-      "etag": "W/\"6b5a5c000ffdcaefd710c5b226c192ed\"",
+      "etag": "47ff56dad76dca8b2e92441d715a4d20a6de4bbdaeaa772023f511fe2891e4ae",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:36.007901+00:00",
       "last_changed": "2026-08-24T22:12:36.007901+00:00",
-      "last_modified": "Fri, 18 Sep 2026 03:33:52 GMT",
-      "last_seen": "2026-11-02T12:37:29.194545+00:00",
-      "next_check": "2026-12-02T12:37:29.194545+00:00",
+      "last_modified": "2026-12-07 15:03:42.496095041 +0000 UTC m=+6099.466169408",
+      "last_seen": "2026-12-07T15:03:46.600160+00:00",
+      "next_check": "2027-01-06T15:03:46.600160+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/packaged-contact-center/api-dev-guide/": {
       "content_sha": null,
@@ -1079,15 +1079,15 @@
     "https://developer.cisco.com/docs/task-routing/": {
       "content_sha": "969e63687b97da7539bd22cedd1878fb13e8f0dc7d2a64522dec84a99b6b1235",
       "doc_id": "developer-cisco-com-docs-task-routing-cefb866d1f",
-      "etag": "W/\"9549aa993484c6fb2d35cc8067bce5c3\"",
+      "etag": "36aa02f6383226afb1e3cba37e5180793ffb5c07de9e16e0c64df37a2450c0d1",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:44.569453+00:00",
       "last_changed": "2026-08-24T22:12:44.569453+00:00",
-      "last_modified": "Mon, 08 Jun 2026 03:36:35 GMT",
-      "last_seen": "2026-11-02T12:37:33.190709+00:00",
-      "next_check": "2026-12-02T12:37:33.190709+00:00",
+      "last_modified": "2026-12-07 15:03:47.649470243 +0000 UTC m=+6104.619544608",
+      "last_seen": "2026-12-07T15:03:51.704781+00:00",
+      "next_check": "2027-01-06T15:03:51.704781+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/task-routing/creating-script-selector/": {
       "content_sha": "9a7d27ee95d118ea2c5705e877af394f842307ec018697329355f0d1c00967cf",
@@ -1142,43 +1142,43 @@
       "unchanged_runs": 1
     },
     "https://developer.cisco.com/docs/user-data-services/": {
-      "content_sha": "541c9cf2a15476341232e7cdea5c192ff8e86620279fa7a1102d14c07314bfc6",
+      "content_sha": "3d2ff153d5d7deeb320826b181f4cb51947a2f6f07eeaf2ef82416fe332d03c9",
       "doc_id": "developer-cisco-com-docs-user-data-services-67db9977e9",
-      "etag": "W/\"2154f58e9debb26dbf18e35323c386f9\"",
+      "etag": "8e00e7d9afb388947bfbfeaf72a747d99de3281733cbbe61923e608fedd95e52",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:49.438336+00:00",
-      "last_changed": "2026-08-24T22:12:49.438336+00:00",
-      "last_modified": "Mon, 22 Jun 2026 12:18:39 GMT",
-      "last_seen": "2026-11-02T12:37:37.140596+00:00",
-      "next_check": "2026-12-02T12:37:37.140596+00:00",
+      "last_changed": "2026-12-07T15:03:58.415497+00:00",
+      "last_modified": "2026-12-07 09:33:03.181816109 +0000 UTC m=+1934.247824201",
+      "last_seen": "2026-12-07T15:03:58.415497+00:00",
+      "next_check": "2026-12-08T15:03:58.415497+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/docs/webdialer-docs/": {
-      "content_sha": "92beb7281ffbf890ceed1f699598739335bc8116cdb94901977a0f7405506447",
+      "content_sha": "d098db66f3b5c7967b4f823414b0c9eda690e41861fd57e28e14bfd0163ee5e8",
       "doc_id": "developer-cisco-com-docs-webdialer-docs-72ce18c992",
-      "etag": "W/\"9189800e935d2a49fda6bb6258656e36\"",
+      "etag": "a8a554c6591edaae13a0e453f7a5ca65259924fcff7a0b64fa95fef03460dd2e",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:12:53.680653+00:00",
-      "last_changed": "2026-08-24T22:12:53.680653+00:00",
-      "last_modified": "Mon, 22 Jun 2026 19:36:37 GMT",
-      "last_seen": "2026-11-02T12:37:41.479155+00:00",
-      "next_check": "2026-12-02T12:37:41.479155+00:00",
+      "last_changed": "2026-12-07T15:04:05.629961+00:00",
+      "last_modified": "2026-12-07 15:04:01.651898696 +0000 UTC m=+6118.621973063",
+      "last_seen": "2026-12-07T15:04:05.629961+00:00",
+      "next_check": "2026-12-08T15:04:05.629961+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/docs/webdialer/": {
-      "content_sha": "3b3a4975c5fb58f987763c77f5bafa67ab0695c069c35b68d8d8fd1dd11d7728",
+      "content_sha": "951009f72a88d4407fdf898ca41877d0b219cfa2a410a9b07469008cbe80b556",
       "doc_id": "developer-cisco-com-docs-webdialer-37236a2112",
-      "etag": "W/\"0213ecfc0e25dafdd1e3249b60b087b8\"",
+      "etag": "4786471db9d13b5cf996195ffbb279e3d108e432cba66c04d89d54cdc322eb8c",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:01.326815+00:00",
-      "last_changed": "2026-08-24T22:13:01.326815+00:00",
-      "last_modified": "Mon, 03 Aug 2026 06:11:08 GMT",
-      "last_seen": "2026-11-02T12:37:45.586299+00:00",
-      "next_check": "2026-12-02T12:37:45.586299+00:00",
+      "last_changed": "2026-12-07T15:04:20.701251+00:00",
+      "last_modified": "2026-12-02 08:19:22.769063267 +0000 UTC m=+41619.925751876",
+      "last_seen": "2026-12-07T15:04:20.701251+00:00",
+      "next_check": "2026-12-08T15:04:20.701251+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/docs/webdialer/webdialer-developer-guide/": {
       "content_sha": "3b3a4975c5fb58f987763c77f5bafa67ab0695c069c35b68d8d8fd1dd11d7728",
@@ -1196,28 +1196,28 @@
     "https://developer.cisco.com/docs/webex-calling/": {
       "content_sha": "02b4e50ec7bf0702fb732d9f8723ab9e44dd8289db5f302a8ca70720212d8a30",
       "doc_id": "developer-cisco-com-docs-webex-calling-34ad330ebd",
-      "etag": "W/\"c355cba9abedc3818accb06e38001228\"",
+      "etag": "4846fe00cfc6e1f784521f68b60b8f20bbda233effda6d6dcbcc031cf435629f",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:05.551074+00:00",
       "last_changed": "2026-08-24T22:13:05.551074+00:00",
-      "last_modified": "Mon, 22 Jun 2026 13:08:58 GMT",
-      "last_seen": "2026-11-02T12:37:49.610697+00:00",
-      "next_check": "2026-12-02T12:37:49.610697+00:00",
+      "last_modified": "2026-12-07 15:04:24.003236598 +0000 UTC m=+6140.874704508",
+      "last_seen": "2026-12-07T15:04:27.912295+00:00",
+      "next_check": "2027-01-06T15:04:27.912295+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/docs/webex-connect-partner-resources/": {
-      "content_sha": "c45ad7732c0413613b1730b8c9441ae862945b91d3a45db7fe45479fd03e0a94",
+      "content_sha": "fbfbe0142db4d14468fd817f471b708c75c631a0b852429b91a6b21177087b16",
       "doc_id": "developer-cisco-com-docs-webex-connect-partner-resources-7053747a1e",
-      "etag": "W/\"37002a7aefc5f6b2aa28d0dacea86c11\"",
+      "etag": "2a462449ebc2663fa598441167c252c8536ca0f0e66be393e3e7f24f236eb363",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:09.817084+00:00",
-      "last_changed": "2026-08-24T22:13:09.817084+00:00",
-      "last_modified": "Mon, 08 Jun 2026 07:14:54 GMT",
-      "last_seen": "2026-11-02T12:37:54.046505+00:00",
-      "next_check": "2026-12-02T12:37:54.046505+00:00",
+      "last_changed": "2026-12-07T15:04:32.957957+00:00",
+      "last_modified": "2026-12-07 15:04:29.004811808 +0000 UTC m=+6145.974886151",
+      "last_seen": "2026-12-07T15:04:32.957957+00:00",
+      "next_check": "2026-12-08T15:04:32.957957+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/docs/webex-meetings/": {
       "content_sha": "04d8ea516fb1bd63fbff8b43dd7c0968cd66a4abf0d14ef8d1104304c4c80dfe",
@@ -1235,28 +1235,28 @@
     "https://developer.cisco.com/docs/webex-xml-api-reference-guide/": {
       "content_sha": "895e61f59f17c5a69a25458a92d007daad7779a0624911734345b8d3d73fd0d3",
       "doc_id": "developer-cisco-com-docs-webex-xml-api-reference-guide-118259961a",
-      "etag": "W/\"3923b057efe0945edd8ba989cc22ceac\"",
+      "etag": "cd775c545eb91e6cd4f3a5b09603d927f1a9cc9afc74b56a8357866a25c08a57",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:18.269839+00:00",
       "last_changed": "2026-08-24T22:13:18.269839+00:00",
-      "last_modified": "Sun, 13 Sep 2026 23:27:57 GMT",
-      "last_seen": "2026-11-02T12:38:02.277777+00:00",
-      "next_check": "2026-12-02T12:38:02.277777+00:00",
+      "last_modified": "2026-12-06 12:54:12.351643917 +0000 UTC m=+2080.592209479",
+      "last_seen": "2026-12-07T15:04:39.888914+00:00",
+      "next_check": "2027-01-06T15:04:39.888914+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/axl/": {
       "content_sha": "b185760dcf570e9cd80194149a206f61dce1741827624ed64e708120ad9a4c98",
       "doc_id": "developer-cisco-com-site-axl-8624944788",
-      "etag": "W/\"b9639e701495e783078e64faae16d824\"",
+      "etag": "4afa7450880bb8b8a23b71ec405178586b91840b06ab0b22d4188fdb638e87e9",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:22.268539+00:00",
       "last_changed": "2026-11-02T12:38:10.885562+00:00",
-      "last_modified": "Sat, 21 Nov 2026 11:29:30 GMT",
-      "last_seen": "2026-11-23T14:22:41.055570+00:00",
-      "next_check": "2026-12-01T14:22:41.055570+00:00",
+      "last_modified": "2026-12-07 15:04:41.240965121 +0000 UTC m=+1705.294455727",
+      "last_seen": "2026-12-07T15:04:45.438695+00:00",
+      "next_check": "2026-12-23T15:04:45.438695+00:00",
       "status": "active",
-      "unchanged_runs": 3
+      "unchanged_runs": 4
     },
     "https://developer.cisco.com/site/axl/documents/operations-by-release/": {
       "content_sha": null,
@@ -1285,15 +1285,15 @@
     "https://developer.cisco.com/site/cer/": {
       "content_sha": "3093ef71e2acc1baf6fbfc641d2a732767c79938fb987ffaf270657039033694",
       "doc_id": "developer-cisco-com-site-cer-b1e2cea7a8",
-      "etag": "W/\"9a65609e94b4788a1f731117632b4716\"",
+      "etag": "4015fe83fd6bc311babc01fe3e1602e0beb3a52dabc9fa5b356d3b296b1f0365",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:27.049888+00:00",
       "last_changed": "2026-08-24T22:13:27.049888+00:00",
-      "last_modified": "Mon, 08 Jun 2026 06:33:44 GMT",
-      "last_seen": "2026-11-02T12:38:11.133908+00:00",
-      "next_check": "2026-12-02T12:38:11.133908+00:00",
+      "last_modified": "2026-12-07 15:04:45.98018792 +0000 UTC m=+6162.950262268",
+      "last_seen": "2026-12-07T15:04:50.215103+00:00",
+      "next_check": "2027-01-06T15:04:50.215103+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/cer/discover/overview/": {
       "content_sha": "96861bcdec6bad90eaeeff4e2eac423f10b9db489906a71d020fafa97c99113a",
@@ -1356,30 +1356,30 @@
       "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/contact-center-express/": {
-      "content_sha": "7b44298ad66660832d910ddfb7a065406582c57b4f346535b59a98edd4debf14",
+      "content_sha": "ce57046a9ed23219a1ae52f42af67516f42d892ed73488b461a7866de41bf3ef",
       "doc_id": "developer-cisco-com-site-contact-center-express-d18fc10653",
-      "etag": "W/\"cc4f98dfd6c703fdccdd8aa2a1bc41d1\"",
+      "etag": "9b3c4a5e0b3555ce3e1bbf990781c68122d091b470265365c801c395ebbfc15d",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:42.625038+00:00",
-      "last_changed": "2026-08-24T22:13:42.625038+00:00",
-      "last_modified": "Mon, 22 Jun 2026 23:29:46 GMT",
-      "last_seen": "2026-11-02T12:38:15.249711+00:00",
-      "next_check": "2026-12-02T12:38:15.249711+00:00",
+      "last_changed": "2026-12-07T15:04:55.625093+00:00",
+      "last_modified": "2026-12-07 15:04:51.717688337 +0000 UTC m=+6168.589156249",
+      "last_seen": "2026-12-07T15:04:55.625093+00:00",
+      "next_check": "2026-12-08T15:04:55.625093+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/cti-protocol/": {
       "content_sha": "f1c393a52c35777c6cff0bacaf56a73dc652741981a8e8d7ac25ce03ab2d685c",
       "doc_id": "developer-cisco-com-site-cti-protocol-01a278b0d9",
-      "etag": "W/\"58b5ee167545681f08f6996a9fc0729e\"",
+      "etag": "7cdf5eaab1212b2d38cfd4aa138dfd7c9a8bd694b75b61792cc6204e306dbbe2",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:47.029099+00:00",
       "last_changed": "2026-08-24T22:13:47.029099+00:00",
-      "last_modified": "Mon, 08 Jun 2026 09:15:44 GMT",
-      "last_seen": "2026-11-02T12:38:19.446856+00:00",
-      "next_check": "2026-12-02T12:38:19.446856+00:00",
+      "last_modified": "2026-12-07 15:04:56.195585625 +0000 UTC m=+6173.067053533",
+      "last_seen": "2026-12-07T15:05:00.380063+00:00",
+      "next_check": "2027-01-06T15:05:00.380063+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/cti-protocol/documentation/": {
       "content_sha": "dbefefcf7c8f69163f2f642e0d42b8c6764bf0aea160a33ab48d86c82d2b6512",
@@ -1423,15 +1423,15 @@
     "https://developer.cisco.com/site/ctios/": {
       "content_sha": "26a903ae10d58f49fe85f9f86458d677bc84f0a8fb6abbf666c189a5a8fb3794",
       "doc_id": "developer-cisco-com-site-ctios-b4a836ccc3",
-      "etag": "W/\"82e08c2a567348aadfdddcb1712fd77c\"",
+      "etag": "8a69eed83cb5dab9b68c9dffe3b27d2b215e747f6dfaddba46c710b0cc78fdc0",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:51.428234+00:00",
       "last_changed": "2026-08-24T22:13:51.428234+00:00",
-      "last_modified": "Sun, 27 Sep 2026 19:05:58 GMT",
-      "last_seen": "2026-11-02T12:38:23.558772+00:00",
-      "next_check": "2026-12-02T12:38:23.558772+00:00",
+      "last_modified": "2026-12-07 15:05:04.767109722 +0000 UTC m=+1728.820600330",
+      "last_seen": "2026-12-07T15:05:09.005804+00:00",
+      "next_check": "2027-01-06T15:05:09.005804+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/ctios/documentation/": {
       "content_sha": "fb452d703cb53c91bdbb6d9d0bfdb5c596eaa225cfbd08f7ce6a882f519fa6ac",
@@ -1475,15 +1475,15 @@
     "https://developer.cisco.com/site/curri/": {
       "content_sha": "0cdc061466489999a2de2df5d978760858e08d98ed38c57464622eb3a3c83a0e",
       "doc_id": "developer-cisco-com-site-curri-dd78dd47f2",
-      "etag": "W/\"4aa3b6aad38cec257a5c925f20b4cea3\"",
+      "etag": "e45d1f67c3ccc2a67e6e2f48d83dc42d9edf12e90451b70c0e6144ad5f138191",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:13:55.914694+00:00",
       "last_changed": "2026-08-24T22:13:55.914694+00:00",
-      "last_modified": "Mon, 08 Jun 2026 08:14:26 GMT",
-      "last_seen": "2026-11-02T12:38:27.583946+00:00",
-      "next_check": "2026-12-02T12:38:27.583946+00:00",
+      "last_modified": "2026-12-07 15:05:12.791298661 +0000 UTC m=+1736.844789268",
+      "last_seen": "2026-12-07T15:05:17.075426+00:00",
+      "next_check": "2027-01-06T15:05:17.075426+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/curri/develop-and-test/documentation/latest-version/": {
       "content_sha": "a21f1ca21344d050ed9332bc4721c6cc9093236690ab57465b60b3493b7e58d8",
@@ -2086,17 +2086,17 @@
       "unchanged_runs": 1
     },
     "https://developer.cisco.com/site/customer-voice-portal/": {
-      "content_sha": "2ef571ac07bca66589c2b02737c3cdacb7587470fe9a2616c5312b73302c8d06",
+      "content_sha": "ba4368449fee02b768e4dfa36d6dc9abd9ad17ee08b1360db6119e876e3b3846",
       "doc_id": "developer-cisco-com-site-customer-voice-portal-e161aa4679",
-      "etag": "W/\"44b21466006738781eaab0e18e411e97\"",
+      "etag": "9183717efc5ac507facd858920fd7034de0a0b03df81508f0ee01f9d8a29c7c9",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:00.190257+00:00",
-      "last_changed": "2026-08-24T22:14:00.190257+00:00",
-      "last_modified": "Mon, 22 Jun 2026 11:12:08 GMT",
-      "last_seen": "2026-11-02T12:38:32.015290+00:00",
-      "next_check": "2026-12-02T12:38:32.015290+00:00",
+      "last_changed": "2026-12-07T15:05:24.136746+00:00",
+      "last_modified": "2026-12-07 15:05:20.145765104 +0000 UTC m=+6197.115839471",
+      "last_seen": "2026-12-07T15:05:24.136746+00:00",
+      "next_check": "2026-12-08T15:05:24.136746+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/customer-voice-portal/documents/rest-api/": {
       "content_sha": null,
@@ -2149,28 +2149,28 @@
     "https://developer.cisco.com/site/enterprise-chat-and-email/": {
       "content_sha": "d868875a431e92b8a54b917b5424de3ea6fba373148627616d816980263282df",
       "doc_id": "developer-cisco-com-site-enterprise-chat-and-email-5dbb2d0a59",
-      "etag": "W/\"86f02a995864e9ee007e373ead0f3f8d\"",
+      "etag": "e7edcb213a9305b19bb5edeb984ce5e5bd21433a2d8d9bd073e6cfbf2d29ac56",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:04.504916+00:00",
       "last_changed": "2026-08-24T22:14:04.504916+00:00",
-      "last_modified": "Mon, 08 Jun 2026 18:35:53 GMT",
-      "last_seen": "2026-11-02T12:38:36.234549+00:00",
-      "next_check": "2026-12-02T12:38:36.234549+00:00",
+      "last_modified": "2026-12-07 15:05:32.937486646 +0000 UTC m=+6209.808954556",
+      "last_seen": "2026-12-07T15:05:36.880559+00:00",
+      "next_check": "2027-01-06T15:05:36.880559+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/extension-mobility/": {
       "content_sha": "3e02bdf8942ac6f4eb60ff5f780508ad6931ac3bdda592b474a55777d7cad030",
       "doc_id": "developer-cisco-com-site-extension-mobility-3a520765b1",
-      "etag": "W/\"9167a20df6c728903331f3ddb7054634\"",
+      "etag": "5b664e6393accfebefab52e043a73059babd62726f01402e9551ab0907dd67ae",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:08.938681+00:00",
       "last_changed": "2026-08-24T22:14:08.938681+00:00",
-      "last_modified": "Sat, 26 Sep 2026 17:59:16 GMT",
-      "last_seen": "2026-11-02T12:38:40.408130+00:00",
-      "next_check": "2026-12-02T12:38:40.408130+00:00",
+      "last_modified": "2026-12-07 15:05:42.412758024 +0000 UTC m=+6219.382832391",
+      "last_seen": "2026-12-07T15:05:46.603012+00:00",
+      "next_check": "2027-01-06T15:05:46.603012+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/extension-mobility/develop-and-test/documentation/latest-version/emapi-developer-guide.gsp": {
       "content_sha": null,
@@ -2314,17 +2314,17 @@
       "unchanged_runs": 1
     },
     "https://developer.cisco.com/site/finesse/": {
-      "content_sha": "38baf7e9fccbc8b00470406940c7dd4147d1e16f98bbf18bc28b060c71e19d49",
+      "content_sha": "a29f35b4eb05b90a1438258e6313650d491cdb5412352449907b04a6e718d7a4",
       "doc_id": "developer-cisco-com-site-finesse-0a4d41be3c",
-      "etag": "W/\"8a001ce3f8a7b7b14f95389f2978524b\"",
+      "etag": "37b0228d4627961b7fa2fb863a4f6cd6691e4e71d058d9dd6993d587b81ceb85",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:13.381482+00:00",
-      "last_changed": "2026-08-24T22:14:13.381482+00:00",
-      "last_modified": "Mon, 22 Jun 2026 11:54:20 GMT",
-      "last_seen": "2026-11-02T12:38:44.573838+00:00",
-      "next_check": "2026-12-02T12:38:44.573838+00:00",
+      "last_changed": "2026-12-07T15:05:51.839727+00:00",
+      "last_modified": "2026-12-07 15:05:47.933244044 +0000 UTC m=+6224.903318410",
+      "last_seen": "2026-12-07T15:05:51.839727+00:00",
+      "next_check": "2026-12-08T15:05:51.839727+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/hcs/": {
       "content_sha": null,
@@ -2536,15 +2536,15 @@
     "https://developer.cisco.com/site/im-and-presence/": {
       "content_sha": "bae9a2573f9574efd53006b2c2df03435a06743b7d14613057882fabdf3e6607",
       "doc_id": "developer-cisco-com-site-im-and-presence-89e6cd4263",
-      "etag": "W/\"bc1307b96e8620b20810f5d9bf39b095\"",
+      "etag": "01909981cd12d2ab9c55c48ea339d4250c9bd584e754d1d45a9008d1dc4109b5",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:22.478539+00:00",
       "last_changed": "2026-08-24T22:14:22.478539+00:00",
-      "last_modified": "Sat, 26 Sep 2026 17:45:03 GMT",
-      "last_seen": "2026-11-02T12:38:48.953058+00:00",
-      "next_check": "2026-12-02T12:38:48.953058+00:00",
+      "last_modified": "2026-12-07 15:05:52.535113079 +0000 UTC m=+6229.505187445",
+      "last_seen": "2026-12-07T15:05:56.912900+00:00",
+      "next_check": "2027-01-06T15:05:56.912900+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/im-and-presence/discover/api_overviews/caxl_overview/": {
       "content_sha": "48e0af867badf6da25758aef7e54d7e1f20b443eed3472a74cbbf1a04aacff76",
@@ -2705,15 +2705,15 @@
     "https://developer.cisco.com/site/ip-phone-services/": {
       "content_sha": "23493c395b06d43ebd9537ab0ab6e10af7fddda1b0d037f47ca063361d1433a5",
       "doc_id": "developer-cisco-com-site-ip-phone-services-08d3bfa34c",
-      "etag": "W/\"146c21d073653154db1e41cda2accea0\"",
+      "etag": "246913d2059c9f2912caea1f5dd35d070682966caabbec0d0936edb0d900a76a",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:26.873173+00:00",
       "last_changed": "2026-08-24T22:14:26.873173+00:00",
-      "last_modified": "Wed, 26 Aug 2026 00:19:05 GMT",
-      "last_seen": "2026-11-02T12:38:53.223635+00:00",
-      "next_check": "2026-12-02T12:38:53.223635+00:00",
+      "last_modified": "2026-12-07 15:05:57.476930515 +0000 UTC m=+1781.530421117",
+      "last_seen": "2026-12-07T15:06:01.694812+00:00",
+      "next_check": "2027-01-06T15:06:01.694812+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/ip-phone-services/discover/getting-started/": {
       "content_sha": "21844a303e7ac1dc78602009d437ff878edcb4fab87fa5c3bfe982c4a6057799",
@@ -2779,15 +2779,15 @@
     "https://developer.cisco.com/site/jabber-guestsdk/": {
       "content_sha": "22c0a7b7f80a5dfa3807dd72220927859274ce8a9823777a03cb1b1d2f4a70bc",
       "doc_id": "developer-cisco-com-site-jabber-guestsdk-c60f5b8e4d",
-      "etag": "W/\"02e9c0f50825625a1122f08fe355f2c6\"",
+      "etag": "517027eee4852cce4b568ff2e218286bb19d8102cfcc70b93849844560bea31d",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:31.371667+00:00",
       "last_changed": "2026-08-24T22:14:31.371667+00:00",
-      "last_modified": "Mon, 08 Jun 2026 03:03:34 GMT",
-      "last_seen": "2026-11-02T12:38:57.259297+00:00",
-      "next_check": "2026-12-02T12:38:57.259297+00:00",
+      "last_modified": "2026-12-07 15:06:05.881913713 +0000 UTC m=+1789.935404319",
+      "last_seen": "2026-12-07T15:06:10.141890+00:00",
+      "next_check": "2027-01-06T15:06:10.141890+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/jabber-guestsdk/documents/guest-server-api/": {
       "content_sha": null,
@@ -3228,15 +3228,15 @@
     "https://developer.cisco.com/site/jtapi/": {
       "content_sha": "b98c4219374eee0af79c6ac0a391f949cffd203d5591030adfd4ce53c3df5dd7",
       "doc_id": "developer-cisco-com-site-jtapi-9153bec021",
-      "etag": "W/\"780f5ecf789820ea60170abfec946e64\"",
+      "etag": "746a453f51db45c29e878d97e5ff1f8535f3a1aa484bfab651f6ce90e0a19935",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:35.820973+00:00",
       "last_changed": "2026-08-24T22:14:35.820973+00:00",
-      "last_modified": "Thu, 15 Oct 2026 12:51:01 GMT",
-      "last_seen": "2026-11-02T12:39:05.535782+00:00",
-      "next_check": "2026-12-02T12:39:05.535782+00:00",
+      "last_modified": "2026-12-07 15:06:23.130061346 +0000 UTC m=+1807.183551953",
+      "last_seen": "2026-12-07T15:06:27.436533+00:00",
+      "next_check": "2027-01-06T15:06:27.436533+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/jtapi/cti-tapi-jtapi-supported-device-matrix/": {
       "content_sha": "c908de26760de517912a839f263ce907fe966ed62eef6bb180f2e9d3a51a5557",
@@ -3368,17 +3368,17 @@
       "unchanged_runs": 2
     },
     "https://developer.cisco.com/site/packaged-contact-center/": {
-      "content_sha": "522b40f793106098f31f956faa11cf9056ac651c5816d1926c835dd104bb9367",
+      "content_sha": "d7af29bb3a9448636bc1166be5331b6b58d7ee5579e279530aac7fcbabfa9eff",
       "doc_id": "developer-cisco-com-site-packaged-contact-center-02ed03d3f2",
-      "etag": "W/\"b19811bf1d6ce9d3e4e0e9e525dd99fa\"",
+      "etag": "57bafe2c64a066e4d5f0992a33f564a3283f1faeb5d3c8a3ce3e644b4ef9b35d",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:40.017566+00:00",
-      "last_changed": "2026-08-24T22:14:40.017566+00:00",
-      "last_modified": "Mon, 08 Jun 2026 05:45:28 GMT",
-      "last_seen": "2026-11-02T12:39:05.876021+00:00",
-      "next_check": "2026-12-02T12:39:05.876021+00:00",
+      "last_changed": "2026-12-07T15:06:33.781051+00:00",
+      "last_modified": "2026-12-07 15:06:29.867598133 +0000 UTC m=+6266.739066020",
+      "last_seen": "2026-12-07T15:06:33.781051+00:00",
+      "next_check": "2026-12-08T15:06:33.781051+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/packaged-contact-center/documentation/": {
       "content_sha": null,
@@ -3422,11 +3422,13 @@
       "etag": "W/\"33fc5a00017a84d3a2f4dab6ffb856f2\"",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:14:44.369098+00:00",
+      "http_status": 302,
       "last_changed": "2026-08-24T22:14:44.369098+00:00",
       "last_modified": "Wed, 07 Oct 2026 11:30:00 GMT",
-      "last_seen": "2026-11-02T12:39:13.988594+00:00",
-      "next_check": "2026-12-02T12:39:13.988594+00:00",
-      "status": "active",
+      "last_seen": "2026-12-07T15:06:46.611437+00:00",
+      "next_check": "2027-01-06T15:06:46.611437+00:00",
+      "redirect_to": "https://developer.cisco.com",
+      "status": "redirect",
       "unchanged_runs": 6
     },
     "https://developer.cisco.com/site/paws/discover/getting-started/": {
@@ -3585,15 +3587,15 @@
     "https://developer.cisco.com/site/sxml/": {
       "content_sha": "7ff1fa1ed55b0159a92a5e0288bb7f7b6abdeb48df8323fbd81bc2876ef694c4",
       "doc_id": "developer-cisco-com-site-sxml-2021d4bba1",
-      "etag": "W/\"0f78c8c2bbd280dbdbe3838dcd05302a\"",
+      "etag": "d44f99e3026057cdc80081e68a7c0caa49f2362900cf7455a5d0c0f1ccd8349c",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:01.367743+00:00",
       "last_changed": "2026-08-24T22:15:01.367743+00:00",
-      "last_modified": "Mon, 22 Jun 2026 12:08:23 GMT",
-      "last_seen": "2026-11-02T12:39:14.283854+00:00",
-      "next_check": "2026-12-02T12:39:14.283854+00:00",
+      "last_modified": "2026-12-07 15:06:47.934045995 +0000 UTC m=+6284.904120361",
+      "last_seen": "2026-12-07T15:06:52.176038+00:00",
+      "next_check": "2027-01-06T15:06:52.176038+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/sxml/discover/overview/": {
       "content_sha": "7543a4a1e40c038b93301afab0a580129320fbcb00a5bb4c2025550fa03b466a",
@@ -3741,15 +3743,15 @@
     "https://developer.cisco.com/site/tapi/": {
       "content_sha": "ef7f05776ec293d5fbb47279fd7a6bcfb633a0efc5c38456811dee22c189307a",
       "doc_id": "developer-cisco-com-site-tapi-45949e79fa",
-      "etag": "W/\"eef1833d5d362f4db6fa4c67ff428ede\"",
+      "etag": "7e69edf2580ec095ced00005aa03a5946c29a824bb85593e66b1564f8760c6a5",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:05.844473+00:00",
       "last_changed": "2026-08-24T22:15:05.844473+00:00",
-      "last_modified": "Tue, 13 Oct 2026 17:22:27 GMT",
-      "last_seen": "2026-11-02T12:39:22.778902+00:00",
-      "next_check": "2026-12-02T12:39:22.778902+00:00",
+      "last_modified": "2026-12-07 15:06:52.849833732 +0000 UTC m=+6289.721301642",
+      "last_seen": "2026-12-07T15:06:57.027764+00:00",
+      "next_check": "2027-01-06T15:06:57.027764+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/tapi/developer-guides/": {
       "content_sha": "b936c406a48ff30ed75c97a7980871c95dcaeab48b2a4291e5244087edd38bbd",
@@ -3817,30 +3819,30 @@
       "unchanged_runs": 3
     },
     "https://developer.cisco.com/site/task-routing/": {
-      "content_sha": "dde9d1fcea522d65357ee083d888caabc99f429ecc3362b795f9054d6cd0740a",
+      "content_sha": "1ef58b086c61a6dd1faf4f8fc702e5ed14903e9740956c02522ee6f621b7632e",
       "doc_id": "developer-cisco-com-site-task-routing-4a6a937970",
-      "etag": "W/\"2c7ec4e837ae0fb3cdc70660ad8fa346\"",
+      "etag": "0004285552968e63ddce5f61fb58f1843d3e685d4a9b87df1b5044c6188f30c5",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:10.087603+00:00",
-      "last_changed": "2026-08-24T22:15:10.087603+00:00",
-      "last_modified": "Mon, 08 Jun 2026 06:53:13 GMT",
-      "last_seen": "2026-11-02T12:39:23.055548+00:00",
-      "next_check": "2026-12-02T12:39:23.055548+00:00",
+      "last_changed": "2026-12-07T15:07:01.887989+00:00",
+      "last_modified": "2026-12-07 15:06:57.914914819 +0000 UTC m=+1841.968405424",
+      "last_seen": "2026-12-07T15:07:01.887989+00:00",
+      "next_check": "2026-12-08T15:07:01.887989+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/uc-express-services/": {
       "content_sha": "af9b1d0ee01be1e22b9b84e72698db0f0470f9a2dde8530a89f2875ddebad4e1",
       "doc_id": "developer-cisco-com-site-uc-express-services-061e7042a6",
-      "etag": "W/\"728b57afa666b68eac587924c9b52a21\"",
+      "etag": "7c8192dfcf4c4dd3caabfb0f76522aa7220656173edca6ab664f3a0c47552ff7",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:14.611921+00:00",
       "last_changed": "2026-08-24T22:15:14.611921+00:00",
-      "last_modified": "Mon, 08 Jun 2026 09:29:15 GMT",
-      "last_seen": "2026-11-02T12:39:27.158063+00:00",
-      "next_check": "2026-12-02T12:39:27.158063+00:00",
+      "last_modified": "2026-12-07 15:07:03.835346376 +0000 UTC m=+6300.706814285",
+      "last_seen": "2026-12-07T15:07:08.250242+00:00",
+      "next_check": "2027-01-06T15:07:08.250242+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/uc-express-services/discover/overview/": {
       "content_sha": "f6d098e5fe32171e674b3c31d35a492cf54a86548daf8b048b8b0a3c5886c099",
@@ -3897,15 +3899,15 @@
     "https://developer.cisco.com/site/uc-gateway-services/": {
       "content_sha": "453eac03b978635f5d94a2fadc46d3028a0cfb55cdda13c444cda77d482c396a",
       "doc_id": "developer-cisco-com-site-uc-gateway-services-77e806f87c",
-      "etag": "W/\"bdc282c6648647103800238afba1e4b8\"",
+      "etag": "82570793e6d6c06a367e202ea9d6b2b307932e84e17feae3eb9b4810bccd3e52",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:19.171920+00:00",
       "last_changed": "2026-08-24T22:15:19.171920+00:00",
-      "last_modified": "Mon, 22 Jun 2026 19:42:20 GMT",
-      "last_seen": "2026-11-02T12:39:31.121812+00:00",
-      "next_check": "2026-12-02T12:39:31.121812+00:00",
+      "last_modified": "2026-12-07 15:07:09.099547533 +0000 UTC m=+6306.069621898",
+      "last_seen": "2026-12-07T15:07:13.379090+00:00",
+      "next_check": "2027-01-06T15:07:13.379090+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/uc-gateway-services/discover/getting-started/": {
       "content_sha": "7f66c00caaa048c320b92a6d916434bf0fb45666ba7772cc3dc214f5da148946",
@@ -3936,15 +3938,15 @@
     "https://developer.cisco.com/site/uc-manager-sip/": {
       "content_sha": "5075b7ac9a301dd20bde44116cf1a870219a591db7c1ca254a0e054af61297a4",
       "doc_id": "developer-cisco-com-site-uc-manager-sip-87a77e6fad",
-      "etag": "W/\"99f541ca78fb66c79ae47c717dab1640\"",
+      "etag": "0e97bdfac21a06e4cc79c92a7db71d7e51c33cdba356da6a00204705d10caddb",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:23.717173+00:00",
       "last_changed": "2026-08-24T22:15:23.717173+00:00",
-      "last_modified": "Mon, 08 Jun 2026 08:19:17 GMT",
-      "last_seen": "2026-11-02T12:39:35.345696+00:00",
-      "next_check": "2026-12-02T12:39:35.345696+00:00",
+      "last_modified": "2026-12-07 15:07:15.918117627 +0000 UTC m=+6312.888191971",
+      "last_seen": "2026-12-07T15:07:20.114034+00:00",
+      "next_check": "2027-01-06T15:07:20.114034+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/uc-manager-sip/discover/getting-started/": {
       "content_sha": "380296f34d471cc8d21151805ea6b294981fa8190b581f1be3dc6808420b6694",
@@ -3985,17 +3987,17 @@
       "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/unity-connection/": {
-      "content_sha": "27b99582c7c0b78ed5932953aa1ac643bff81866449aa4ba1ca83ad87af7bb99",
+      "content_sha": "51078be0a5e63e2a06c6625975ec1e4d980ffb01fa236ea9f55ee3ec7212e37c",
       "doc_id": "developer-cisco-com-site-unity-connection-358a4ce30c",
-      "etag": "W/\"1fc405e03f3256d451999c62eb97f93a\"",
+      "etag": "76373adf84bfdc612da9a0897fea8e6876f36004ed27a9a39737297ca7efc976",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:28.411745+00:00",
-      "last_changed": "2026-08-24T22:15:28.411745+00:00",
-      "last_modified": "Mon, 22 Jun 2026 11:26:22 GMT",
-      "last_seen": "2026-11-02T12:39:39.428179+00:00",
-      "next_check": "2026-12-02T12:39:39.428179+00:00",
+      "last_changed": "2026-12-07T15:07:29.225973+00:00",
+      "last_modified": "2026-12-07 15:07:25.043352845 +0000 UTC m=+6321.914820754",
+      "last_seen": "2026-12-07T15:07:29.225973+00:00",
+      "next_check": "2026-12-08T15:07:29.225973+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://developer.cisco.com/site/unity-connection/overview/": {
       "content_sha": "824881370e72b5a6fae0bd1521f0cf3aadff46864cf9ebeaf59360bcf5b40f44",
@@ -4038,15 +4040,15 @@
     "https://developer.cisco.com/site/user-data-services/": {
       "content_sha": "df30a6386dcacef8991f63bc8aea3bb75ba9f8cb685f52e75e0e09218847552b",
       "doc_id": "developer-cisco-com-site-user-data-services-1e0d5da2cb",
-      "etag": "W/\"bd5032bcfd39f9dcad66836371373ba9\"",
+      "etag": "fdc5c176d080af6e153ade79b156d92b07a6c7c1b30a9d9e564542f72df6799b",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:32.850320+00:00",
       "last_changed": "2026-08-24T22:15:32.850320+00:00",
-      "last_modified": "Mon, 22 Jun 2026 16:31:36 GMT",
-      "last_seen": "2026-11-02T12:39:43.490761+00:00",
-      "next_check": "2026-12-02T12:39:43.490761+00:00",
+      "last_modified": "2026-12-07 15:07:29.765843547 +0000 UTC m=+1873.819334156",
+      "last_seen": "2026-12-07T15:07:33.983218+00:00",
+      "next_check": "2027-01-06T15:07:33.983218+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/user-data-services/community-and-support/faq/": {
       "content_sha": "44afe38200ae2c8684ccb1a537dcf3ce12bd8c619357ff575d5ea1e4643ff3a0",
@@ -4297,15 +4299,15 @@
     "https://developer.cisco.com/site/webdialer/": {
       "content_sha": "77238cf6a0ed7754c78a8b7ab0b61bdae3e6b8354723bade1ed21c6e74e55c48",
       "doc_id": "developer-cisco-com-site-webdialer-0c6a2d1506",
-      "etag": "W/\"e44ece8966ea4dca8a9a805336e2e443\"",
+      "etag": "0536829d714172a280df0038a83d790530f87981de78c2c5fb9f1bc87a8e0ec5",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:37.363799+00:00",
       "last_changed": "2026-08-24T22:15:37.363799+00:00",
-      "last_modified": "Sat, 26 Sep 2026 17:42:53 GMT",
-      "last_seen": "2026-11-02T12:39:47.880989+00:00",
-      "next_check": "2026-12-02T12:39:47.880989+00:00",
+      "last_modified": "2026-12-07 15:07:36.174867905 +0000 UTC m=+6333.046335795",
+      "last_seen": "2026-12-07T15:07:40.389384+00:00",
+      "next_check": "2027-01-06T15:07:40.389384+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://developer.cisco.com/site/webdialer/develop-and-test/documentation/developer-guide/": {
       "content_sha": "716dd362d0d4219da0f21286cc89f4b391ed1a55fec8b84954bd47084e581880",
@@ -4464,15 +4466,15 @@
     "https://developer.cisco.com/site/webex-integration/": {
       "content_sha": "7a61020af41c42783101bf0aab10ce74eb754e68f208a1aaae3fe4e638c8a1ee",
       "doc_id": "developer-cisco-com-site-webex-integration-cd451fd952",
-      "etag": "W/\"380c168275fb0537153b881ccbeb9a3f\"",
+      "etag": "3f99c3395f4a6915b0215521e2a5e128a4ce866f09f562fc5d5341eab1f18284",
       "fail_count": 0,
       "first_seen": "2026-08-24T22:15:46.062640+00:00",
       "last_changed": "2026-08-24T22:15:46.062640+00:00",
-      "last_modified": "Mon, 08 Jun 2026 09:41:09 GMT",
-      "last_seen": "2026-11-02T12:39:52.064052+00:00",
-      "next_check": "2026-12-02T12:39:52.064052+00:00",
+      "last_modified": "2026-12-07 15:07:43.106402014 +0000 UTC m=+1887.159892621",
+      "last_seen": "2026-12-07T15:07:47.022972+00:00",
+      "next_check": "2027-01-06T15:07:47.022972+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 7
     },
     "https://help.webex.com/article/0q4utq": {
       "content_sha": "7e953abcbaf4b516692567a20c0196a6ca31b87e174c586ac239b66d474528ae",
@@ -8740,10 +8742,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-7800-series-series-html-6c52fb9253",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:27:56.809373+00:00",
-      "last_seen": "2026-09-27T11:27:56.809373+00:00",
-      "next_check": "2026-09-29T11:27:56.809373+00:00",
+      "last_seen": "2026-12-07T15:08:39.532897+00:00",
+      "next_check": "2026-12-11T15:08:39.532897+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-7800-series/tsd-products-support-series-home.html": {
       "content_sha": null,
@@ -10347,30 +10349,30 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-7800-series/200850-Troubleshoot-Cisco-Phone-7800-8800-Serie.html": {
-      "content_sha": "6a77173ec63183de690686b1db2c22f7c2557ea4ce9f4183375fc80651c79b99",
+      "content_sha": "4a9b531a6b823e37e9251caf24b2ed3fc46e9b301114bcbf1784c1417f5e7bfa",
       "doc_id": "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-7800-series-200850-troubleshoot-cisco-phone-7800-880-765807b18e",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:09:25.163975+00:00",
-      "last_changed": "2026-08-17T01:09:25.163975+00:00",
+      "last_changed": "2026-12-07T15:08:22.513012+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:04:17.612216+00:00",
-      "next_check": "2026-09-30T19:04:17.612216+00:00",
+      "last_seen": "2026-12-07T15:08:22.513012+00:00",
+      "next_check": "2026-12-08T15:08:22.513012+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-7800-series/200903-Troubleshoot-One-Way-Audio-Issue-Using-C.html": {
-      "content_sha": "a0fac55e5eca3a2380c5b609e70f3a5955c2ed6f541467027331766e27174eb1",
+      "content_sha": "c8bffc450f33fc4a89d2644b342dd6767f9f913d817816affc6646f5b6aa154e",
       "doc_id": "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-7800-series-200903-troubleshoot-one-way-audio-issue--523fbd4eeb",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:09:20.963088+00:00",
-      "last_changed": "2026-08-17T01:09:20.963088+00:00",
+      "last_changed": "2026-12-07T15:08:26.486306+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:04:13.346914+00:00",
-      "next_check": "2026-09-30T19:04:13.346914+00:00",
+      "last_seen": "2026-12-07T15:08:26.486306+00:00",
+      "next_check": "2026-12-08T15:08:26.486306+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-7800-series/215573-cisco-ip-phones-7800-8800-series-fails-t.html": {
       "content_sha": "f4d704bd91d87053e8821ece9b1ede739448fedb1250baab821b8c2cf6c65d82",
@@ -24436,6 +24438,16 @@
       "status": "discovery",
       "unchanged_runs": 1
     },
+    "https://www.cisco.com/c/en/us/support/security/asa-5500-series-next-generation-firewalls/products-installation-and-configuration-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-security-asa-5500-series-next-generation-firewalls-products-installation-and-configuration-94b48abc89",
+      "fail_count": 0,
+      "first_seen": "2026-12-07T15:09:07.523355+00:00",
+      "last_seen": "2026-12-07T15:09:07.523355+00:00",
+      "next_check": "2026-12-09T15:09:07.523355+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/security/defense-center-virtual-appliance/series.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-security-defense-center-virtual-appliance-series-html-f2a8674040",
@@ -25916,8 +25928,8 @@
       "fail_count": 0,
       "first_seen": "2026-09-27T15:05:28.936156+00:00",
       "http_status": 302,
-      "last_seen": "2026-11-30T15:11:24.944531+00:00",
-      "next_check": "2026-12-01T15:11:24.944531+00:00",
+      "last_seen": "2026-12-07T15:07:52.335703+00:00",
+      "next_check": "2026-12-08T15:07:52.335703+00:00",
       "redirect_to": "https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/series.html",
       "status": "redirect",
       "unchanged_runs": 0
@@ -26110,8 +26122,8 @@
       "fail_count": 0,
       "first_seen": "2026-08-24T22:16:54.567413+00:00",
       "http_status": 302,
-      "last_seen": "2026-11-30T15:11:29.128503+00:00",
-      "next_check": "2026-12-01T15:11:29.128503+00:00",
+      "last_seen": "2026-12-07T15:07:56.926704+00:00",
+      "next_check": "2026-12-08T15:07:56.926704+00:00",
       "redirect_to": "https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/series.html",
       "status": "redirect",
       "unchanged_runs": 0
@@ -51727,17 +51739,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/APIs_Pages/b_Cisco_Unity_Connection_APIs.html": {
-      "content_sha": "435738b599aa30cde9c16ff1948dad0eedc556ca3da82bd43eaa0ce0d2449825",
+      "content_sha": "08ef79572dc0f16599f60163681d9233d84a61af70b9fc9eeee1e5a0a5dd3b84",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-connection-rest-api-apis-pages-b-cisco-unity-connection-apis-html-cff5c4e19d",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T02:20:49.377142+00:00",
-      "last_changed": "2026-08-17T02:20:49.377142+00:00",
+      "last_changed": "2026-12-07T15:08:00.950907+00:00",
       "last_modified": null,
-      "last_seen": "2026-11-02T12:40:03.986784+00:00",
-      "next_check": "2026-12-02T12:40:03.986784+00:00",
+      "last_seen": "2026-12-07T15:08:00.950907+00:00",
+      "next_check": "2026-12-08T15:08:00.950907+00:00",
       "status": "active",
-      "unchanged_runs": 6
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/REST-API/CUII_API/b_CUII_API.html": {
       "content_sha": null,
@@ -79402,10 +79414,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cucm-compat-matrix-cmdp-bk-ccbda741-00-cucm-device-package-compatibility-mat-d8db168f2d",
       "fail_count": 0,
       "first_seen": "2026-09-27T11:27:05.916066+00:00",
-      "last_seen": "2026-09-27T11:27:05.916066+00:00",
-      "next_check": "2026-09-29T11:27:05.916066+00:00",
+      "last_seen": "2026-12-07T15:08:43.469309+00:00",
+      "next_check": "2026-12-11T15:08:43.469309+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/compat/matrix/CMDP_BK_CCBDA741_00_cucm-device-package-compatibility-matrix.mobi": {
       "content_sha": null,
@@ -102771,15 +102783,36 @@
       "status": "active",
       "unchanged_runs": 0
     },
-    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-8800/english/accessories/p881_b_accessorie-guide-for-cisco-ip.html": {
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-8800/english/accessories/p881_b_accessorie-guide-for-cisco-ip.epub": {
       "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-8800-english-accessories-p881-b-accessorie-guide-for-cisco-ip-ep-498b09223b",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:10.039556+00:00",
+      "last_seen": "2026-12-07T15:08:10.039569+00:00",
+      "next_check": "2026-12-08T15:08:10.039574+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-8800/english/accessories/p881_b_accessorie-guide-for-cisco-ip.html": {
+      "content_sha": "cf53050d4a8054c6b2c7a249ab33b64e92abe22bf5222112aecfd66b62df0478",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-8800-english-accessories-p881-b-accessorie-guide-for-cisco-ip-ht-7c3da8419a",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:04.013105+00:00",
-      "last_seen": "2026-09-27T10:57:04.013105+00:00",
-      "next_check": "2026-09-29T10:57:04.013105+00:00",
-      "status": "discovery",
-      "unchanged_runs": 1
+      "last_changed": "2026-12-07T15:08:09.277898+00:00",
+      "last_seen": "2026-12-07T15:08:09.277898+00:00",
+      "next_check": "2026-12-08T15:08:09.277898+00:00",
+      "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-8800/english/accessories/p881_b_accessorie-guide-for-cisco-ip.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-8800-english-accessories-p881-b-accessorie-guide-for-cisco-ip-mo-c204ddc779",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:14.333348+00:00",
+      "last_seen": "2026-12-07T15:08:14.333365+00:00",
+      "next_check": "2026-12-08T15:08:14.333370+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-8800/english/accessories/p881_b_accessorie-guide-for-cisco-ip/p881_b_accessorie-guide-for-cisco-ip_chapter_00.html": {
       "content_sha": "cca7b51e385fb1278b0188f628055a5ebbf219e7bfa7408beaa35132392a366b",
@@ -102937,6 +102970,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/11-0-1/releasenotes/pa2d_b_cisco-ip-phone-7800-series.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-11-0-1-releasenotes-pa2d-b-cisco-ip-phone-7800-series-epu-1a1d1c65e9",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:27.351416+00:00",
+      "last_seen": "2026-12-07T15:08:27.351430+00:00",
+      "next_check": "2026-12-08T15:08:27.351435+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/11-0-1/releasenotes/pa2d_b_cisco-ip-phone-7800-series.html": {
       "content_sha": "02408dd5db7563f292e76f9738a9cf25ff88f6c46a2b4d707c8eeec1d927eab3",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-11-0-1-releasenotes-pa2d-b-cisco-ip-phone-7800-series-htm-116f5b2b72",
@@ -102948,6 +102991,16 @@
       "last_seen": "2026-09-30T19:11:33.900351+00:00",
       "next_check": "2026-10-01T19:11:33.900351+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/11-0-1/releasenotes/pa2d_b_cisco-ip-phone-7800-series.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-11-0-1-releasenotes-pa2d-b-cisco-ip-phone-7800-series-mob-f1078f82ab",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:31.658516+00:00",
+      "last_seen": "2026-12-07T15:08:31.658529+00:00",
+      "next_check": "2026-12-08T15:08:31.658534+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/14-1-1/14-1-1sr2/cs78_b_7832-rn-1411sr2.html": {
@@ -103197,6 +103250,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/3pcc/11-0-0/english/release-notes/pa2d_b_7800-mpp-1101.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-3pcc-11-0-0-english-release-notes-pa2d-b-7800-mpp-1101-ep-86f18895c5",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:43.869732+00:00",
+      "last_seen": "2026-12-07T15:08:43.869748+00:00",
+      "next_check": "2026-12-08T15:08:43.869754+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/3pcc/11-0-0/english/release-notes/pa2d_b_7800-mpp-1101.html": {
       "content_sha": "466bd2e32a09bf6a08e22d968019e46265515c67b61afbbee105c5b5f2bc86e7",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-3pcc-11-0-0-english-release-notes-pa2d-b-7800-mpp-1101-ht-14cd56591a",
@@ -103208,6 +103271,26 @@
       "last_seen": "2026-09-30T19:11:59.345366+00:00",
       "next_check": "2026-10-01T19:11:59.345366+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/3pcc/11-0-0/english/release-notes/pa2d_b_7800-mpp-1101.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-3pcc-11-0-0-english-release-notes-pa2d-b-7800-mpp-1101-mo-205583ac18",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:48.227302+00:00",
+      "last_seen": "2026-12-07T15:08:48.227317+00:00",
+      "next_check": "2026-12-08T15:08:48.227322+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/3pcc/11-0-1/english/firmware/releasenotes/pa2d_b_ip-phone-7800-release-notes.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-3pcc-11-0-1-english-firmware-releasenotes-pa2d-b-ip-phone-f89cdbe85e",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:52.307880+00:00",
+      "last_seen": "2026-12-07T15:08:52.307892+00:00",
+      "next_check": "2026-12-08T15:08:52.307895+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/3pcc/11-0-1/english/firmware/releasenotes/pa2d_b_ip-phone-7800-release-notes.html": {
@@ -103223,15 +103306,25 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/3pcc/11-0-1/english/firmware/releasenotes/pa2d_b_ip-phone-7800-release-notes.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-3pcc-11-0-1-english-firmware-releasenotes-pa2d-b-ip-phone-f44856090f",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:08:56.460554+00:00",
+      "last_seen": "2026-12-07T15:08:56.460567+00:00",
+      "next_check": "2026-12-08T15:08:56.460571+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/admin-guide/pa2d_b_7800-series-admin-guide-cucm.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-english-admin-guide-pa2d-b-7800-series-admin-guide-cucm-h-bd99b1708c",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:08.777694+00:00",
-      "last_seen": "2026-09-27T10:57:08.777694+00:00",
-      "next_check": "2026-09-29T10:57:08.777694+00:00",
+      "last_seen": "2026-12-07T15:09:03.739171+00:00",
+      "next_check": "2026-12-11T15:09:03.739171+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/admin-guide/pa2d_b_7800-series-admin-guide-cucm/pa2d_b_7800-series-admin-guide-cucm_chapter_01.html": {
       "content_sha": "956e28dd5561525c9bea66c3c8434969008ff958cb86e583dcc18cc4a69aeb59",
@@ -103441,15 +103534,35 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/user-guide/PA2D_BK_I89BE38F_00_ip_phone-7800-series-user-guide.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-english-user-guide-pa2d-bk-i89be38f-00-ip-phone-7800-seri-6e4413ef22",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:09:17.147992+00:00",
+      "last_seen": "2026-12-07T15:09:17.148024+00:00",
+      "next_check": "2026-12-08T15:09:17.148028+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/user-guide/PA2D_BK_I89BE38F_00_ip_phone-7800-series-user-guide.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-english-user-guide-pa2d-bk-i89be38f-00-ip-phone-7800-seri-3181f59ceb",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:56:55.698217+00:00",
-      "last_seen": "2026-09-27T10:56:55.698217+00:00",
-      "next_check": "2026-09-29T10:56:55.698217+00:00",
+      "last_seen": "2026-12-07T15:09:16.496872+00:00",
+      "next_check": "2026-12-11T15:09:16.496872+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/user-guide/PA2D_BK_I89BE38F_00_ip_phone-7800-series-user-guide.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-7800-series-english-user-guide-pa2d-bk-i89be38f-00-ip-phone-7800-seri-cf158f49f2",
+      "fail_count": 1,
+      "first_seen": "2026-12-07T15:09:21.457031+00:00",
+      "last_seen": "2026-12-07T15:09:21.457044+00:00",
+      "next_check": "2026-12-08T15:09:21.457049+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/7800-series/english/user-guide/PA2D_BK_I89BE38F_00_ip_phone-7800-series-user-guide/PA2D_BK_I89BE38F_00_ip_phone-7800-series-user-guide_chapter_00.html": {
       "content_sha": "721b12b9c0fce5feef7f261477ba71a3cbca5bf989d74df97cf16350fed53f7f",
@@ -113647,6 +113760,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/MPP-conversion/enterprise-to-mpp/cuip_b_conversion-guide-ipphone.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-mpp-conversion-enterprise-to-mpp-cuip-b-conversion-guide-ipphone--6ea8d60ebf",
+      "fail_count": 0,
+      "first_seen": "2026-12-07T15:09:12.622554+00:00",
+      "last_seen": "2026-12-07T15:09:12.622554+00:00",
+      "next_check": "2026-12-09T15:09:12.622554+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/MPP-conversion/enterprise-to-mpp/cuip_b_conversion-guide-ipphone/cuip_b_conversion-guide-ipphone_appendix_010.html": {
       "content_sha": "a32629f86f4ced8be2447580123b0e3d5069a39691b9b5b1cc0b4fe5530ec3a7",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-mpp-conversion-enterprise-to-mpp-cuip-b-conversion-guide-ipphone--2a6f6cd46e",
@@ -116419,17 +116542,17 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_overview.html": {
-      "content_sha": "03dcfb57b0b8f51c38d254ab63cd009c24e62d89eb64c265be1a3207f7782390",
+      "content_sha": "f610e424f02b8a4069e0a4d877565dbace9d92ff3fad50f1b37ec18b48aae120",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cusrst-admin-sccp-sip-srst-configuration-guide-sccp-and-sip-srst-admin-guide-0192031caf",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T01:10:47.336569+00:00",
-      "last_changed": "2026-11-23T14:22:54.360614+00:00",
+      "last_changed": "2026-12-07T15:08:05.777081+00:00",
       "last_modified": null,
-      "last_seen": "2026-11-30T15:11:33.304577+00:00",
-      "next_check": "2026-12-02T15:11:33.304577+00:00",
+      "last_seen": "2026-12-07T15:08:05.777081+00:00",
+      "next_check": "2026-12-08T15:08:05.777081+00:00",
       "status": "active",
-      "unchanged_runs": 1
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cusrst/admin/sccp_sip_srst/configuration/guide/SCCP_and_SIP_SRST_Admin_Guide/srst_roadmap.html": {
       "content_sha": "1871145ef4245ba8365e368b3b33378896d6c5fc976f238c7d74c11b0d5ebb2e",
@@ -187617,5 +187740,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-11-30T16:05:58.100358+00:00"
+  "updated_at": "2026-12-07T15:09:21.554056+00:00"
 }

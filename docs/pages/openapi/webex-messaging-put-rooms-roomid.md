@@ -10,7 +10,7 @@ tags: Rooms
 deprecated: false
 scopes: spark-compliance:rooms_write, spark:all, spark:rooms_write
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:16.566582+00:00
+retrieved_at: 2026-12-07T15:00:09.498262+00:00
 ---
 
 # PUT /rooms/{roomId}

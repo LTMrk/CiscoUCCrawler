@@ -10,7 +10,7 @@ tags: Send Activation Email
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.166701+00:00
+retrieved_at: 2026-12-07T15:00:08.145373+00:00
 ---
 
 # POST /identity/organizations/{orgId}/jobs/sendActivationEmails

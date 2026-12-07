@@ -10,7 +10,7 @@ tags: Transcripts
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.513836+00:00
+retrieved_at: 2026-12-07T15:00:09.267271+00:00
 ---
 
 # GET /meetingTranscripts

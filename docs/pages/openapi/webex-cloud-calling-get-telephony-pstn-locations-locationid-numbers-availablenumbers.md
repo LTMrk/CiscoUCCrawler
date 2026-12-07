@@ -10,7 +10,7 @@ tags: PSTN
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.972426+00:00
+retrieved_at: 2026-12-07T15:00:08.814998+00:00
 ---
 
 # GET /telephony/pstn/locations/{locationId}/numbers/availableNumbers
@@ -35,7 +35,7 @@ Viewing number availability requires an administrator auth token with a scope of
 
 ## Parámetros
 - `locationId` [path] (string) (**requerido**): Location identifier in Webex format.
-- `action` [query] (string) (**requerido**): Action type for modifiable numbers. Valores: modifyElin, modifyStandard, modifyService.
+- `action` [query] (string) (**requerido**): Action type for modifiable numbers. Valores: modifyElin, modifyStandard, modifyService, modifyReserve, modifyRelease.
 - `orgId` [query] (string): Organization ID. If not specified, uses the organization from the OAuth token.
 
 ## Ejemplo de invocación

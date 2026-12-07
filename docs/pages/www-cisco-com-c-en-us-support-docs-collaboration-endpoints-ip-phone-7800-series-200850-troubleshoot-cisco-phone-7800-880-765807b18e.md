@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-7800-series-200850-troubleshoot-cisco-phone-7800-880-765807b18e
 source_url: https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-7800-series/200850-Troubleshoot-Cisco-Phone-7800-8800-Serie.html
-retrieved_at: 2026-08-17T01:09:25.164083+00:00
+retrieved_at: 2026-12-07T15:08:22.513095+00:00
 ---
 
 Troubleshoot Cisco Phone 7800/8800 Series Intermittent Registration Issues
@@ -190,12 +190,14 @@ Alexander Levichev
 
 Cisco TAC Engineer
 
-### Customers Also Viewed
-
-- Convert an Enterprise Phone to Use Webex Calling
-
 ### This Document Applies to These Products
 
 - IP Phone 7800 Series
 
 - IP Phone 8800 Series
+
+## Figuras
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

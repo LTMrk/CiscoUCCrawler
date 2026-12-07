@@ -10,7 +10,7 @@ tags: SCIM 2 Groups
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.158146+00:00
+retrieved_at: 2026-12-07T15:00:08.136842+00:00
 ---
 
 # GET /identity/scim/{orgId}/v2/Groups/{groupId}

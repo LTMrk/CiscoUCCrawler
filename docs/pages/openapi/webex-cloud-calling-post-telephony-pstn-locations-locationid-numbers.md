@@ -10,7 +10,7 @@ tags: PSTN
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-23T14:21:15.972819+00:00
+retrieved_at: 2026-12-07T15:00:08.815313+00:00
 ---
 
 # POST /telephony/pstn/locations/{locationId}/numbers
@@ -27,11 +27,13 @@ Perform number usage action for the specified list of numbers. The required `act
 
 A phone number's usage type determines how it is used within a Webex Calling location. `STANDARD` numbers support regular calling and can be assigned to people, workspaces, or features. `SERVICE` numbers support services such as Auto Attendant, Call Queue, Hunt Groups, and Webex Contact Center. `ELIN` (Emergency Location Identification Number) numbers provide emergency services with accurate caller information and support callbacks to the person or workspace that initiated the emergency call, including people with extension-only lines.
 
+The `modifyReserve` action reserves eligible numbers so they cannot be assigned. The `modifyRelease` action removes the reserved state so the numbers can be assigned again.
+
 Executing number actions requires an administrator auth token with a scope of `spark-admin:telephony_pstn_write`.
 
 ## Parámetros
 - `locationId` [path] (string) (**requerido**): Location identifier in Webex format.
-- `action` [query] (string) (**requerido**): Action to execute. Valores: modifyElin, modifyStandard, modifyService.
+- `action` [query] (string) (**requerido**): Action to execute. Valores: modifyElin, modifyStandard, modifyService, modifyReserve, modifyRelease.
 - `orgId` [query] (string): Organization ID. If not specified, uses the organization from the OAuth token.
 
 ## Cuerpo de la petición (application/json)

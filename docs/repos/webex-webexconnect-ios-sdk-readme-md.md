@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webexconnect-ios-sdk/blob/main/README.md
 repo: webex/webexconnect-ios-sdk
 ruta: README.md
 licencia: NOASSERTION
-retrieved_at: 2026-08-24T09:10:52.858587+00:00
+retrieved_at: 2026-12-07T15:00:31.056581+00:00
 ---
 
 # webexconnect-ios-sdk — README.md
@@ -25,6 +25,10 @@ We have introduced new modularized SDKs in version 3.0.0, each designed to offer
 | WebexConnectCore<br>(Mandatory) | The Core module is the foundation of the Webex Connect SDK. It provides essential functionality that all other modules depend on, including initialization, configuration, registration, and shared utilities. |
 | WebexConnectPush | The push module enables your application to receive and handle push notifications. It abstracts the underlying push notification service, providing customized support for notification management. |
 | WebexConnectInAppMessaging | The inappmessaging module offers both one-way and two-way messaging capabilities for your app. |
+
+### Source build compatibility
+
+The current SDK source project uses iOS 15.0 as its minimum deployment target so that its frameworks and test targets can build with Xcode 27. This does not change already-published SDK artifacts. A release built from this source must update its package metadata, integration guide, and release notes to state the new minimum before publication.
 
 ## v2.x.x Legacy Core SDK Flavours
 

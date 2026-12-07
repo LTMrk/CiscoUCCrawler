@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-docs-enterprise-chat-and-email-5461198a6a
 source_url: https://developer.cisco.com/docs/enterprise-chat-and-email/
-retrieved_at: 2026-08-24T22:12:05.302092+00:00
+retrieved_at: 2026-12-07T15:02:54.707749+00:00
 ---
 
 # Enterprise Chat and Email (ECE) Overview
@@ -122,3 +122,19 @@ Data Adapter : The data adapters is a quick and easy way to integrate with exter
 Data Dictionary : With the data dictionary, a developer can use SQL queries to build custom reports using the data from the Enterprise Chat and Email database.
 
 Next
+
+## Figuras
+
+![ECE Architecture](https://pubhub.devnetcloud.com/media/enterprise-chat-and-email/docs/overview/ece-overview/images/ECE_Architecture.png#developer.cisco.com)
+
+![File Server](https://pubhub.devnetcloud.com/media/enterprise-chat-and-email/docs/overview/ece-overview/images/File_Server.png#developer.cisco.com)
+
+![Database Server](https://pubhub.devnetcloud.com/media/enterprise-chat-and-email/docs/overview/ece-overview/images/Database_Server.png#developer.cisco.com)
+
+![Messaging Server](https://pubhub.devnetcloud.com/media/enterprise-chat-and-email/docs/overview/ece-overview/images/Messaging_Server.png#developer.cisco.com)
+
+![Application Server](https://pubhub.devnetcloud.com/media/enterprise-chat-and-email/docs/overview/ece-overview/images/Application_Server.png#developer.cisco.com)
+
+![Web Server](https://pubhub.devnetcloud.com/media/enterprise-chat-and-email/docs/overview/ece-overview/images/Web_Server.png#developer.cisco.com)
+
+![Services Server](https://pubhub.devnetcloud.com/media/enterprise-chat-and-email/docs/overview/ece-overview/images/Services_Server.png#developer.cisco.com)
