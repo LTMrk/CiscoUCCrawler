@@ -10441,10 +10441,10 @@
       "first_seen": "2026-08-17T01:02:17.793967+00:00",
       "last_changed": "2026-09-08T06:21:20.992746+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-20T21:38:06.844048+00:00",
-      "next_check": "2026-09-28T21:38:06.844048+00:00",
+      "last_seen": "2026-12-14T20:55:13.755616+00:00",
+      "next_check": "2026-12-30T20:55:13.755616+00:00",
       "status": "active",
-      "unchanged_runs": 3
+      "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/214638-how-to-download-certificates-from-cisco.html": {
       "content_sha": "c14be76e61d82d3e4228df8f0e06ac57ed09a54be3137cd49bf574c9bd3c9af0",
@@ -108323,15 +108323,37 @@
       "status": "failed",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/AdminGuide/CS38_BK_AD57597A_00_adminguide-8831.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-10-3-1-english-adminguide-cs38-bk-ad57597a-00-adminguide-8831-ep-1a559936d9",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:54:43.716349+00:00",
+      "last_seen": "2026-12-14T20:54:43.716359+00:00",
+      "next_check": "2026-12-15T20:54:43.716362+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/AdminGuide/CS38_BK_AD57597A_00_adminguide-8831.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-10-3-1-english-adminguide-cs38-bk-ad57597a-00-adminguide-8831-ht-17fa8bf354",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:50.301462+00:00",
-      "last_seen": "2026-09-27T10:57:50.301462+00:00",
-      "next_check": "2026-09-29T10:57:50.301462+00:00",
-      "status": "discovery",
+      "http_status": 301,
+      "last_seen": "2026-12-14T20:54:42.305452+00:00",
+      "next_check": "2026-12-16T20:54:42.305452+00:00",
+      "redirect_to": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-8800-series/series.html",
+      "status": "redirect",
       "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/AdminGuide/CS38_BK_AD57597A_00_adminguide-8831.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-10-3-1-english-adminguide-cs38-bk-ad57597a-00-adminguide-8831-mo-3b58750547",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:54:47.562089+00:00",
+      "last_seen": "2026-12-14T20:54:47.562100+00:00",
+      "next_check": "2026-12-15T20:54:47.562103+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/AdminGuide/CS38_BK_AD57597A_00_adminguide-8831/CS38_BK_AD57597A_00_adminguide-8831_appendix_01010.html": {
       "content_sha": "4161245d459de1215baf13430766a57f56bee57582d99721a0519627789e4d45",
@@ -108541,18 +108563,40 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/UserGuide/CS38_BK_U841D454_00_userguide-8831.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-10-3-1-english-userguide-cs38-bk-u841d454-00-userguide-8831-epub-53d2e9e19d",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:54:56.080896+00:00",
+      "last_seen": "2026-12-14T20:54:56.080914+00:00",
+      "next_check": "2026-12-15T20:54:56.080919+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/UserGuide/CS38_BK_U841D454_00_userguide-8831.html": {
       "content_sha": "7212b5eec1ddae1db51e1be950b3454be6da29cd1854d80328b2d97b6366c076",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-10-3-1-english-userguide-cs38-bk-u841d454-00-userguide-8831-html-8f3a997071",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:13:19.317805+00:00",
+      "http_status": 301,
       "last_changed": "2026-08-17T01:13:19.317805+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:06:47.549314+00:00",
-      "next_check": "2026-09-30T19:06:47.549314+00:00",
-      "status": "active",
+      "last_seen": "2026-12-14T20:54:54.990499+00:00",
+      "next_check": "2026-12-30T20:54:54.990499+00:00",
+      "redirect_to": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-8800-series/series.html",
+      "status": "redirect",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/UserGuide/CS38_BK_U841D454_00_userguide-8831.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-10-3-1-english-userguide-cs38-bk-u841d454-00-userguide-8831-mobi-b3e76868b0",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:55:00.279070+00:00",
+      "last_seen": "2026-12-14T20:55:00.279081+00:00",
+      "next_check": "2026-12-15T20:55:00.279085+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/10_3_1/english/UserGuide/CS38_BK_U841D454_00_userguide-8831/CS38_BK_U841D454_00_userguide-8831_chapter_00.html": {
       "content_sha": "3b49eef54c22256a01a2436ada0ba2e920f3f9d588fe76c80108c78b352491e0",
@@ -108682,6 +108726,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/9_3_4/admin-guide/8831-3pcc-ag.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-9-3-4-admin-guide-8831-3pcc-ag-epub-587f0a1c60",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:55:14.043387+00:00",
+      "last_seen": "2026-12-14T20:55:14.043398+00:00",
+      "next_check": "2026-12-15T20:55:14.043401+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/9_3_4/admin-guide/8831-3pcc-ag.html": {
       "content_sha": "291ff67c46bdae131f840d3be7cfccd4ed35d7cca8372e373548000170a3f083",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-9-3-4-admin-guide-8831-3pcc-ag-html-fd663dae84",
@@ -108694,6 +108748,16 @@
       "next_check": "2026-10-01T14:37:08.918638+00:00",
       "status": "active",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/9_3_4/admin-guide/8831-3pcc-ag.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-9-3-4-admin-guide-8831-3pcc-ag-mobi-0c0a4d9177",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:55:18.386493+00:00",
+      "last_seen": "2026-12-14T20:55:18.386506+00:00",
+      "next_check": "2026-12-15T20:55:18.386509+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/9_3_4/admin-guide/8831-3pcc-ag/dial-plan.html": {
       "content_sha": "f4a9257d4d43e35f3b28fdf97f439d72a28ea659913b9f8c40e3f9b1fe16a5d5",
@@ -116066,10 +116130,10 @@
       "first_seen": "2026-08-16T18:01:49.308735+00:00",
       "last_changed": "2026-08-16T18:01:49.308735+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T12:56:50.588883+00:00",
-      "next_check": "2026-09-30T12:56:50.588883+00:00",
+      "last_seen": "2026-12-14T20:55:09.373198+00:00",
+      "next_check": "2027-01-13T20:55:09.373198+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/all_models/xsi/9-1-1/CUIP_BK_P82B3B16_00_phones-services-application-development-notes/CUIP_BK_P82B3B16_00_phones-services-application-development-notes1_chapter_0110.html": {
       "content_sha": "75892aafa1ae8041289c923a8f8bf042897a337e33b9decb394ece41de1800c4",
@@ -189102,5 +189166,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-14T20:52:52.662329+00:00"
+  "updated_at": "2026-12-14T20:55:18.467192+00:00"
 }
