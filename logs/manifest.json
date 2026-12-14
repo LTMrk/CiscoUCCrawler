@@ -108889,6 +108889,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/9_3_4/release-notes/8831-3pcc-934-rn.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-9-3-4-release-notes-8831-3pcc-934-rn-epub-3c94ede35b",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:56:47.349274+00:00",
+      "last_seen": "2026-12-14T20:56:47.349284+00:00",
+      "next_check": "2026-12-15T20:56:47.349286+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/9_3_4/release-notes/8831-3pcc-934-rn.html": {
       "content_sha": "1300f983c892ff5f2bcc61f25cfc858b9cf4ec0beb9c4230f74ecad771edd73d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-9-3-4-release-notes-8831-3pcc-934-rn-html-9de07fc071",
@@ -108900,6 +108910,26 @@
       "last_seen": "2026-09-30T19:34:29.736952+00:00",
       "next_check": "2026-10-01T19:34:29.736952+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/9_3_4/release-notes/8831-3pcc-934-rn.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-9-3-4-release-notes-8831-3pcc-934-rn-mobi-9670bf01a9",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:56:51.375097+00:00",
+      "last_seen": "2026-12-14T20:56:51.375107+00:00",
+      "next_check": "2026-12-15T20:56:51.375110+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/provisioning-guide/Provisioning.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-provisioning-guide-provisioning-epub-02ea470323",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:56:55.616457+00:00",
+      "last_seen": "2026-12-14T20:56:55.616467+00:00",
+      "next_check": "2026-12-15T20:56:55.616470+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/provisioning-guide/Provisioning.html": {
@@ -108914,6 +108944,16 @@
       "next_check": "2026-10-01T13:33:51.339816+00:00",
       "status": "active",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/provisioning-guide/Provisioning.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-english-provisioning-guide-provisioning-mobi-e3e95008a0",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:56:59.954222+00:00",
+      "last_seen": "2026-12-14T20:56:59.954232+00:00",
+      "next_check": "2026-12-15T20:56:59.954234+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/english/provisioning-guide/Provisioning/Deployment.html": {
       "content_sha": "5201e2bfa4c9e281bb7e67df3c9a55b874a52a9b091ff6d2caab3563cdd82585",
@@ -109032,6 +109072,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/firmware/9-3-4-sr2/cs38_b_phone-8831-3pcc-release-934sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-firmware-9-3-4-sr2-cs38-b-phone-8831-3pcc-release-934sr2-ep-09b1c7b942",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:57:03.986298+00:00",
+      "last_seen": "2026-12-14T20:57:03.986308+00:00",
+      "next_check": "2026-12-15T20:57:03.986311+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/firmware/9-3-4-sr2/cs38_b_phone-8831-3pcc-release-934sr2.html": {
       "content_sha": "ab66583d9d7eb8e2744e59983a5645222fc1ae6cb3fb97f4864a82eb003e5e1e",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-firmware-9-3-4-sr2-cs38-b-phone-8831-3pcc-release-934sr2-ht-ba35c9d628",
@@ -109043,6 +109093,26 @@
       "last_seen": "2026-09-30T19:35:11.710457+00:00",
       "next_check": "2026-10-01T19:35:11.710457+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/3PCC/firmware/9-3-4-sr2/cs38_b_phone-8831-3pcc-release-934sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-3pcc-firmware-9-3-4-sr2-cs38-b-phone-8831-3pcc-release-934sr2-mo-1995f6cd25",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:57:08.309982+00:00",
+      "last_seen": "2026-12-14T20:57:08.309996+00:00",
+      "next_check": "2026-12-15T20:57:08.310000+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/firmware/10-3-1-sr1/english/release-notes/CS38_BK_826679D6_00_8831-rns-10_3_1sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-firmware-10-3-1-sr1-english-release-notes-cs38-bk-826679d6-00-88-c1e7850d4c",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:57:12.500086+00:00",
+      "last_seen": "2026-12-14T20:57:12.500097+00:00",
+      "next_check": "2026-12-15T20:57:12.500099+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/firmware/10-3-1-sr1/english/release-notes/CS38_BK_826679D6_00_8831-rns-10_3_1sr1.html": {
@@ -109058,6 +109128,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/firmware/10-3-1-sr1/english/release-notes/CS38_BK_826679D6_00_8831-rns-10_3_1sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-firmware-10-3-1-sr1-english-release-notes-cs38-bk-826679d6-00-88-7fb3c10875",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:57:16.674236+00:00",
+      "last_seen": "2026-12-14T20:57:16.674249+00:00",
+      "next_check": "2026-12-15T20:57:16.674252+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/firmware/10-3-1-sr2/english/release-notes/cs38_b_phone-8831-release-notes-1031sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-firmware-10-3-1-sr2-english-release-notes-cs38-b-phone-8831-rele-613f1af417",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:57:20.693577+00:00",
+      "last_seen": "2026-12-14T20:57:20.693590+00:00",
+      "next_check": "2026-12-15T20:57:20.693592+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/firmware/10-3-1-sr2/english/release-notes/cs38_b_phone-8831-release-notes-1031sr2.html": {
       "content_sha": "265536fb8842e3a076484bb135ca4fd12a34ef82605096407a3f97ae1acea679",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-firmware-10-3-1-sr2-english-release-notes-cs38-b-phone-8831-rele-3ed2429c26",
@@ -109069,6 +109159,16 @@
       "last_seen": "2026-09-30T19:35:20.563503+00:00",
       "next_check": "2026-10-01T19:35:20.563503+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/firmware/10-3-1-sr2/english/release-notes/cs38_b_phone-8831-release-notes-1031sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8831-firmware-10-3-1-sr2-english-release-notes-cs38-b-phone-8831-rele-60ae593282",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:57:25.092830+00:00",
+      "last_seen": "2026-12-14T20:57:25.092843+00:00",
+      "next_check": "2026-12-15T20:57:25.092845+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8831/firmware/10-3-1-sr3/cs38_b_rn-8831-8831nr-1031sr3.html": {
@@ -189166,5 +189266,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-14T20:55:18.467192+00:00"
+  "updated_at": "2026-12-14T20:57:25.147663+00:00"
 }
