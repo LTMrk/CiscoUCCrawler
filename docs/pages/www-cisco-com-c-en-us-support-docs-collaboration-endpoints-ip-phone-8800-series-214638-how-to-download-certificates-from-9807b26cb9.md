@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-8800-series-214638-how-to-download-certificates-from-9807b26cb9
 source_url: https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/214638-how-to-download-certificates-from-cisco.html
-retrieved_at: 2026-08-17T01:02:21.226616+00:00
+retrieved_at: 2026-12-14T20:45:29.241654+00:00
 ---
 
 How to Download Certificates from Cisco IP Phones
@@ -97,3 +97,15 @@ An Secure File Transfer Protocol (SFTP) server is required to save the file as s
 ## Related Information
 
 - IP Phone certificates
+
+### Contributed by Cisco Engineers
+
+Alejandra Garcia Arzaluz
+
+Cisco TAC
+
+## Figuras
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

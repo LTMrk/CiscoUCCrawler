@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-byova-gateway-python/blob/main/README
 repo: webex/webex-byova-gateway-python
 ruta: README.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:22:14.696220+00:00
+retrieved_at: 2026-12-14T20:41:17.456020+00:00
 ---
 
 # webex-byova-gateway-python — README.md
@@ -222,6 +222,10 @@ The [documentation index](docs/README.md) provides additional component referenc
 
 The protocol definitions are in `proto/` and originate from the Webex Voice Virtual Agent
 schema.
+
+Set `gateway.no_input_timeout_msec` in `config/config.yaml` to send a no-input
+timeout in milliseconds with gRPC input collection responses. Use a positive
+integer up to `2147483647`. The default `0` omits the timer from the response.
 
 ### WebSocket
 

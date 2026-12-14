@@ -10,7 +10,7 @@ tags: Team
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.935232+00:00
+retrieved_at: 2026-12-14T20:40:59.795721+00:00
 ---
 
 # PUT /organization/{orgid}/team/{id}

@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/pl
 repo: webex/webex-js-sdk
 ruta: packages/@webex/plugin-meetings/docs/architecture.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:40.284106+00:00
+retrieved_at: 2026-12-14T20:41:04.762920+00:00
 ---
 
 # webex-js-sdk — packages/@webex/plugin-meetings/docs/architecture.md
@@ -200,7 +200,7 @@ and request definitions stay in their native source and owning module specificat
 | `meetings-collection-api` | SDK, published | `src/meetings` | Applications through the package | Semver-sensitive; prefer additive changes (Release and versioning) | `package.json` |
 | `meeting-api` | SDK, published | `src/meeting` | Applications through the package, `src/meetings`, `src/reconnection-manager` | Semver-sensitive; prefer additive changes (Release and versioning) | `package.json` |
 | `meetings-events` | Event, published | `src/meeting` | Applications through the package | Semver-sensitive; prefer additive changes (Release and versioning) | `src/constants.ts` |
-| `meeting-info-api` | SDK, published | `src/meeting-info` | Applications through the package, `src/meetings` | Semver-sensitive; prefer additive changes (Release and versioning) | `package.json` |
+| `meeting-info-api` | SDK, published | `src/meeting-info` | Applications through the package, `src/meetings` | Semver-sensitive; preserve explicit destination types; automatic conversation URL detection uses catalog service identity ([INV-003](../src/meeting-info/docs/README.md#business-rules-and-invariants)) | `package.json` |
 | `members-api` | SDK, published | `src/members` | Applications through the package, `src/meeting` | Semver-sensitive; prefer additive changes (Release and versioning) | `package.json` |
 | `member-model` | SDK, published | `src/member` | Applications through the package, `src/members` | Semver-sensitive; prefer additive changes (Release and versioning) | `package.json` |
 | `remote-media-api` | SDK, published | `src/multistream` | Applications through the package, `src/meeting` | Semver-sensitive; prefer additive changes (Release and versioning) | `package.json` |

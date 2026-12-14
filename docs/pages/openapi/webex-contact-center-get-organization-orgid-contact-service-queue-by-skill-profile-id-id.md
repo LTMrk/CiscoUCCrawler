@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.835040+00:00
+retrieved_at: 2026-12-14T20:40:59.723846+00:00
 ---
 
 # GET /organization/{orgid}/contact-service-queue/by-skill-profile-id/{id}

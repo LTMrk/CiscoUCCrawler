@@ -10,7 +10,7 @@ tags: Contact List Management
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:47.004969+00:00
+retrieved_at: 2026-12-14T20:40:59.894763+00:00
 ---
 
 # GET /v4/campaign-management/campaigns/{campaignId}/contact-lists

@@ -10,7 +10,7 @@ tags: Features:  Hunt Group
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.767405+00:00
+retrieved_at: 2026-12-14T20:40:58.988249+00:00
 ---
 
 # PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/voicemail/members

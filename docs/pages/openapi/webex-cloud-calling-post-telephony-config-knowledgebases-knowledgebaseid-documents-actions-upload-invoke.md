@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.587150+00:00
+retrieved_at: 2026-12-14T20:40:58.645614+00:00
 ---
 
 # POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/actions/upload/invoke
@@ -27,7 +27,7 @@ Upload a document to a Knowledge Base.
 
 Documents are files uploaded to a Knowledge Base that AI Receptionists use to answer caller queries. Supported file types include PDF, TXT, DOCX, XLSX, XLS, and CSV.
 
-This API requires a full administrator auth token with a scope of `spark-admin:telephony_config_write`.
+**Authentication:** Integration and service app tokens are not supported.
 
 **WARNING:** This API is not callable using the developer portal web interface due to the lack of support for multipart POST. This API can be utilized using other tools that support multipart POST, such as Postman.
 

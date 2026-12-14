@@ -10,7 +10,7 @@ tags: Audio Files
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.819776+00:00
+retrieved_at: 2026-12-14T20:40:59.708004+00:00
 ---
 
 # DELETE /organization/{orgid}/audio-file/{id}

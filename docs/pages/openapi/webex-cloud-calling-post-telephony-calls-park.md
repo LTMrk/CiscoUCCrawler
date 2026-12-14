@@ -10,7 +10,7 @@ tags: Call Controls, External Voicemail
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.591335+00:00
+retrieved_at: 2026-12-14T20:40:58.658834+00:00
 ---
 
 # POST /telephony/calls/park

@@ -10,7 +10,7 @@ tags: Holiday List
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.801234+00:00
+retrieved_at: 2026-12-14T20:40:59.686490+00:00
 ---
 
 # GET /organization/{orgid}/holiday-list/{id}/incoming-references

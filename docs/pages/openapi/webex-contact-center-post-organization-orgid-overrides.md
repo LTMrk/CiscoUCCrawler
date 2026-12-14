@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: POST
 path: /organization/{orgid}/overrides
-operation_id: createConfig_6
+operation_id: createConfigOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.802576+00:00
+retrieved_at: 2026-12-14T20:40:59.687978+00:00
 ---
 
 # POST /organization/{orgid}/overrides
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `createConfig_6`
+**operationId:** `createConfigOverrides`
 
 ## Resumen
 Create a new Overrides resource
@@ -40,6 +40,7 @@ Create a new Overrides resource in a given organization.
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -48,11 +49,12 @@ Create a new Overrides resource in a given organization.
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `latestOverride` (object):
+- `latestOverride` (object): Latest Override.
   - `name` (string) (**requerido**):  Long. max: 80.
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -61,7 +63,7 @@ Create a new Overrides resource in a given organization.
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `overridesCount` (integer/int64):
+- `overridesCount` (integer/int64): Overrides Count.
 - `createdTime` (integer/int64): This is the created time of the entity.
 - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
 
@@ -86,6 +88,7 @@ curl -X POST '/organization/<orgid>/overrides' \
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -94,11 +97,12 @@ curl -X POST '/organization/<orgid>/overrides' \
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `latestOverride` (object):
+- `latestOverride` (object): Latest Override.
   - `name` (string) (**requerido**):  Long. max: 80.
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -107,7 +111,7 @@ curl -X POST '/organization/<orgid>/overrides' \
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `overridesCount` (integer/int64):
+- `overridesCount` (integer/int64): Overrides Count.
 - `createdTime` (integer/int64): This is the created time of the entity.
 - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
 

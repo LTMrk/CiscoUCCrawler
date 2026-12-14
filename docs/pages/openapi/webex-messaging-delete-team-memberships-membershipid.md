@@ -10,7 +10,7 @@ tags: Team Memberships
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.499943+00:00
+retrieved_at: 2026-12-14T20:41:00.220048+00:00
 ---
 
 # DELETE /team/memberships/{membershipId}

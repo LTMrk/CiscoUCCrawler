@@ -10,7 +10,7 @@ tags: Holiday List
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.800867+00:00
+retrieved_at: 2026-12-14T20:40:59.686079+00:00
 ---
 
 # DELETE /organization/{orgid}/holiday-list/{id}

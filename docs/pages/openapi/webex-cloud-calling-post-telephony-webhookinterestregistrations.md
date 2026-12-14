@@ -10,7 +10,7 @@ tags: Webhook Interest Registrations
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.889570+00:00
+retrieved_at: 2026-12-14T20:40:59.157508+00:00
 ---
 
 # POST /telephony/webhookInterestRegistrations
@@ -25,14 +25,14 @@ Create a Webhook Interest Registration
 ## Descripción
 Adds or updates a webhook interest registration associated with the authenticated user and the client derived from the access token. At least one item in `interests` is required and `duration` is optional. The client identifier is not supplied in the request. If a registration does not already exist for the authenticated user and client, it is created; otherwise, it is updated with the incoming registration information.
 
-Registrations are managed for a specific user and client, but registered interests apply to all applicable webhooks in the organization.
+Registrations are managed for a specific user and client, but registered interests apply to all applicable webhooks in the organization. The API accepts `Workspaces` and `Virtual Lines` as actor interests, but these values do not currently control webhook event delivery.
 
 This API is reserved for administrators and requires the `spark-admin:calls_read` scope.
 
 ## Cuerpo de la petición (application/json)
 - `interests` (array) (**requerido**): The collection of webhook interests for this registration. At least one interest is required. Each interest is either resource-based or actor-based (exactly one of `resource` or `actor` is set).
   - `resource` (string): Resource-based interest. Set exactly one of `resource` or `actor` per interest entry.  - `Hook Status` - Enables webhook events for the `telephony_hookstatus` resource. - `Agent` - Enables webhook events for the `telephony_agent` resource. - `Services` - Enables webhook events for the `telephony_services` resource. - `Agent Monitoring` - Enables webhook events for the `telephony_agentMonitoring` resource. - `Queue` - Enables webhook events for the `telephony_queue` resource. - `Queue Monitoring` - Enables webhook events for the `telephony_queueMonitoring` resource. Valores: Hook Status, Agent, Services, Agent Monitoring, Queue, Queue Monitoring.
-  - `actor` (string): Actor-based interest. Set exactly one of `resource` or `actor` per interest entry.  - `Workspaces` - Enables telephony webhook events associated with workspace actors. - `Virtual Lines` - Enables telephony webhook events associated with virtual line actors. Valores: Workspaces, Virtual Lines.
+  - `actor` (string): Actor-based interest. Set exactly one of `resource` or `actor` per entry.  - `Workspaces` - Reserved for future use; currently has no effect. - `Virtual Lines` - Reserved for future use; currently has no effect. Valores: Workspaces, Virtual Lines.
 - `duration` (integer): Optional time, in days, after which the registration expires. When omitted, the registration defaults to expire after 60 days.
 
 ### Ejemplo — petición

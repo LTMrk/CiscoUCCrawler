@@ -10,7 +10,7 @@ tags: Partner Reports/Templates
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.810166+00:00
+retrieved_at: 2026-12-14T20:40:59.049752+00:00
 ---
 
 # GET /partner/reports

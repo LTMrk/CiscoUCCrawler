@@ -10,7 +10,7 @@ tags: External Data Updates
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.960849+00:00
+retrieved_at: 2026-12-14T20:40:59.821476+00:00
 ---
 
 # PUT /v1/data/updateExternal

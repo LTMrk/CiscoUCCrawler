@@ -10,7 +10,7 @@ tags: Journey - Workspace management API
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.998359+00:00
+retrieved_at: 2026-12-14T20:40:59.887379+00:00
 ---
 
 # GET /admin/v1/api/workspace/workspace-id/{workspaceId}

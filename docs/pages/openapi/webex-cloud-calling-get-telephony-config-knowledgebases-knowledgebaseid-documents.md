@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.586578+00:00
+retrieved_at: 2026-12-14T20:40:58.644840+00:00
 ---
 
 # GET /telephony/config/knowledgeBases/{knowledgeBaseId}/documents
@@ -27,7 +27,7 @@ Get list of documents in a Knowledge Base.
 
 Documents are files uploaded to a Knowledge Base that AI Receptionists use to answer caller queries.
 
-This API requires a full or read-only administrator auth token with a scope of `spark-admin:telephony_config_read`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `knowledgeBaseId` [path] (string) (**requerido**): Unique identifier for the Knowledge Base.
@@ -44,10 +44,20 @@ curl -X GET '/telephony/config/knowledgeBases/<knowledgeBaseId>/documents' \
 ## Respuestas correctas
 **200**: OK
 - `documents` (array): List of documents in the Knowledge Base.
-  - `id` (string): Unique identifier of the knowledge base document.
-  - `name` (string): Name or filename of the knowledge base document.
-  - `score` (number): Relevance score of the document.
-  - `text` (string): Extracted text content from the document.
+  - `id` (string): Unique identifier for the document.
+  - `knowledgeBaseId` (string): Unique identifier for the Knowledge Base this document belongs to.
+  - `name` (string): Name of the document.
+  - `content` (string): Content of the document (for article type documents).
+  - `description` (string): Description of the document.
+  - `fileName` (string): Original file name if the document was uploaded as a file.
+  - `fileSize` (integer/int64): Size of the document in bytes.
+  - `websiteUrl` (string/uri): The website URL (for URL type documents).
+  - `knowledgeType` (string): Type of knowledge content.
+  - `status` (object): Processing status of the document.
+  - `errorMessage` (string): Error details when document processing failed.
+  - `createdAt` (string/date-time): Timestamp indicating when the document was created, in ISO 8601 format.
+  - `createdBy` (string): Username of the administrator who created the document.
+  - `updatedAt` (string/date-time): Timestamp indicating when the document was last modified, in ISO 8601 format.
 
 ### Ejemplo — respuesta 200
 ```json
@@ -62,7 +72,7 @@ curl -X GET '/telephony/config/knowledgeBases/<knowledgeBaseId>/documents' \
       "fileName": "FAQ.pdf",
       "fileSize": 1024,
       "knowledgeType": "file",
-      "status": "success",
+      "status": "Success",
       "createdAt": "2024-08-16T18:30:20.882Z",
       "updatedAt": "2024-08-16T18:30:20.882Z"
     }

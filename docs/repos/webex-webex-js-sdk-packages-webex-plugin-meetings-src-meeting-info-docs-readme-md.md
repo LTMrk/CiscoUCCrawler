@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/pl
 repo: webex/webex-js-sdk
 ruta: packages/@webex/plugin-meetings/src/meeting-info/docs/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:42.907033+00:00
+retrieved_at: 2026-12-14T20:41:05.259405+00:00
 ---
 
 # webex-js-sdk — packages/@webex/plugin-meetings/src/meeting-info/docs/README.md
@@ -315,6 +315,7 @@ A small in-memory collection may retain resolved meeting-info objects; remote se
 |---|---|---|---|---|
 | `INV-001` | Destination type and response error codes determine the correct request and typed error; invalid or forbidden meetings are never returned as successful metadata. | Callers act on the typed error (`MEETING-INFO-R-005`) | `src/meeting-info/meeting-info-v2.ts`, `src/meeting-info/utilv2.ts` | `test/unit/spec/meeting-info/meetinginfov2.js` |
 | `INV-002` | An explicit `type` skips classification, except that `PERSONAL_ROOM` first resolves the destination to `{userId, orgId}` (from the device when empty, otherwise by people lookup) | A personal room is addressed by user and org, not by a string destination | `src/meeting-info/utilv2.ts` | `test/unit/spec/meeting-info/utilv2.js` |
+| `INV-003` | Both destination helpers recognise conversation URLs by the catalog service name `conversation`, independent of the cluster ID suffix. Unknown URLs and URLs for other services are not conversation destinations. | V1 and V2 catalogs can use different cluster ID suffixes, and different services can share a cluster ID | `src/meeting-info/util.ts`, `src/meeting-info/utilv2.ts` | `test/unit/spec/meeting-info/conversation-url.js` uses both catalog implementations, both cluster ID suffixes, alternate hosts, and untyped classification |
 
 ## Concurrency and reactive flow
 

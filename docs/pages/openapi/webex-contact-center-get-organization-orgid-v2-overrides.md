@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: GET
 path: /organization/{orgid}/v2/overrides
-operation_id: getAllConfigWithMetaData_7
+operation_id: getAllConfigWithMetaDataOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.805044+00:00
+retrieved_at: 2026-12-14T20:40:59.691074+00:00
 ---
 
 # GET /organization/{orgid}/v2/overrides
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `getAllConfigWithMetaData_7`
+**operationId:** `getAllConfigWithMetaDataOverrides`
 
 ## Resumen
 List Overrides resource(s)
@@ -58,6 +58,7 @@ curl -X GET '/organization/<orgid>/v2/overrides' \
     - `startDateTime` (string):
     - `endDateTime` (string):
     - `workingHours` (boolean) (**requerido**):
+    - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
     - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
     - `recurrence` (object):
       - `interval` (integer/int32) (**requerido**):
@@ -66,11 +67,12 @@ curl -X GET '/organization/<orgid>/v2/overrides' \
       - `specificDayOfMonth` (integer/int32):
       - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
       - `endDate` (string):
-  - `latestOverride` (object):
+  - `latestOverride` (object): Latest Override.
     - `name` (string) (**requerido**):  Long. max: 80.
     - `startDateTime` (string):
     - `endDateTime` (string):
     - `workingHours` (boolean) (**requerido**):
+    - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
     - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
     - `recurrence` (object):
       - `interval` (integer/int32) (**requerido**):
@@ -79,7 +81,7 @@ curl -X GET '/organization/<orgid>/v2/overrides' \
       - `specificDayOfMonth` (integer/int32):
       - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
       - `endDate` (string):
-  - `overridesCount` (integer/int64):
+  - `overridesCount` (integer/int64): Overrides Count.
   - `createdTime` (integer/int64): This is the created time of the entity.
   - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
 
@@ -89,9 +91,24 @@ curl -X GET '/organization/<orgid>/v2/overrides' \
   "data": [
     {
       "organizationId": "f53c8b54-46ca-43f6-ba05-08426a46e23d",
-      "latestOverride": "string",
+      "overrides": [
+        {
+          "name": "Day for me",
+          "startDateTime": "2022-05-26T00:00",
+          "endDateTime": "2022-05-26T23:59",
+          "workingHours": true,
+          "type": "WORKING_HOURS"
+        }
+      ],
+      "latestOverride": {
+        "name": "Day for me",
+        "startDateTime": "2022-05-26T00:00",
+        "endDateTime": "2022-05-26T23:59",
+        "workingHours": true,
+        "type": "WORKING_HOURS"
+      },
       "timezone": "America/New_York",
-      "overridesCount": "string",
+      "overridesCount": 1,
       "name": "My Overrides",
       "description": "My Overrides Desc",
       "createdTime": 123456789,

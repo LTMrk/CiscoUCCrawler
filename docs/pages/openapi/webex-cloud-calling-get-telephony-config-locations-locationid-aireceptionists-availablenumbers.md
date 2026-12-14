@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.582410+00:00
+retrieved_at: 2026-12-14T20:40:58.638615+00:00
 ---
 
 # GET /telephony/config/locations/{locationId}/aiReceptionists/availableNumbers
@@ -27,7 +27,7 @@ List and search numbers that can be assigned as AI Receptionist number.
 
 AI Receptionist is a Webex Calling feature that uses AI to greet callers and intelligently route calls. Numbers listed here can be assigned to an AI receptionist at a location.
 
-This API requires a full or read-only administrator auth token with a scope of `spark-admin:telephony_config_read`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `locationId` [path] (string) (**requerido**): Location ID.

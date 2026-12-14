@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: POST
 path: /organization/{orgid}/overrides/bulk
-operation_id: saveAllConfig_5
+operation_id: saveAllConfigOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.803002+00:00
+retrieved_at: 2026-12-14T20:40:59.688479+00:00
 ---
 
 # POST /organization/{orgid}/overrides/bulk
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `saveAllConfig_5`
+**operationId:** `saveAllConfigOverrides`
 
 ## Resumen
 Bulk save Overrides resource(s)
@@ -31,7 +31,7 @@ Create, Update or delete Overrides resource(s) in bulk in a given organization.
 ## Cuerpo de la petición (application/json)
 - `items` (array): List of items in the bulk request.
   - `itemIdentifier` (integer/int32): Unique item identifier for a bulk operation.
-  - `item` (object):
+  - `item` (object): Overrides configuration.
     - `organizationId` (string/uuid): ID of the contact center organization. This field is required for all bulk save operations. Long. max: 36.
     - `id` (string): ID of this contact center resource. It should not be specified when creating a new resource. However, it is mandatory when updating a resource.
     - `version` (integer/int32): The version of this resource. For a newly created resource, it will be 0 unless specified otherwise.
@@ -43,6 +43,7 @@ Create, Update or delete Overrides resource(s) in bulk in a given organization.
       - `startDateTime` (string):
       - `endDateTime` (string):
       - `workingHours` (boolean) (**requerido**):
+      - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
       - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
       - `recurrence` (object):
         - `interval` (integer/int32) (**requerido**):
@@ -51,11 +52,12 @@ Create, Update or delete Overrides resource(s) in bulk in a given organization.
         - `specificDayOfMonth` (integer/int32):
         - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
         - `endDate` (string):
-    - `latestOverride` (object):
+    - `latestOverride` (object): Latest Override.
       - `name` (string) (**requerido**):  Long. max: 80.
       - `startDateTime` (string):
       - `endDateTime` (string):
       - `workingHours` (boolean) (**requerido**):
+      - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
       - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
       - `recurrence` (object):
         - `interval` (integer/int32) (**requerido**):
@@ -64,7 +66,7 @@ Create, Update or delete Overrides resource(s) in bulk in a given organization.
         - `specificDayOfMonth` (integer/int32):
         - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
         - `endDate` (string):
-    - `overridesCount` (integer/int64):
+    - `overridesCount` (integer/int64): Overrides Count.
     - `createdTime` (integer/int64): This is the created time of the entity.
     - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
   - `requestAction` (string): Identifier for action type. Possible values are `SAVE` and `DELETE`.

@@ -10,7 +10,7 @@ tags: Subscriptions
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.965291+00:00
+retrieved_at: 2026-12-14T20:40:59.826586+00:00
 ---
 
 # GET /v2/event-types

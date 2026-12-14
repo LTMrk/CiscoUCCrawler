@@ -10,7 +10,7 @@ tags: Call Queue Settings with Playlist Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.712221+00:00
+retrieved_at: 2026-12-14T20:40:58.892368+00:00
 ---
 
 # GET /telephony/config/announcements/playlists/{playListId}/usage

@@ -10,7 +10,7 @@ tags: Team Memberships
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.498972+00:00
+retrieved_at: 2026-12-14T20:41:00.218733+00:00
 ---
 
 # GET /team/memberships

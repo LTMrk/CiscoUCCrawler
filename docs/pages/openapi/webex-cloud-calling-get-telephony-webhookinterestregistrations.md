@@ -10,7 +10,7 @@ tags: Webhook Interest Registrations
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.889895+00:00
+retrieved_at: 2026-12-14T20:40:59.157952+00:00
 ---
 
 # GET /telephony/webhookInterestRegistrations
@@ -39,7 +39,7 @@ curl -X GET '/telephony/webhookInterestRegistrations' \
 **200**: OK
 - `interests` (array) (**requerido**): The collection of webhook interests associated with the registration. Each interest is either resource-based or actor-based. At least one interest is always present in a successful response.
   - `resource` (string): Resource-based interest. Set exactly one of `resource` or `actor` per interest entry.  - `Hook Status` - Enables webhook events for the `telephony_hookstatus` resource. - `Agent` - Enables webhook events for the `telephony_agent` resource. - `Services` - Enables webhook events for the `telephony_services` resource. - `Agent Monitoring` - Enables webhook events for the `telephony_agentMonitoring` resource. - `Queue` - Enables webhook events for the `telephony_queue` resource. - `Queue Monitoring` - Enables webhook events for the `telephony_queueMonitoring` resource. Valores: Hook Status, Agent, Services, Agent Monitoring, Queue, Queue Monitoring.
-  - `actor` (string): Actor-based interest. Set exactly one of `resource` or `actor` per interest entry.  - `Workspaces` - Enables telephony webhook events associated with workspace actors. - `Virtual Lines` - Enables telephony webhook events associated with virtual line actors. Valores: Workspaces, Virtual Lines.
+  - `actor` (string): Actor-based interest. Set exactly one of `resource` or `actor` per entry.  - `Workspaces` - Reserved for future use; currently has no effect. - `Virtual Lines` - Reserved for future use; currently has no effect. Valores: Workspaces, Virtual Lines.
 - `expiresAt` (string/date-time) (**requerido**): The date/time at which the registration expires.
 
 ### Ejemplo — respuesta 200

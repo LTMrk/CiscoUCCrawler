@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.585886+00:00
+retrieved_at: 2026-12-14T20:40:58.643668+00:00
 ---
 
 # GET /telephony/config/knowledgeBases/{knowledgeBaseId}
@@ -27,7 +27,7 @@ Get details of a specific Knowledge Base.
 
 Knowledge Bases are repositories of information that AI Receptionists use to answer caller queries.
 
-This API requires a full or read-only administrator auth token with a scope of `spark-admin:telephony_config_read`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `knowledgeBaseId` [path] (string) (**requerido**): Unique identifier for the Knowledge Base.
@@ -47,6 +47,7 @@ curl -X GET '/telephony/config/knowledgeBases/<knowledgeBaseId>' \
 - `documentsCount` (integer) (**requerido**): The total count of documents that have been uploaded or indexed into the Knowledge Base.
 - `filesCount` (integer) (**requerido**): The total count of files that have been uploaded to the Knowledge Base.
 - `filesSize` (integer/int64) (**requerido**): The cumulative size (in bytes) of all files stored in the Knowledge Base.
+- `websitesCount` (integer): The total count of website URL documents in the Knowledge Base. Present when the Knowledge Base URL Scraping feature is enabled.
 - `createdAt` (string/date-time) (**requerido**): Timestamp indicating when the Knowledge Base was originally created, in ISO 8601 format.
 - `updatedAt` (string/date-time) (**requerido**): Timestamp indicating when the Knowledge Base was last modified, in ISO 8601 format.
 - `mappedBots` (array): List of AI Receptionists that are currently associated with this Knowledge Base.

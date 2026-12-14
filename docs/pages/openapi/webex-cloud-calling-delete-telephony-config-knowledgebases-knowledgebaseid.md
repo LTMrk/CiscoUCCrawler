@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.586319+00:00
+retrieved_at: 2026-12-14T20:40:58.644401+00:00
 ---
 
 # DELETE /telephony/config/knowledgeBases/{knowledgeBaseId}
@@ -27,7 +27,7 @@ Delete a Knowledge Base.
 
 Knowledge Bases are repositories of information that AI Receptionists use to answer caller queries.
 
-This API requires a full administrator auth token with a scope of `spark-admin:telephony_config_write`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `knowledgeBaseId` [path] (string) (**requerido**): Unique identifier for the Knowledge Base.

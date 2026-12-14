@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.681472+00:00
+retrieved_at: 2026-12-14T20:40:58.846918+00:00
 ---
 
 # GET /telephony/config/devices/{deviceId}/members

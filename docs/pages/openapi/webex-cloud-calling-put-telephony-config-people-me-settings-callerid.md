@@ -10,7 +10,7 @@ tags: Call Settings For Me
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.622923+00:00
+retrieved_at: 2026-12-14T20:40:58.771403+00:00
 ---
 
 # PUT /telephony/config/people/me/settings/callerId

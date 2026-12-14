@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: GET
 path: /organization/{orgid}/overrides/{id}
-operation_id: getConfig_6
+operation_id: getConfigOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.803387+00:00
+retrieved_at: 2026-12-14T20:40:59.688926+00:00
 ---
 
 # GET /organization/{orgid}/overrides/{id}
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `getConfig_6`
+**operationId:** `getConfigOverrides`
 
 ## Resumen
 Get specific Overrides resource by ID
@@ -48,6 +48,7 @@ curl -X GET '/organization/<orgid>/overrides/<id>' \
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -56,11 +57,12 @@ curl -X GET '/organization/<orgid>/overrides/<id>' \
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `latestOverride` (object):
+- `latestOverride` (object): Latest Override.
   - `name` (string) (**requerido**):  Long. max: 80.
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -69,7 +71,7 @@ curl -X GET '/organization/<orgid>/overrides/<id>' \
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `overridesCount` (integer/int64):
+- `overridesCount` (integer/int64): Overrides Count.
 - `createdTime` (integer/int64): This is the created time of the entity.
 - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
 

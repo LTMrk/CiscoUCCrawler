@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: GET
 path: /organization/{orgid}/overrides/{id}/incoming-references
-operation_id: getIncomingReferences_5
+operation_id: getIncomingReferencesOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.804640+00:00
+retrieved_at: 2026-12-14T20:40:59.690555+00:00
 ---
 
 # GET /organization/{orgid}/overrides/{id}/incoming-references
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `getIncomingReferences_5`
+**operationId:** `getIncomingReferencesOverrides`
 
 ## Resumen
 List references for a specific Overrides resource

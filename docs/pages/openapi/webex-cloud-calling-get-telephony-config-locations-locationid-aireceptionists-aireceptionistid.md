@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.583008+00:00
+retrieved_at: 2026-12-14T20:40:58.639489+00:00
 ---
 
 # GET /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}
@@ -27,7 +27,7 @@ Get AI Receptionist details.
 
 AI Receptionist is a Webex Calling feature that uses AI to greet callers and intelligently route calls to people or services.
 
-This API requires a full or read-only administrator auth token with a scope of `spark-admin:telephony_config_read`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `locationId` [path] (string) (**requerido**): Location ID.
@@ -59,6 +59,7 @@ curl -X GET '/telephony/config/locations/<locationId>/aiReceptionists/<aiRecepti
 - `aiAgent` (object): AI Agent configuration
 - `intentCount` (integer) (**requerido**): Number of intents configured for this AI Receptionist
 - `callRecordingEnabled` (boolean) (**requerido**): Flag to indicate if call recording is enabled for AI Receptionist.
+- `sessionLimitEnabled` (boolean) (**requerido**): Whether the configured session limit is active.
 
 ### Ejemplo — respuesta 200
 ```json

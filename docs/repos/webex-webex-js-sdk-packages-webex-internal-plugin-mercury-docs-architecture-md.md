@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/in
 repo: webex/webex-js-sdk
 ruta: packages/@webex/internal-plugin-mercury/docs/architecture.md
 licencia: NOASSERTION
-retrieved_at: 2026-12-07T15:00:13.044485+00:00
+retrieved_at: 2026-12-14T20:41:03.938615+00:00
 ---
 
 # webex-js-sdk — packages/@webex/internal-plugin-mercury/docs/architecture.md
@@ -158,7 +158,8 @@ override for the socket hook. No HTTP surface exists, so `api-specs/openapi.yaml
 | State or slice | Owner | Transition triggers | Persistence or reset boundary |
 | -------------- | ----- | ------------------- | ----------------------------- |
 | Session sockets and connection flags | Mercury plugin | connect, close, disconnect, switchover | In memory per webex instance; cleared by `disconnectAll()` |
-| Per-connection timers and sequence number | Socket | open, ping, pong, close | In memory per `Socket`; timers cleared on close |
+| Pending disconnect operations | Mercury plugin | disconnect callers for the same instance/socket | Private weak maps; entries removed when the operation settles |
+| Per-connection timers and sequence number | Socket | open, ping, pong, close | In memory per `Socket`; heartbeat timers stop when close is accepted and late pongs cannot rearm them |
 
 Slice detail is in each module spec.
 

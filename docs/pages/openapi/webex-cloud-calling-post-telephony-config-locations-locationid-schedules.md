@@ -10,7 +10,7 @@ tags: Location Call Settings:  Schedules
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.794602+00:00
+retrieved_at: 2026-12-14T20:40:59.026887+00:00
 ---
 
 # POST /telephony/config/locations/{locationId}/schedules

@@ -1,13 +1,18 @@
 {
-  "run_at": "2026-12-07T15:46:25.629113+00:00",
+  "run_at": "2026-12-14T20:46:03.519106+00:00",
   "modo": "incremental",
   "added": [],
   "modified": [
-    "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-all-models-xsi-9-1-1-cuip-bk-p82b3b16-00-phones-services-application--a34f62a84f"
+    "developer-cisco-com-site-socialminer-overview-fe520b13a0",
+    "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-8800-series-214638-how-to-download-certificates-from-9807b26cb9"
   ],
   "removed": [],
   "blocked": [],
-  "unchanged_count": 0,
-  "redirected": [],
-  "semillas_encoladas": 0
+  "unchanged_count": 22,
+  "redirected": [
+    "https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/products-programming-reference-guides-list.html -> https://www.cisco.com/c/en/us/support/unified-communications/unity-connection/series.html",
+    "https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/products-installation-and-configuration-guides-list.html -> https://www.cisco.com/c/en/us/support/unified-communications/webex-calling/series.html",
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucme/feature/phone_feature/phone_feature_support_guide.html -> https://www.cisco.com/c/en/us/support/all-products.html"
+  ],
+  "semillas_encoladas": 42
 }

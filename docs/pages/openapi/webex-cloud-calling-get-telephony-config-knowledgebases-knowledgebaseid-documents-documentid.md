@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.587429+00:00
+retrieved_at: 2026-12-14T20:40:58.645915+00:00
 ---
 
 # GET /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/{documentId}
@@ -27,7 +27,7 @@ Get details of a specific document in a Knowledge Base.
 
 Documents are content entries in a Knowledge Base that AI Receptionists use to answer caller queries. This API returns document metadata including name, content, status, and timestamps.
 
-This API requires a full or read-only administrator auth token with a scope of `spark-admin:telephony_config_read`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `knowledgeBaseId` [path] (string) (**requerido**): Unique identifier for the Knowledge Base.

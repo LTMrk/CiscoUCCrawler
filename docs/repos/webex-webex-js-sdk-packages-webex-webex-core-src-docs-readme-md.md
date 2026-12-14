@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/we
 repo: webex/webex-js-sdk
 ruta: packages/@webex/webex-core/src/docs/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-12-07T15:00:14.634855+00:00
+retrieved_at: 2026-12-14T20:41:05.461850+00:00
 ---
 
 # webex-js-sdk — packages/@webex/webex-core/src/docs/README.md
@@ -43,6 +43,10 @@ Five children own their own specifications and are referenced here by contract, 
 Related context: [repository architecture](../../docs/architecture.md) ·
 [documentation index](../../docs/index.md) · [agent instructions](../../AGENTS.md) ·
 [specification registry](../../docs/specs/README.md)
+
+Call `Batcher.close()` when its owner is being disposed. It closes that instance, cancels
+the scheduled flush, and resolves discarded submissions with `undefined`. An HTTP request already
+started can settle under its normal timeout.
 
 ## Metadata
 

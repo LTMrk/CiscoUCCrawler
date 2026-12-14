@@ -1,7 +1,19 @@
 {
-  "run_at": "2026-12-07T15:45:14.849776+00:00",
-  "added": [],
+  "run_at": "2026-12-14T20:41:00.229113+00:00",
+  "added": [
+    "Webex Cloud Calling: POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/actions/validateUrl/invoke",
+    "Webex Cloud Calling: GET /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/{documentId}/syncHistories",
+    "Webex Cloud Calling: POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/{documentId}/actions/manualSync/invoke",
+    "Webex Cloud Calling: GET /telephony/config/knowledgeBaseDisclaimers",
+    "Webex Cloud Calling: POST /telephony/config/knowledgeBaseDisclaimers",
+    "Webex Cloud Calling: GET /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/limits",
+    "Webex Cloud Calling: PUT /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/limits"
+  ],
   "removed": [],
   "deprecated": [],
-  "specs_cambiados": []
+  "specs_cambiados": [
+    "webex-cloud-calling.json",
+    "webex-contact-center.json",
+    "webex-messaging.json"
+  ]
 }

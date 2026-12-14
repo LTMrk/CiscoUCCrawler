@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.843306+00:00
+retrieved_at: 2026-12-14T20:40:59.733091+00:00
 ---
 
 # POST /organization/{orgid}/v2/contact-service-queue/{id}/reassign-agents
@@ -54,7 +54,7 @@ curl -X POST '/organization/<orgid>/v2/contact-service-queue/<id>/reassign-agent
 ```
 
 ## Respuestas correctas
-**200**: OK
+**200**: Successfully reassigned agents.
 
 ### Ejemplo — respuesta 200
 ```json

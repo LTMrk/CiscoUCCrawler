@@ -200,10 +200,10 @@
     "sha": "ab709fcec88f9c0ac4a3299be93256b122a93d32"
   },
   "webex-cloud-calling.json": {
-    "actualizado": "2026-12-07T15:00:08.936455+00:00",
+    "actualizado": "2026-12-14T20:40:59.217199+00:00",
     "api": "Webex Cloud Calling",
     "api_version": "1.0.0",
-    "content_sha": "a0976ef846296032e8ea0443abfdc9d85e6ce5762a59a0978be393f62feb7b1d",
+    "content_sha": "699b54a35e67b8feafae7898284e18f49c414babe4522b36f5c90357e87f2b18",
     "deprecadas": {
       "GET /people/{personId}/features/applications": true,
       "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers": true,
@@ -459,10 +459,12 @@
       "GET /telephony/config/jobs/updateRoutingPrefix": "webex-cloud-calling-get-telephony-config-jobs-updateroutingprefix",
       "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}": "webex-cloud-calling-get-telephony-config-jobs-updateroutingprefix-jobid",
       "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}/errors": "webex-cloud-calling-get-telephony-config-jobs-updateroutingprefix-jobid-errors",
+      "GET /telephony/config/knowledgeBaseDisclaimers": "webex-cloud-calling-get-telephony-config-knowledgebasedisclaimers",
       "GET /telephony/config/knowledgeBases": "webex-cloud-calling-get-telephony-config-knowledgebases",
       "GET /telephony/config/knowledgeBases/{knowledgeBaseId}": "webex-cloud-calling-get-telephony-config-knowledgebases-knowledgebaseid",
       "GET /telephony/config/knowledgeBases/{knowledgeBaseId}/documents": "webex-cloud-calling-get-telephony-config-knowledgebases-knowledgebaseid-documents",
       "GET /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/{documentId}": "webex-cloud-calling-get-telephony-config-knowledgebases-knowledgebaseid-documents-documentid",
+      "GET /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/{documentId}/syncHistories": "webex-cloud-calling-get-telephony-config-knowledgebases-knowledgebaseid-documents-documentid-synchistories",
       "GET /telephony/config/largeOrgStatus": "webex-cloud-calling-get-telephony-config-largeorgstatus",
       "GET /telephony/config/locations": "webex-cloud-calling-get-telephony-config-locations",
       "GET /telephony/config/locations/{locationId}": "webex-cloud-calling-get-telephony-config-locations-locationid",
@@ -472,6 +474,7 @@
       "GET /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/callRecordings": "webex-cloud-calling-get-telephony-config-locations-locationid-aireceptionists-aireceptionistid-callrecordings",
       "GET /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/intents": "webex-cloud-calling-get-telephony-config-locations-locationid-aireceptionists-aireceptionistid-intents",
       "GET /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/intents/{intentId}": "webex-cloud-calling-get-telephony-config-locations-locationid-aireceptionists-aireceptionistid-intents-intentid",
+      "GET /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/limits": "webex-cloud-calling-get-telephony-config-locations-locationid-aireceptionists-aireceptionistid-limits",
       "GET /telephony/config/locations/{locationId}/announcements/usage": "webex-cloud-calling-get-telephony-config-locations-locationid-announcements-usage",
       "GET /telephony/config/locations/{locationId}/announcements/{announcementId}": "webex-cloud-calling-get-telephony-config-locations-locationid-announcements-announcementid",
       "GET /telephony/config/locations/{locationId}/announcements/{announcementId}/fileUri": "webex-cloud-calling-get-telephony-config-locations-locationid-announcements-announcementid-fileuri",
@@ -1031,10 +1034,13 @@
       "POST /telephony/config/jobs/schedules/exportUsage": "webex-cloud-calling-post-telephony-config-jobs-schedules-exportusage",
       "POST /telephony/config/jobs/schedules/exportUsage/{jobId}/actions/pause/invoke": "webex-cloud-calling-post-telephony-config-jobs-schedules-exportusage-jobid-actions-pause-invoke",
       "POST /telephony/config/jobs/schedules/exportUsage/{jobId}/actions/resume/invoke": "webex-cloud-calling-post-telephony-config-jobs-schedules-exportusage-jobid-actions-resume-invoke",
+      "POST /telephony/config/knowledgeBaseDisclaimers": "webex-cloud-calling-post-telephony-config-knowledgebasedisclaimers",
       "POST /telephony/config/knowledgeBases": "webex-cloud-calling-post-telephony-config-knowledgebases",
       "POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents": "webex-cloud-calling-post-telephony-config-knowledgebases-knowledgebaseid-documents",
       "POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/actions/upload/invoke": "webex-cloud-calling-post-telephony-config-knowledgebases-knowledgebaseid-documents-actions-upload-invoke",
+      "POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/actions/validateUrl/invoke": "webex-cloud-calling-post-telephony-config-knowledgebases-knowledgebaseid-documents-actions-validateurl-invoke",
       "POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/{documentId}/actions/download/invoke": "webex-cloud-calling-post-telephony-config-knowledgebases-knowledgebaseid-documents-documentid-actions-download-invoke",
+      "POST /telephony/config/knowledgeBases/{knowledgeBaseId}/documents/{documentId}/actions/manualSync/invoke": "webex-cloud-calling-post-telephony-config-knowledgebases-knowledgebaseid-documents-documentid-actions-manualsync-invoke",
       "POST /telephony/config/lists/devices/dynamicSettings/actions/getSettings/invoke": "webex-cloud-calling-post-telephony-config-lists-devices-dynamicsettings-actions-getsettings-invoke",
       "POST /telephony/config/lists/devices/{deviceId}/dynamicSettings/actions/getSettings/invoke": "webex-cloud-calling-post-telephony-config-lists-devices-deviceid-dynamicsettings-actions-getsettings-invoke",
       "POST /telephony/config/lists/locations/{locationId}/devices/dynamicSettings/actions/getSettings/invoke": "webex-cloud-calling-post-telephony-config-lists-locations-locationid-devices-dynamicsettings-actions-getsettings-invoke",
@@ -1209,6 +1215,7 @@
       "PUT /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}": "webex-cloud-calling-put-telephony-config-locations-locationid-aireceptionists-aireceptionistid",
       "PUT /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/callRecordings": "webex-cloud-calling-put-telephony-config-locations-locationid-aireceptionists-aireceptionistid-callrecordings",
       "PUT /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/intents/{intentId}": "webex-cloud-calling-put-telephony-config-locations-locationid-aireceptionists-aireceptionistid-intents-intentid",
+      "PUT /telephony/config/locations/{locationId}/aiReceptionists/{aiReceptionistId}/limits": "webex-cloud-calling-put-telephony-config-locations-locationid-aireceptionists-aireceptionistid-limits",
       "PUT /telephony/config/locations/{locationId}/announcements/{announcementId}": "webex-cloud-calling-put-telephony-config-locations-locationid-announcements-announcementid",
       "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}": "webex-cloud-calling-put-telephony-config-locations-locationid-autoattendants-autoattendantid",
       "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding": "webex-cloud-calling-put-telephony-config-locations-locationid-autoattendants-autoattendantid-callforwarding",
@@ -1455,13 +1462,13 @@
       "PUT /workspaces/{workspaceId}/features/outgoingPermission/accessCodes": "webex-cloud-calling-put-workspaces-workspaceid-features-outgoingpermission-accesscodes",
       "PUT /workspaces/{workspaceId}/features/outgoingPermission/autoTransferNumbers": "webex-cloud-calling-put-workspaces-workspaceid-features-outgoingpermission-autotransfernumbers"
     },
-    "sha": "d8f2355fd6ab19bf88d8c008331e60e2a8dcea28"
+    "sha": "8222980bbcf28d7cb7f6725a56439b3f49c5a359"
   },
   "webex-contact-center.json": {
-    "actualizado": "2026-11-30T15:10:47.012686+00:00",
+    "actualizado": "2026-12-14T20:40:59.902424+00:00",
     "api": "Webex Contact Center",
     "api_version": "1.0.0",
-    "content_sha": "4259d8467f657d24315bbee91e999cc43139a81f4862fb51d3dc1d21fcb772c9",
+    "content_sha": "79ab4a241586ce744fe86974041f1c9714d901f9150d5bf1d4cba855266e6bbe",
     "deprecadas": {
       "DELETE /organization/{orgid}/address-book/{id}": true,
       "DELETE /organization/{orgid}/agent-personal-greeting/{id}": true,
@@ -2010,7 +2017,7 @@
       "PUT /v2/agents/logout": "webex-contact-center-put-v2-agents-logout",
       "PUT /v2/agents/session/state": "webex-contact-center-put-v2-agents-session-state"
     },
-    "sha": "b43175a5024d5978bfe2983f206b4af34129008b"
+    "sha": "1fc6f0161467e844fe04a7e10b2a8ac651f4c083"
   },
   "webex-device.json": {
     "actualizado": "2026-11-16T12:36:51.391868+00:00",
@@ -2316,10 +2323,10 @@
     "sha": "258d733992433d480ec5b1d6a4473ff6c6b77f0c"
   },
   "webex-messaging.json": {
-    "actualizado": "2026-12-07T15:00:09.503756+00:00",
+    "actualizado": "2026-12-14T20:41:00.224914+00:00",
     "api": "Webex Messaging",
     "api_version": "1.0.0",
-    "content_sha": "e74940a73c469957f889c336df4be333f5983bf982461d5b97ad1c41b7996de8",
+    "content_sha": "b0204f6e64e618ff1135b4eef867a8e49a372ace0697b82d24e700dae99ab2da",
     "deprecadas": {
       "GET /rooms/{roomId}/meetingInfo": true
     },
@@ -2388,7 +2395,7 @@
       "PUT /teams/{teamId}": "webex-messaging-put-teams-teamid",
       "PUT /webhooks/{webhookId}": "webex-messaging-put-webhooks-webhookid"
     },
-    "sha": "37ae12b0193342779604faec36309806488edee7"
+    "sha": "ce40fbdebf304bd903912b36c98784705b1a878e"
   },
   "webex-ucm.json": {
     "actualizado": "2026-11-16T12:36:51.790595+00:00",

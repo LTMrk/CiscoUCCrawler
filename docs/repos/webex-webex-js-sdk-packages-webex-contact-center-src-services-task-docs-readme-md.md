@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/co
 repo: webex/webex-js-sdk
 ruta: packages/@webex/contact-center/src/services/task/docs/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:23.020717+00:00
+retrieved_at: 2026-12-14T20:41:03.549737+00:00
 ---
 
 # webex-js-sdk — packages/@webex/contact-center/src/services/task/docs/README.md
@@ -509,6 +509,19 @@ TaskManager maintains a map of active tasks, `taskCollection: Record<TaskId, ITa
 `interactionId`; `getTask(taskId)` reads one entry and `getAllTasks()` returns a shallow copy. One Task
 object can be reachable under an old and a new key while it is re-keyed; `updateTaskData` removes every
 alias other than the new `interactionId`, and removal deletes all aliases.
+
+On a region switch, TaskManager retires the old tasks, stops their actors and timers, and releases
+WebRTC microphone tracks, while retaining the Calling call reference and its listeners for the normal
+call lifecycle. The replacement socket uses the same TaskManager listeners to hydrate
+fresh tasks. Applications pause task controls during recovery and read the current tasks when the
+station is ready. ContactCenter clears pending AI summaries when it pauses the old RTD subscription.
+If microphone permission is granted after the old Task is retired, WebRTC releases the granted
+tracks and rejects the pending `accept()` with `STALE_TASK` before answering a call.
+
+The incoming Calling hook follows SDK registration: ContactCenter calls `registerIncomingCallEvent()`
+after accepting the profile and removes it when registration fails, is replaced, or ends. TaskManager
+construction installs its primary-message pipeline once; regional Task retirement reuses those
+listeners and does not register another incoming Calling hook.
 
 TaskManager uses a staged pipeline in `registerTaskListeners()`. For each primary WebSocket `message`:
 parse the JSON and drop keepalives (`parseWebSocketMessage`, which also runs `normalizeTaskData`); build

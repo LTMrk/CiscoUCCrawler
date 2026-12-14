@@ -10,7 +10,7 @@ tags: Attachment Actions
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.484500+00:00
+retrieved_at: 2026-12-14T20:41:00.194096+00:00
 ---
 
 # POST /attachment/actions

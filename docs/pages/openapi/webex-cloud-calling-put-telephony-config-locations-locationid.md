@@ -10,7 +10,7 @@ tags: Location Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.779587+00:00
+retrieved_at: 2026-12-14T20:40:59.005809+00:00
 ---
 
 # PUT /telephony/config/locations/{locationId}

@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.581657+00:00
+retrieved_at: 2026-12-14T20:40:58.637487+00:00
 ---
 
 # GET /telephony/config/aiReceptionists/templates
@@ -29,7 +29,7 @@ AI Receptionist is a Webex Calling feature that uses AI to greet callers and int
 
 Returns all templates in a single response.
 
-This API requires a full or read-only administrator auth token with a scope of `spark-admin:telephony_config_read`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `orgId` [query] (string): Optional target organization identifier. Defaults to token's organization if not provided.

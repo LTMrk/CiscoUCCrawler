@@ -10,7 +10,7 @@ tags: Journey - Trigger Actions API
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.996551+00:00
+retrieved_at: 2026-12-14T20:40:59.885305+00:00
 ---
 
 # GET /admin/v1/api/journey-actions/workspace-id/{workspaceId}

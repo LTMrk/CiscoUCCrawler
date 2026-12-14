@@ -10,7 +10,7 @@ tags: Features: Operating Modes
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.769157+00:00
+retrieved_at: 2026-12-14T20:40:58.991035+00:00
 ---
 
 # DELETE /telephony/config/operatingModes/{modeId}

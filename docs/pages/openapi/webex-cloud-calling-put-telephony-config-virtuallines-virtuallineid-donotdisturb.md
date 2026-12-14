@@ -10,7 +10,7 @@ tags: Virtual Line Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.886815+00:00
+retrieved_at: 2026-12-14T20:40:59.153665+00:00
 ---
 
 # PUT /telephony/config/virtualLines/{virtualLineId}/doNotDisturb

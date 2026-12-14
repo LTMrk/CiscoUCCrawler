@@ -10,7 +10,7 @@ tags: AI Receptionist for Webex Calling, AI Receptionist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.581416+00:00
+retrieved_at: 2026-12-14T20:40:58.637146+00:00
 ---
 
 # POST /telephony/config/aiReceptionists/actions/validateCountry/invoke
@@ -27,7 +27,7 @@ Validates if country passed in the request supports AI Receptionist.
 
 AI Receptionist is a Webex Calling feature that uses AI to greet callers and intelligently route calls.
 
-This API requires a full administrator auth token with a scope of `spark-admin:telephony_config_write`.
+**Authentication:** Integration and service app tokens are not supported.
 
 ## Parámetros
 - `orgId` [query] (string): Optional; target organization ID, otherwise defaults to token's org.

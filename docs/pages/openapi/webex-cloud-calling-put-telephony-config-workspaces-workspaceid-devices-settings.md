@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.695166+00:00
+retrieved_at: 2026-12-14T20:40:58.863771+00:00
 ---
 
 # PUT /telephony/config/workspaces/{workspaceId}/devices/settings

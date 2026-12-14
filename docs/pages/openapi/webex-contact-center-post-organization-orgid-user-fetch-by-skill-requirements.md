@@ -10,7 +10,7 @@ tags: Users
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.947238+00:00
+retrieved_at: 2026-12-14T20:40:59.808221+00:00
 ---
 
 # POST /organization/{orgid}/user/fetch-by-skill-requirements

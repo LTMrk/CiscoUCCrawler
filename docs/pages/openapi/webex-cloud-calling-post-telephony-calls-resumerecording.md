@@ -10,7 +10,7 @@ tags: Call Controls, External Voicemail
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.592570+00:00
+retrieved_at: 2026-12-14T20:40:58.660739+00:00
 ---
 
 # POST /telephony/calls/resumeRecording

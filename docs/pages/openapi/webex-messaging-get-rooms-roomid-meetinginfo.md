@@ -10,7 +10,7 @@ tags: Rooms
 deprecated: true
 scopes: spark:all, spark:rooms_read
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.498725+00:00
+retrieved_at: 2026-12-14T20:41:00.218413+00:00
 ---
 
 # GET /rooms/{roomId}/meetingInfo

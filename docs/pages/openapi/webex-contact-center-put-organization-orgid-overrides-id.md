@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: PUT
 path: /organization/{orgid}/overrides/{id}
-operation_id: updateConfig_6
+operation_id: updateConfigOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.803940+00:00
+retrieved_at: 2026-12-14T20:40:59.689512+00:00
 ---
 
 # PUT /organization/{orgid}/overrides/{id}
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `updateConfig_6`
+**operationId:** `updateConfigOverrides`
 
 ## Resumen
 Update specific Overrides resource by ID
@@ -41,6 +41,7 @@ Update an existing Overrides resource by ID in a given organization.
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -49,11 +50,12 @@ Update an existing Overrides resource by ID in a given organization.
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `latestOverride` (object):
+- `latestOverride` (object): Latest Override.
   - `name` (string) (**requerido**):  Long. max: 80.
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -62,7 +64,7 @@ Update an existing Overrides resource by ID in a given organization.
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `overridesCount` (integer/int64):
+- `overridesCount` (integer/int64): Overrides Count.
 - `createdTime` (integer/int64): This is the created time of the entity.
 - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
 
@@ -87,6 +89,7 @@ curl -X PUT '/organization/<orgid>/overrides/<id>' \
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -95,11 +98,12 @@ curl -X PUT '/organization/<orgid>/overrides/<id>' \
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `latestOverride` (object):
+- `latestOverride` (object): Latest Override.
   - `name` (string) (**requerido**):  Long. max: 80.
   - `startDateTime` (string):
   - `endDateTime` (string):
   - `workingHours` (boolean) (**requerido**):
+  - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
   - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
   - `recurrence` (object):
     - `interval` (integer/int32) (**requerido**):
@@ -108,7 +112,7 @@ curl -X PUT '/organization/<orgid>/overrides/<id>' \
     - `specificDayOfMonth` (integer/int32):
     - `specificMonth` (string):  Valores: JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC.
     - `endDate` (string):
-- `overridesCount` (integer/int64):
+- `overridesCount` (integer/int64): Overrides Count.
 - `createdTime` (integer/int64): This is the created time of the entity.
 - `lastUpdatedTime` (integer/int64): This is the updated time of the entity.
 

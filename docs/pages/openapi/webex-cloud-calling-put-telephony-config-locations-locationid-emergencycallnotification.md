@@ -10,7 +10,7 @@ tags: Emergency Services Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.705759+00:00
+retrieved_at: 2026-12-14T20:40:58.883784+00:00
 ---
 
 # PUT /telephony/config/locations/{locationId}/emergencyCallNotification

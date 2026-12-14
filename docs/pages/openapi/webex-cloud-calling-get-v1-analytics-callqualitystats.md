@@ -10,7 +10,7 @@ tags: Calling Metrics
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.667303+00:00
+retrieved_at: 2026-12-14T20:40:58.826083+00:00
 ---
 
 # GET /v1/analytics/callQualityStats

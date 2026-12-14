@@ -10,7 +10,7 @@ tags: Skill
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.926747+00:00
+retrieved_at: 2026-12-14T20:40:59.786736+00:00
 ---
 
 # POST /organization/{orgid}/skill/bulk

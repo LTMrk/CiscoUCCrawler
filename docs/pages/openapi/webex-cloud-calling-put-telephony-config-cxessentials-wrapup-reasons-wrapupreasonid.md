@@ -10,7 +10,7 @@ tags: Features: Customer Assist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.754620+00:00
+retrieved_at: 2026-12-14T20:40:58.948769+00:00
 ---
 
 # PUT /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}

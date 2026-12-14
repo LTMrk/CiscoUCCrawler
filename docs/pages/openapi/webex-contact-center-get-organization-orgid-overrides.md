@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: GET
 path: /organization/{orgid}/overrides
-operation_id: getAllConfig_4
+operation_id: getAllConfigOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.802074+00:00
+retrieved_at: 2026-12-14T20:40:59.687371+00:00
 ---
 
 # GET /organization/{orgid}/overrides
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `getAllConfig_4`
+**operationId:** `getAllConfigOverrides`
 
 ## Resumen
 List Overrides resource(s)
@@ -49,11 +49,12 @@ curl -X GET '/organization/<orgid>/overrides' \
   - `name` (string): Enter a name for the agent profile. Long. max: 80.
   - `description` (string): (Optional) Enter a description of the profile. Long. max: 255.
   - `timezone` (string): The time zone that you provision for your overrides.
-  - `latestOverride` (object):
+  - `latestOverride` (object): Latest Override.
     - `name` (string) (**requerido**):  Long. max: 80.
     - `startDateTime` (string):
     - `endDateTime` (string):
     - `workingHours` (boolean) (**requerido**):
+    - `type` (string): Tri-state override type used when wxcc_queue_business_hours is enabled. Valores: WORKING_HOURS, NON_WORKING_HOURS, UNSELECTED.
     - `frequency` (string):  Valores: DontRepeat, Daily, Weekly, Monthly, Yearly.
     - `recurrence` (object):
       - `interval` (integer/int32) (**requerido**):
@@ -72,13 +73,14 @@ curl -X GET '/organization/<orgid>/overrides' \
   {
     "organizationId": "f53c8b54-46ca-43f6-ba05-08426a46e23d",
     "latestOverride": {
-      "name": "Fire Drill",
-      "startDateTime": "2022-05-26T14:30",
-      "endDateTime": "2022-05-26T16:30",
-      "workingHours": false
+      "name": "Day for me",
+      "startDateTime": "2022-05-26T00:00",
+      "endDateTime": "2022-05-26T23:59",
+      "workingHours": true,
+      "type": "WORKING_HOURS"
     },
     "timezone": "America/New_York",
-    "overridesCount": 2,
+    "overridesCount": 1,
     "name": "My Overrides",
     "description": "My Overrides Desc",
     "createdTime": 123456789,

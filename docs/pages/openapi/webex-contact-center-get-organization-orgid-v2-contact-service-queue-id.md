@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.842027+00:00
+retrieved_at: 2026-12-14T20:40:59.731875+00:00
 ---
 
 # GET /organization/{orgid}/v2/contact-service-queue/{id}
@@ -99,6 +99,38 @@ curl -X GET '/organization/<orgid>/v2/contact-service-queue/<id>' \
   - `assistantSkillUpdatedTime` (integer/int64) (solo lectura): Time(in epoch milliseconds) when assistant skill mapping was last updated.  If the value is missing in response, the consumer should assume a value as null.
 - `systemDefault` (boolean): Indicates whether the created resource is system created or not
 - `manuallyAssignable` (boolean): If `true`, the queue can be manually assigned.
+
+### Ejemplo — respuesta 200
+```json
+{
+  "id": "93912f11-6017-404b-bf14-5331890b1797",
+  "name": "SupportQueue",
+  "description": "Queue for support calls",
+  "queueType": "INBOUND",
+  "channelType": "TELEPHONY",
+  "routingType": "SKILLS_BASED",
+  "queueRoutingType": "TEAM_BASED",
+  "active": true,
+  "checkAgentAvailability": true,
+  "serviceLevelThreshold": 60,
+  "businessHoursId": "de305d54-75b4-431b-adb2-eb6b9e546014",
+  "businessHoursName": "Default Business Hours",
+  "maxActiveContacts": 5,
+  "maxTimeInQueue": 7200,
+  "timezone": "America/New_York",
+  "callDistributionGroups": [
+    {
+      "agentGroups": [
+        {
+          "teamId": "76cf35bc-12df-49ef-88e1-c86226d8a645"
+        }
+      ],
+      "order": 1,
+      "duration": 0
+    }
+  ]
+}
+```
 
 ## Respuestas de error
 - **401**: Unauthorized Operation

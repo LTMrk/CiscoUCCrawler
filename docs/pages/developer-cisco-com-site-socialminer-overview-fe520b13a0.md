@@ -1,7 +1,7 @@
 ---
 doc_id: developer-cisco-com-site-socialminer-overview-fe520b13a0
 source_url: https://developer.cisco.com/site/socialminer/overview/
-retrieved_at: 2026-08-24T22:14:56.719974+00:00
+retrieved_at: 2026-12-14T20:43:11.569148+00:00
 ---
 
 SocialMiner Product Name Change
@@ -28,3 +28,7 @@ Questions? We are here to help.
 Bring your questions to the Customer Collaboration Platform community! Engage, collaborate and share with your fellow experts in the developer forum.
 
 Join the discussion
+
+## Figuras
+
+![Contact Center Express 12.5(1) SU1 Sandbox (with Customer Collaboration Platform)](https://pubhub.devnetcloud.com/media/socialminer/site/images/Contact_Center_Express_12.5_SU1.png)

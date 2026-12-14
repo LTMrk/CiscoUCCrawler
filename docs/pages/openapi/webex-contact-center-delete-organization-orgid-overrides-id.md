@@ -5,19 +5,19 @@ api: Webex Contact Center
 api_version: 1.0.0
 method: DELETE
 path: /organization/{orgid}/overrides/{id}
-operation_id: deleteConfig_6
+operation_id: deleteConfigOverrides
 tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-30T15:10:46.804297+00:00
+retrieved_at: 2026-12-14T20:40:59.690137+00:00
 ---
 
 # DELETE /organization/{orgid}/overrides/{id}
 
 **API:** Webex Contact Center
 **Área:** Overrides
-**operationId:** `deleteConfig_6`
+**operationId:** `deleteConfigOverrides`
 
 ## Resumen
 Delete specific Overrides resource by ID
