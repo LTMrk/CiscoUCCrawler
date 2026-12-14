@@ -109955,6 +109955,16 @@
       "status": "failed",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-8-1-SR1/cs88_b_rns-8832-1281sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-8-1-sr1-cs88-b-rns-8832-1281sr1-epub-ad62277d81",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:08:35.135969+00:00",
+      "last_seen": "2026-12-14T21:08:35.135980+00:00",
+      "next_check": "2026-12-15T21:08:35.135983+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-8-1-SR1/cs88_b_rns-8832-1281sr1.html": {
       "content_sha": "7466a5ed45bbe9ef0a53c083526e73fbbb4dece1ae9687389fc16a77dca2a11a",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-8-1-sr1-cs88-b-rns-8832-1281sr1-html-22cf00d5fc",
@@ -109968,6 +109978,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-8-1-SR1/cs88_b_rns-8832-1281sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-8-1-sr1-cs88-b-rns-8832-1281sr1-mobi-23d99a550f",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:08:39.028059+00:00",
+      "last_seen": "2026-12-14T21:08:39.028072+00:00",
+      "next_check": "2026-12-15T21:08:39.028074+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-8-1/cs88_b_rns-8832-1281.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-8-1-cs88-b-rns-8832-1281-epub-f0f7c15559",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:08:43.126163+00:00",
+      "last_seen": "2026-12-14T21:08:43.126174+00:00",
+      "next_check": "2026-12-15T21:08:43.126177+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-8-1/cs88_b_rns-8832-1281.html": {
       "content_sha": "314b323ed1e87bb082ab65d6d5b78b85e6018023bfa6e608cacbeb6e1c69083e",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-8-1-cs88-b-rns-8832-1281-html-2a9f327552",
@@ -109979,6 +110009,16 @@
       "last_seen": "2026-09-30T19:39:58.677293+00:00",
       "next_check": "2026-10-01T19:39:58.677293+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-8-1/cs88_b_rns-8832-1281.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-8-1-cs88-b-rns-8832-1281-mobi-8b3e2c7f5a",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:08:47.542239+00:00",
+      "last_seen": "2026-12-14T21:08:47.542250+00:00",
+      "next_check": "2026-12-15T21:08:47.542253+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/14-0-1SR2/cs88_b_cisco-ip-phone-8832-release.html": {
@@ -110203,6 +110243,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/3905/IP05_BK_A694F299_00_accessibility-features-3905.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-3905-ip05-bk-a694f299-00-accessibility-features-694a243416",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:08:51.648216+00:00",
+      "last_seen": "2026-12-14T21:08:51.648227+00:00",
+      "next_check": "2026-12-15T21:08:51.648230+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/3905/IP05_BK_A694F299_00_accessibility-features-3905.html": {
       "content_sha": "fc50deba7292b16ebb146e701e806075f9e8db99401771555fbf8bd48bf8e131",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-3905-ip05-bk-a694f299-00-accessibility-features-0b30867ede",
@@ -110214,6 +110264,16 @@
       "last_seen": "2026-09-30T19:40:27.732910+00:00",
       "next_check": "2026-10-01T19:40:27.732910+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/3905/IP05_BK_A694F299_00_accessibility-features-3905.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-3905-ip05-bk-a694f299-00-accessibility-features-cb0ec04f46",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:08:55.973738+00:00",
+      "last_seen": "2026-12-14T21:08:55.973750+00:00",
+      "next_check": "2026-12-15T21:08:55.973753+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/6800_series/p680_b_accessibility-features-6800.html": {
@@ -110229,6 +110289,16 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/6901-6911/P691_BK_A900284C_00_accessibility-features-6901-6911.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-6901-6911-p691-bk-a900284c-00-accessibility-fea-8db011bf41",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:09:00.133647+00:00",
+      "last_seen": "2026-12-14T21:09:00.133663+00:00",
+      "next_check": "2026-12-15T21:09:00.133669+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/6901-6911/P691_BK_A900284C_00_accessibility-features-6901-6911.html": {
       "content_sha": "3b96382ea9d42d64147308415e238af911ef30163c13e4f86570409d67d85cd2",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-6901-6911-p691-bk-a900284c-00-accessibility-fea-11627805b6",
@@ -110242,6 +110312,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/6901-6911/P691_BK_A900284C_00_accessibility-features-6901-6911.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-6901-6911-p691-bk-a900284c-00-accessibility-fea-81f40567db",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:09:04.420819+00:00",
+      "last_seen": "2026-12-14T21:09:04.420837+00:00",
+      "next_check": "2026-12-15T21:09:04.420843+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/6921-6941-6945-6961/P690_BK_A96E3D37_00_accessibility-features-6921_41_45_61.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-6921-6941-6945-6961-p690-bk-a96e3d37-00-accessi-78dbf10f7d",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:09:08.599178+00:00",
+      "last_seen": "2026-12-14T21:09:08.599189+00:00",
+      "next_check": "2026-12-15T21:09:08.599192+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/6921-6941-6945-6961/P690_BK_A96E3D37_00_accessibility-features-6921_41_45_61.html": {
       "content_sha": "0d4e27b892fda27a4734dbd487212a9e2999bd04df4dc2d2f99548ddeac63771",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-6921-6941-6945-6961-p690-bk-a96e3d37-00-accessi-ed9cb7620a",
@@ -110253,6 +110343,16 @@
       "last_seen": "2026-09-30T19:40:36.348642+00:00",
       "next_check": "2026-10-01T19:40:36.348642+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/6921-6941-6945-6961/P690_BK_A96E3D37_00_accessibility-features-6921_41_45_61.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-accessibilityfeatures-6921-6941-6945-6961-p690-bk-a96e3d37-00-accessi-0d1c86181e",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:09:12.717549+00:00",
+      "last_seen": "2026-12-14T21:09:12.717561+00:00",
+      "next_check": "2026-12-15T21:09:12.717563+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/AccessibilityFeatures/7800-series/PA2D_BK_A16369B6_00_accessibility-features-7800-series.html": {
@@ -189546,5 +189646,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-14T21:06:45.976403+00:00"
+  "updated_at": "2026-12-14T21:09:12.787228+00:00"
 }
