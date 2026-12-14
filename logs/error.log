@@ -1,13 +1,3 @@
-[2026-09-20T08:34:46.971811] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/admin/12_5_1/systemConfig/cucm_b_system-configuration-guide-1251/cucm_b_system-configuration-guide-1251_chapter_0110101.html
-[2026-09-20T08:34:50.627255] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/compat/matrix/CMDP_BK_CCBDA741_00_cucm-device-package-compatibility-matrix.html
-[2026-09-20T08:34:54.687023] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/compat/Devpacks_admin/CMDP_BK_CD82F19C_00_cisco-unified-communications-manager-device.html
-[2026-09-20T08:35:03.096533] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/upgrade/15/cucm_b_upgrade-and-migration-guide_15.html
-[2026-09-20T08:35:07.359507] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/install/15/cucm_b_install-guide-cucm-imp-15.html
-[2026-09-20T08:35:11.743086] Markdown insuficiente tras sanitizar (197 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/virtual/chcs_b_cisco-collaboration-on-virtual-servers.html
-[2026-09-20T08:35:11.743443] Omitida: excluida por robots.txt | https://community.cisco.com/t5/collaboration-knowledge-base/cisco-unified-communications-manager-call-recording-and-silent/ta-p/3140565
-[2026-09-20T08:35:23.521657] HTTP 400 o DOM vacío. | https://cisco-apps.cisco.com/cisco/psn/commerce
-[2026-09-20T08:35:23.770541] Omitida: excluida por robots.txt | https://tools.cisco.com/bugsearch/product
-[2026-09-20T08:35:26.598656] Markdown insuficiente tras sanitizar (0 chars). | https://cway.cisco.com/mynotifications
 [2026-09-20T08:35:26.598762] Omitida: excluida por robots.txt | https://tools.cisco.com/SWIFT/LicensingUI/Home
 [2026-09-20T08:35:38.529709] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/15/design/guide/b_15cucdg.html
 [2026-09-20T08:35:42.507381] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/connection/15/design/b_15cucdesg.html
@@ -19998,3 +19988,13 @@
 [2026-12-14T21:03:26.540985] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-0-1-SR3/cs88_b_conference-8832-rn-for-12_0_1_sr3.mobi
 [2026-12-14T21:03:30.913452] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-1-1/cs88_b_conference-8832-rn-for-12_1_1.epub
 [2026-12-14T21:03:35.032097] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-1-1/cs88_b_conference-8832-rn-for-12_1_1.mobi
+[2026-12-14T21:06:07.308103] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-5-1SR2/releasenotes/cs88_b_conference-8832-rn-1251sr2.epub
+[2026-12-14T21:06:11.345414] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-5-1SR2/releasenotes/cs88_b_conference-8832-rn-1251sr2.mobi
+[2026-12-14T21:06:15.444127] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-5-1SR3/releasenotes/cs88_b_8832-release-notes-1251sr3.epub
+[2026-12-14T21:06:19.820691] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-5-1SR3/releasenotes/cs88_b_8832-release-notes-1251sr3.mobi
+[2026-12-14T21:06:24.042509] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-6-1/releasenotes/cs88_b_8832-release-notes-1261.epub
+[2026-12-14T21:06:28.751313] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-6-1/releasenotes/cs88_b_8832-release-notes-1261.mobi
+[2026-12-14T21:06:32.872890] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-7-1/releasenotes/cs88_b_rns-8832-1271.epub
+[2026-12-14T21:06:37.159797] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-7-1/releasenotes/cs88_b_rns-8832-1271.mobi
+[2026-12-14T21:06:41.648757] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-7-1SR1/cs88_b_rns-8832-1271sr1.epub
+[2026-12-14T21:06:45.891934] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-7-1SR1/cs88_b_rns-8832-1271sr1.mobi
