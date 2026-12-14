@@ -109388,15 +109388,35 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/adminguide/cs88_b_conference-8832-admin-guide-cucm.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-english-adminguide-cs88-b-conference-8832-admin-guide-cucm-epub-aad8ece855",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:01.170076+00:00",
+      "last_seen": "2026-12-14T21:03:01.170089+00:00",
+      "next_check": "2026-12-15T21:03:01.170091+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/adminguide/cs88_b_conference-8832-admin-guide-cucm.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-english-adminguide-cs88-b-conference-8832-admin-guide-cucm-html-285b30eaf6",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:46.405290+00:00",
-      "last_seen": "2026-09-27T10:57:46.405290+00:00",
-      "next_check": "2026-09-29T10:57:46.405290+00:00",
+      "last_seen": "2026-12-14T21:03:00.439995+00:00",
+      "next_check": "2026-12-18T21:03:00.439995+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/adminguide/cs88_b_conference-8832-admin-guide-cucm.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-english-adminguide-cs88-b-conference-8832-admin-guide-cucm-mobi-269a883c06",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:05.419634+00:00",
+      "last_seen": "2026-12-14T21:03:05.419648+00:00",
+      "next_check": "2026-12-15T21:03:05.419651+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/adminguide/cs88_b_conference-8832-admin-guide-cucm/cs88_b_conference-8832-admin-guide-cucm_chapter_00.html": {
       "content_sha": "639eadd2b4d929a49c3c71eabaee8b94e949e8fb1e9641d15c610e727a51d2db",
@@ -109580,6 +109600,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/userguide/cs88_b_conference-8832-user-guide.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-english-userguide-cs88-b-conference-8832-user-guide-epub-96343e58ac",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:15.296852+00:00",
+      "last_seen": "2026-12-14T21:03:15.296866+00:00",
+      "next_check": "2026-12-15T21:03:15.296869+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/userguide/cs88_b_conference-8832-user-guide.html": {
       "content_sha": "d6b4ce7c350ff232089582fa98ad70a6d32ad8641b3747a234969042d6128e89",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-english-userguide-cs88-b-conference-8832-user-guide-html-13bc17148e",
@@ -109588,10 +109618,20 @@
       "first_seen": "2026-08-17T01:13:15.379137+00:00",
       "last_changed": "2026-08-17T01:13:15.379137+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:06:43.502842+00:00",
-      "next_check": "2026-09-30T19:06:43.502842+00:00",
+      "last_seen": "2026-12-14T21:03:12.660140+00:00",
+      "next_check": "2027-01-13T21:03:12.660140+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 5
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/userguide/cs88_b_conference-8832-user-guide.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-english-userguide-cs88-b-conference-8832-user-guide-mobi-19ba82e0d2",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:18.018394+00:00",
+      "last_seen": "2026-12-14T21:03:18.018404+00:00",
+      "next_check": "2026-12-15T21:03:18.018406+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/english/userguide/cs88_b_conference-8832-user-guide/cs88_b_conference-8832-user-guide_chapter_00.html": {
       "content_sha": "d91e2371e18633f9c5be7973d706519583f27f4485b063b30172c3172619a7d9",
@@ -109684,6 +109724,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-0-1-SR3/cs88_b_conference-8832-rn-for-12_0_1_sr3.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-0-1-sr3-cs88-b-conference-8832-rn-for-12-0-1-sr3-epu-a408aaa96f",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:22.341149+00:00",
+      "last_seen": "2026-12-14T21:03:22.341164+00:00",
+      "next_check": "2026-12-15T21:03:22.341167+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-0-1-SR3/cs88_b_conference-8832-rn-for-12_0_1_sr3.html": {
       "content_sha": "47c923f4647efcee76d7fb9be99fb1d670bf43a5ce20db0ce4a30486069a138d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-0-1-sr3-cs88-b-conference-8832-rn-for-12-0-1-sr3-htm-9b497aea11",
@@ -109697,6 +109747,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-0-1-SR3/cs88_b_conference-8832-rn-for-12_0_1_sr3.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-0-1-sr3-cs88-b-conference-8832-rn-for-12-0-1-sr3-mob-890937e90d",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:26.540936+00:00",
+      "last_seen": "2026-12-14T21:03:26.540948+00:00",
+      "next_check": "2026-12-15T21:03:26.540951+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-1-1/cs88_b_conference-8832-rn-for-12_1_1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-1-1-cs88-b-conference-8832-rn-for-12-1-1-epub-e52c433f5b",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:30.913403+00:00",
+      "last_seen": "2026-12-14T21:03:30.913414+00:00",
+      "next_check": "2026-12-15T21:03:30.913417+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-1-1/cs88_b_conference-8832-rn-for-12_1_1.html": {
       "content_sha": "dfa884f7d884de5383cab7820dcf25f78f6e9c5a26e0964a2796528b120fe81c",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-1-1-cs88-b-conference-8832-rn-for-12-1-1-html-81cf94365c",
@@ -109708,6 +109778,16 @@
       "last_seen": "2026-09-30T19:39:29.187679+00:00",
       "next_check": "2026-10-01T19:39:29.187679+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-1-1/cs88_b_conference-8832-rn-for-12_1_1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8832-firmware-12-1-1-cs88-b-conference-8832-rn-for-12-1-1-mobi-da9d010760",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:03:35.032035+00:00",
+      "last_seen": "2026-12-14T21:03:35.032049+00:00",
+      "next_check": "2026-12-15T21:03:35.032052+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8832/firmware/12-5-1SR2/releasenotes/cs88_b_conference-8832-rn-1251sr2.html": {
@@ -189366,5 +189446,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-14T21:00:21.478830+00:00"
+  "updated_at": "2026-12-14T21:03:35.085323+00:00"
 }
