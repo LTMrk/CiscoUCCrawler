@@ -8791,6 +8791,16 @@
       "status": "discovery",
       "unchanged_runs": 1
     },
+    "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-8800-series/products-maintenance-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-8800-series-products-maintenance-guides-list-html-a67e3c1310",
+      "fail_count": 0,
+      "first_seen": "2026-12-14T20:47:48.543549+00:00",
+      "last_seen": "2026-12-14T20:47:48.543549+00:00",
+      "next_check": "2026-12-16T20:47:48.543549+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-8800-series/products-programming-reference-guides-list.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-8800-series-products-programming-reference-guides-4dfcb045e6",
@@ -107711,6 +107721,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-2-SR2/w88x_b_cisco-8821-rns-110002sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-2-sr2-w88x-b-cisco-8821-rns-110002sr2-mobi-f5c57345e8",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:47:41.852614+00:00",
+      "last_seen": "2026-12-14T20:47:41.852625+00:00",
+      "next_check": "2026-12-15T20:47:41.852628+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-2/w882_b_cisco-8821-rns-110002.html": {
       "content_sha": "5eaa8f1a4b6d46daa66ee057998d202ac8e70a9c094dfe51386bd1437a795cba",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-2-w882-b-cisco-8821-rns-110002-html-b151c3924f",
@@ -107737,6 +107757,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR2/w881_b_cisco-8821-rns-110003sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr2-w881-b-cisco-8821-rns-110003sr2-epub-af27aa8097",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:47:49.969991+00:00",
+      "last_seen": "2026-12-14T20:47:49.970002+00:00",
+      "next_check": "2026-12-15T20:47:49.970004+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR2/w881_b_cisco-8821-rns-110003sr2.html": {
       "content_sha": "f5b6a9327f6abbb8f3e4deb51734502edefe738572eac0cbfb79fe83b09e9ffd",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr2-w881-b-cisco-8821-rns-110003sr2-html-2f1f3bbdae",
@@ -107748,6 +107778,16 @@
       "last_seen": "2026-09-30T19:30:44.087341+00:00",
       "next_check": "2026-10-01T19:30:44.087341+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR2/w881_b_cisco-8821-rns-110003sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr2-w881-b-cisco-8821-rns-110003sr2-mobi-64319f79c2",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:47:54.300772+00:00",
+      "last_seen": "2026-12-14T20:47:54.300784+00:00",
+      "next_check": "2026-12-15T20:47:54.300786+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR3/w881_b_cisco-8821-rns-110003sr3.html": {
@@ -107763,6 +107803,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR4/w881_b_cisco-8821-rns-110003sr4.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr4-w881-b-cisco-8821-rns-110003sr4-epub-808948ba9d",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:47:58.156572+00:00",
+      "last_seen": "2026-12-14T20:47:58.156587+00:00",
+      "next_check": "2026-12-15T20:47:58.156590+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR4/w881_b_cisco-8821-rns-110003sr4.html": {
       "content_sha": "fdbf48e567eec78679fe1b0cd6103258c92ba79572b343e0d7a43e2571f3387d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr4-w881-b-cisco-8821-rns-110003sr4-html-d49bd2069a",
@@ -107774,6 +107824,26 @@
       "last_seen": "2026-09-30T19:30:52.359925+00:00",
       "next_check": "2026-10-01T19:30:52.359925+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR4/w881_b_cisco-8821-rns-110003sr4.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr4-w881-b-cisco-8821-rns-110003sr4-mobi-3e1e8e35c3",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:48:02.121994+00:00",
+      "last_seen": "2026-12-14T20:48:02.122008+00:00",
+      "next_check": "2026-12-15T20:48:02.122010+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR5/w881_b_cisco-8821-rns-110003sr5.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr5-w881-b-cisco-8821-rns-110003sr5-epub-944226dc1b",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:48:06.244237+00:00",
+      "last_seen": "2026-12-14T20:48:06.244247+00:00",
+      "next_check": "2026-12-15T20:48:06.244250+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR5/w881_b_cisco-8821-rns-110003sr5.html": {
@@ -107789,6 +107859,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR5/w881_b_cisco-8821-rns-110003sr5.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr5-w881-b-cisco-8821-rns-110003sr5-mobi-e6f70d41fb",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:48:10.291868+00:00",
+      "last_seen": "2026-12-14T20:48:10.291881+00:00",
+      "next_check": "2026-12-15T20:48:10.291884+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR6/w881_b_cisco-8821-rns-110003sr6.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr6-w881-b-cisco-8821-rns-110003sr6-epub-0ea574f28c",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:48:14.670956+00:00",
+      "last_seen": "2026-12-14T20:48:14.670970+00:00",
+      "next_check": "2026-12-15T20:48:14.670973+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR6/w881_b_cisco-8821-rns-110003sr6.html": {
       "content_sha": "944350670b8e20514b62380d24b44deea3d334af72e93c06f2acfbdb129e9039",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr6-w881-b-cisco-8821-rns-110003sr6-html-de9e2e3b92",
@@ -107800,6 +107890,16 @@
       "last_seen": "2026-09-30T19:31:00.660971+00:00",
       "next_check": "2026-10-01T19:31:00.660971+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3-SR6/w881_b_cisco-8821-rns-110003sr6.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-8821-firmware-11-0-3-sr6-w881-b-cisco-8821-rns-110003sr6-mobi-bec58468ec",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T20:48:18.873970+00:00",
+      "last_seen": "2026-12-14T20:48:18.873987+00:00",
+      "next_check": "2026-12-15T20:48:18.873990+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/8821/firmware/11-0-3/w881_b_cisco-8821-rns-110003.html": {
@@ -188802,5 +188902,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-14T20:46:03.327063+00:00"
+  "updated_at": "2026-12-14T20:48:18.940207+00:00"
 }
