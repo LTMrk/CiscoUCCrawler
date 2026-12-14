@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-english-userguide-p680-b-6800-user-guide-mpp-p680-b-6800-use-aeab858b62
 source_url: https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/english/userguide/p680_b_6800-user-guide-mpp/p680_b_6800-user-guide-mpp_chapter_00.html
-retrieved_at: 2026-09-08T14:30:06.955379+00:00
+retrieved_at: 2026-12-14T21:13:31.728812+00:00
 ---
 
 Cisco IP Phone 6800 Series Multiplatform Phones User Guide
@@ -3543,3 +3543,33 @@ Your formal Warranty Statement, including the warranties and license agreements 
 |---|---|
 | Step 2 | Find the information from the MIC Cert Refresh Status section. MIC Cert Provisioning Status : This field includes the date and time of the performed certificate renewal, the HTTP request URL, and result messages. MIC Cert Info : This field shows the overall status of the certificate renewal procedure. Typically, it shows whether the MIC certificate
                                                       of your phone is renewed successfully. For more information, contact your administrator. |
+
+## Figuras
+
+![Figure 1. Cisco IP Phone 6800 Series Multiplatform Phones](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394279.tif/_jcr_content/renditions/394279.jpg)
+
+![Figure 2. Cisco IP Phone 6821 Multiplatform Phones](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393811.eps/_jcr_content/renditions/393811.jpg)
+
+![Figure 3. Cisco IP Phone 6841, 6851, and 6861 Multiplatform Phones Buttons and Features](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393655.eps/_jcr_content/renditions/393655.jpg)
+
+![Figure 4. Cisco IP Phone 6871 Multiplatform Phones Buttons and Features](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394211.eps/_jcr_content/renditions/394211.jpg)
+
+![Figure 5. Cisco IP Phone 6841 and 6851 Screen](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393767.eps/_jcr_content/renditions/393767.jpg)
+
+![Figure 6. Cisco IP Phone 6821 Multiplatform Phones Hearing-Impaired Accessibility Features](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393918.eps/_jcr_content/renditions/393918.jpg)
+
+![Figure 7. Hearing-Impaired Accessibility Features— Cisco IP Phone 6841 Multiplatform Phones Shown](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393656.eps/_jcr_content/renditions/393656.jpg)
+
+![Figure 8. Cisco IP Phone 6871 Multiplatform Phones Hearing-Impaired Accessibility Features](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394208.eps/_jcr_content/renditions/394208.jpg)
+
+![Figure 9. Cisco IP Phone 6821 Multiplatform Phones](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393814.eps/_jcr_content/renditions/393814.jpg)
+
+![Figure 10. Vision-Impaired and Blind Accessibility Features— Cisco IP Phone 6841 Multiplatform Phones Shown](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393657.eps/_jcr_content/renditions/393657.jpg)
+
+![Figure 11. Cisco IP Phone 6871 Multiplatform Phones Vision-Impaired and Blind Accessibility Features](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394209.eps/_jcr_content/renditions/394209.jpg)
+
+![Figure 12. Cisco IP Phone 6821 Multiplatform Phones Mobility-Impaired Accessibility Features](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393815.eps/_jcr_content/renditions/393815.jpg)
+
+![Figure 13. Mobility-Impaired Accessibility Features— Cisco IP Phone 6841 Multiplatform Phones Shown](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/393001-394000/393658.eps/_jcr_content/renditions/393658.jpg)
+
+![Figure 14. Cisco IP Phone 6871 Multiplatform Phones Mobility-Impaired Accessibility Features](https://www.cisco.com/c/dam/en/us/td/i/300001-400000/390001-400000/394001-395000/394210.eps/_jcr_content/renditions/394210.jpg)
