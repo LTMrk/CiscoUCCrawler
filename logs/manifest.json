@@ -8255,6 +8255,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/collaboration-endpoints/ip-phone-6800-series-multiplatform-firmware/products-programming-reference-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-ip-phone-6800-series-multiplatform-firmware-products-programming-r-c397c4ee33",
+      "fail_count": 0,
+      "first_seen": "2026-12-14T21:11:32.960858+00:00",
+      "last_seen": "2026-12-14T21:11:32.960858+00:00",
+      "next_check": "2026-12-16T21:11:32.960858+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/ip-phone-6800-series-multiplatform-firmware/products-release-notes-list.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-ip-phone-6800-series-multiplatform-firmware-products-release-notes-9cf9bd9be2",
@@ -10346,15 +10356,15 @@
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/headset-500-series/215344-configure-cisco-headset-5xx-series.html": {
-      "content_sha": "c08bc92b8e878ec7bae2f83f5a7e95f0ddbfcecf044621fef1df3e20152875a8",
+      "content_sha": "127b84df6d8d4c587ac024de018757fabfac1aa19de127c2f0e3ddfbb46eb1e1",
       "doc_id": "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-headset-500-series-215344-configure-cisco-headset-5xx-series--fa64b7dd08",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-21T09:51:12.704129+00:00",
-      "last_changed": "2026-09-28T04:50:46.487445+00:00",
+      "last_changed": "2026-12-14T21:11:08.399328+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-28T04:50:46.487445+00:00",
-      "next_check": "2026-09-29T04:50:46.487445+00:00",
+      "last_seen": "2026-12-14T21:11:08.399328+00:00",
+      "next_check": "2026-12-15T21:11:08.399328+00:00",
       "status": "active",
       "unchanged_runs": 0
     },
@@ -110456,6 +110466,36 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/Compatibility_Guide/n500_b_headset-compatibility.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-headsets-compatibility-guide-n500-b-headset-compatibility-epub-4e918ab03b",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:10:56.347914+00:00",
+      "last_seen": "2026-12-14T21:10:56.347924+00:00",
+      "next_check": "2026-12-15T21:10:56.347928+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/Compatibility_Guide/n500_b_headset-compatibility.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-headsets-compatibility-guide-n500-b-headset-compatibility-html-f8fa3257e5",
+      "fail_count": 0,
+      "first_seen": "2026-12-14T21:10:56.170872+00:00",
+      "last_seen": "2026-12-14T21:10:56.170872+00:00",
+      "next_check": "2026-12-16T21:10:56.170872+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/Compatibility_Guide/n500_b_headset-compatibility.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-headsets-compatibility-guide-n500-b-headset-compatibility-mobi-7b9c987df2",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:11:00.497613+00:00",
+      "last_seen": "2026-12-14T21:11:00.497627+00:00",
+      "next_check": "2026-12-15T21:11:00.497632+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/Compatibility_Guide/n500_b_headset-compatibility/n500-m-cisco-ip-phone-7800-series-with-multiplatform-firmware.html": {
       "content_sha": "457d54b2e6339db834f89563c064a5eeb90b67e9be92be216923aca037b7797c",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-headsets-compatibility-guide-n500-b-headset-compatibility-n500-m-cisc-5e02b6932e",
@@ -110715,6 +110755,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/English/compatibility_matrix/n500_b_headset-serviceability-matrix.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-headsets-english-compatibility-matrix-n500-b-headset-serviceability-m-20c1f2b18f",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:11:09.292162+00:00",
+      "last_seen": "2026-12-14T21:11:09.292177+00:00",
+      "next_check": "2026-12-15T21:11:09.292182+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/English/compatibility_matrix/n500_b_headset-serviceability-matrix.html": {
       "content_sha": "d2811442a12cde44a1ef7e2202fd3b6bbf1848193b226f7c0f40f21472f42bd4",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-headsets-english-compatibility-matrix-n500-b-headset-serviceability-m-fd9e02f73c",
@@ -110726,6 +110776,16 @@
       "last_seen": "2026-09-30T19:42:01.547072+00:00",
       "next_check": "2026-10-01T19:42:01.547072+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/English/compatibility_matrix/n500_b_headset-serviceability-matrix.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-headsets-english-compatibility-matrix-n500-b-headset-serviceability-m-6f82fdf52a",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:11:13.503410+00:00",
+      "last_seen": "2026-12-14T21:11:13.503424+00:00",
+      "next_check": "2026-12-15T21:11:13.503428+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/Headsets/English/userguide/h56x_b_cisco-500-series-user-guide.epub": {
@@ -110925,15 +110985,35 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/english/AG/p680_b_6800-mpp-ag_new.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-english-ag-p680-b-6800-mpp-ag-new-epub-087bc5f287",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:11:21.947405+00:00",
+      "last_seen": "2026-12-14T21:11:21.947551+00:00",
+      "next_check": "2026-12-15T21:11:21.947557+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/english/AG/p680_b_6800-mpp-ag_new.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-english-ag-p680-b-6800-mpp-ag-new-html-012df149b9",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:56:51.553399+00:00",
-      "last_seen": "2026-09-27T10:56:51.553399+00:00",
-      "next_check": "2026-09-29T10:56:51.553399+00:00",
+      "last_seen": "2026-12-14T21:11:20.855060+00:00",
+      "next_check": "2026-12-18T21:11:20.855060+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/english/AG/p680_b_6800-mpp-ag_new.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-english-ag-p680-b-6800-mpp-ag-new-mobi-80cc3fa797",
+      "fail_count": 1,
+      "first_seen": "2026-12-14T21:11:26.213291+00:00",
+      "last_seen": "2026-12-14T21:11:26.213306+00:00",
+      "next_check": "2026-12-15T21:11:26.213310+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/english/AG/p680_b_6800-mpp-ag_new/p680_b_6800-mpp-adminguide_appendix_010011.html": {
       "content_sha": "6bd7002a38e91d79a50c8d8a2688d64a639ac5460fb354b0855a0e0ea5d6c43e",
@@ -189646,5 +189726,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-14T21:09:12.787228+00:00"
+  "updated_at": "2026-12-14T21:11:33.043851+00:00"
 }

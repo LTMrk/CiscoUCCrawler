@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-collaboration-endpoints-headset-500-series-215344-configure-cisco-headset-5xx-series--fa64b7dd08
 source_url: https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/headset-500-series/215344-configure-cisco-headset-5xx-series.html
-retrieved_at: 2026-09-28T04:50:46.487528+00:00
+retrieved_at: 2026-12-14T21:11:08.399407+00:00
 ---
 
 Configure Cisco Headset 5xx Series
@@ -370,6 +370,14 @@ Visit Cisco IP Phone 8800 supported accessories for more information on the head
 
 Initial Release
 
+### Contributed by Cisco Engineers
+
+Victor Gutierrez Luna
+
+### This Document Applies to These Products
+
+- Headset 500 Series
+
 | Headset Model | Connectors | 7800/8800 Support Non-USB | 7800/8800 Support USB | 7800/8800 Phone Firmware | Jabber Version | DX70/80 |
 |---|---|---|---|---|---|---|
 | 521/522 | USB & 3.5mm | N/A | 8851, 8861, and 8865 | 12.1(1) | 12.5 | CE9.3 |
@@ -452,3 +460,7 @@ Initial Release
 ![Headset details](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/headset-500-series/215344-configure-cisco-headset-5xx-series-28.png)
 
 ![headset summary](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/headset-500-series/215344-configure-cisco-headset-5xx-series-29.png)
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)
