@@ -8737,6 +8737,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-7800-series/products-programming-reference-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-7800-series-products-programming-reference-guides-f9dc0990af",
+      "fail_count": 0,
+      "first_seen": "2026-12-21T11:53:59.168643+00:00",
+      "last_seen": "2026-12-21T11:53:59.168643+00:00",
+      "next_check": "2026-12-23T11:53:59.168643+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/unified-ip-phone-7800-series/products-release-notes-list.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-unified-ip-phone-7800-series-products-release-notes-list-html-5d5269d8f6",
@@ -112535,15 +112545,35 @@
       "status": "active",
       "unchanged_runs": 4
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/AG/pa2d_b_7800_mpp_ag_new.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-ag-pa2d-b-7800-mpp-ag-new-epub-a20841de80",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:53:47.539502+00:00",
+      "last_seen": "2026-12-21T11:53:47.539519+00:00",
+      "next_check": "2026-12-22T11:53:47.539524+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/AG/pa2d_b_7800_mpp_ag_new.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-ag-pa2d-b-7800-mpp-ag-new-html-729525dd85",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:20.662039+00:00",
-      "last_seen": "2026-09-27T10:57:20.662039+00:00",
-      "next_check": "2026-09-29T10:57:20.662039+00:00",
+      "last_seen": "2026-12-21T11:53:46.657057+00:00",
+      "next_check": "2026-12-25T11:53:46.657057+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/AG/pa2d_b_7800_mpp_ag_new.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-ag-pa2d-b-7800-mpp-ag-new-mobi-ef25e2efb2",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:53:52.018182+00:00",
+      "last_seen": "2026-12-21T11:53:52.018197+00:00",
+      "next_check": "2026-12-22T11:53:52.018200+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/AG/pa2d_b_7800_mpp_ag_new/pa2d_b_7800-mpp-ag-11_chapter_00.html": {
       "content_sha": "84fd42f52e6faa32727b77bb5c63d4a57c04c9443c324bc880f328881cced283",
@@ -112818,6 +112848,36 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/adminguide/administration/pa2d_b_7800-mpp-ag-11.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-adminguide-administration-pa2d-b-7800-mpp-ag-11-epub-ac6019954c",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:54:04.443212+00:00",
+      "last_seen": "2026-12-21T11:54:04.443229+00:00",
+      "next_check": "2026-12-22T11:54:04.443233+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/adminguide/administration/pa2d_b_7800-mpp-ag-11.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-adminguide-administration-pa2d-b-7800-mpp-ag-11-html-b1b3905004",
+      "fail_count": 0,
+      "first_seen": "2026-12-21T11:54:03.270376+00:00",
+      "last_seen": "2026-12-21T11:54:03.270376+00:00",
+      "next_check": "2026-12-23T11:54:03.270376+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/adminguide/administration/pa2d_b_7800-mpp-ag-11.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-adminguide-administration-pa2d-b-7800-mpp-ag-11-mobi-089035506b",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:54:08.670491+00:00",
+      "last_seen": "2026-12-21T11:54:08.670503+00:00",
+      "next_check": "2026-12-22T11:54:08.670506+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/adminguide/administration/pa2d_b_7800-mpp-ag-11/pa2d_b_7800-mpp-ag-11_appendix_01110.html": {
       "content_sha": "ab78ece3b22feaedb8aa1f0b94e8d795a7f05f9673951a1584038ceb2ae82dc4",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-adminguide-administration-pa2d-b-7800-mpp-ag-11-pa2d-737c098a62",
@@ -113013,6 +113073,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/provisioning/pa2d_b_mpp-7800-provisioning-guide.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-provisioning-pa2d-b-mpp-7800-provisioning-guide-epub-e0fbfae885",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:54:12.736583+00:00",
+      "last_seen": "2026-12-21T11:54:12.736595+00:00",
+      "next_check": "2026-12-22T11:54:12.736598+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/provisioning/pa2d_b_mpp-7800-provisioning-guide.html": {
       "content_sha": "de91f8dcaa8bf682b45c0c3244577aadd9fc0656b736a5e1f5767cc55bc5e313",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-provisioning-pa2d-b-mpp-7800-provisioning-guide-html-b35c83662e",
@@ -113025,6 +113095,16 @@
       "next_check": "2026-10-01T13:32:13.386377+00:00",
       "status": "active",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/provisioning/pa2d_b_mpp-7800-provisioning-guide.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-english-provisioning-pa2d-b-mpp-7800-provisioning-guide-mobi-d48dca8e2b",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:54:16.889173+00:00",
+      "last_seen": "2026-12-21T11:54:16.889185+00:00",
+      "next_check": "2026-12-22T11:54:16.889187+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/provisioning/pa2d_b_mpp-7800-provisioning-guide/pa2d_b_mpp-7800-provisioning-guide_appendix_0101.html": {
       "content_sha": "d665f66827483244fb4e1b7d56f40d508ec16a3c7b52db34c261b09d4be4a6ab",
@@ -113245,6 +113325,16 @@
       "last_seen": "2026-09-30T19:52:47.985212+00:00",
       "next_check": "2026-10-01T19:52:47.985212+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1/releasenotes/pa2d_b_rn-7800mpp-1111.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-1-releasenotes-pa2d-b-rn-7800mpp-1111-epub-9d9e02d403",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:54:21.120268+00:00",
+      "last_seen": "2026-12-21T11:54:21.120283+00:00",
+      "next_check": "2026-12-22T11:54:21.120287+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1/releasenotes/pa2d_b_rn-7800mpp-1111.html": {
@@ -190206,5 +190296,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-21T11:51:57.433738+00:00"
+  "updated_at": "2026-12-21T11:54:21.195380+00:00"
 }
