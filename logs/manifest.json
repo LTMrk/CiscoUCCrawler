@@ -8302,10 +8302,10 @@
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-ip-phone-7800-series-multiplatform-firmware-products-release-notes-b4527d81ea",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:16.558405+00:00",
-      "last_seen": "2026-09-27T10:57:16.558405+00:00",
-      "next_check": "2026-09-29T10:57:16.558405+00:00",
+      "last_seen": "2026-12-21T11:56:21.947588+00:00",
+      "next_check": "2026-12-25T11:56:21.947588+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/ip-phone-7800-series-multiplatform-firmware/series.html": {
       "content_sha": null,
@@ -113350,6 +113350,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1/releasenotes/pa2d_b_rn-7800mpp-1111.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-1-releasenotes-pa2d-b-rn-7800mpp-1111-mobi-f41a4e086c",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:55:58.420501+00:00",
+      "last_seen": "2026-12-21T11:55:58.420511+00:00",
+      "next_check": "2026-12-22T11:55:58.420513+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1sr1/pa2d_b_release_notes_for_7800mpp_110101sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-1sr1-pa2d-b-release-notes-for-7800mpp-110101sr-5f683e3e8e",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:02.587427+00:00",
+      "last_seen": "2026-12-21T11:56:02.587439+00:00",
+      "next_check": "2026-12-22T11:56:02.587443+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1sr1/pa2d_b_release_notes_for_7800mpp_110101sr1.html": {
       "content_sha": "2a935be2e3cfb53006a7e2a763d6484c423bb6a34025abc4ca8e0217af17ec1d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-1sr1-pa2d-b-release-notes-for-7800mpp-110101sr-81c2022610",
@@ -113361,6 +113381,26 @@
       "last_seen": "2026-09-30T19:52:56.078131+00:00",
       "next_check": "2026-10-01T19:52:56.078131+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1sr1/pa2d_b_release_notes_for_7800mpp_110101sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-1sr1-pa2d-b-release-notes-for-7800mpp-110101sr-5a00d8b04a",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:06.741223+00:00",
+      "last_seen": "2026-12-21T11:56:06.741232+00:00",
+      "next_check": "2026-12-22T11:56:06.741235+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1sr2/pa2d_b_rn_11-1-1-sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-1sr2-pa2d-b-rn-11-1-1-sr2-epub-6f0342bc17",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:10.741661+00:00",
+      "last_seen": "2026-12-21T11:56:10.741670+00:00",
+      "next_check": "2026-12-22T11:56:10.741673+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1sr2/pa2d_b_rn_11-1-1-sr2.html": {
@@ -113376,6 +113416,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-1sr2/pa2d_b_rn_11-1-1-sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-1sr2-pa2d-b-rn-11-1-1-sr2-mobi-dccf072922",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:15.052871+00:00",
+      "last_seen": "2026-12-21T11:56:15.052883+00:00",
+      "next_check": "2026-12-22T11:56:15.052887+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-2/pa2d_b_7800-mpp-rn-1112.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-2-pa2d-b-7800-mpp-rn-1112-epub-0b6a79390a",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:23.515544+00:00",
+      "last_seen": "2026-12-21T11:56:23.515554+00:00",
+      "next_check": "2026-12-22T11:56:23.515556+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-2/pa2d_b_7800-mpp-rn-1112.html": {
       "content_sha": "458260599b4ab97e8321baa75ed4442ab946e5937c693aa6dca8fb442e91922b",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-2-pa2d-b-7800-mpp-rn-1112-html-66f12237e9",
@@ -113387,6 +113447,16 @@
       "last_seen": "2026-09-30T19:53:04.785277+00:00",
       "next_check": "2026-10-01T19:53:04.785277+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-2/pa2d_b_7800-mpp-rn-1112.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-1-2-pa2d-b-7800-mpp-rn-1112-mobi-3b329e59ca",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:27.749036+00:00",
+      "last_seen": "2026-12-21T11:56:27.749046+00:00",
+      "next_check": "2026-12-22T11:56:27.749049+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-1-2sr1/pa2d_b_rn_11-1-2-sr1.html": {
@@ -113402,6 +113472,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-2-1/pa2d_b_release_notes_7800_mpp_11-2-1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-2-1-pa2d-b-release-notes-7800-mpp-11-2-1-epub-5a341d2ccb",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:31.991283+00:00",
+      "last_seen": "2026-12-21T11:56:31.991296+00:00",
+      "next_check": "2026-12-22T11:56:31.991300+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-2-1/pa2d_b_release_notes_7800_mpp_11-2-1.html": {
       "content_sha": "736c4a5e5e7fe826e7c1a276d0c7361d4579c87b0794592e09274de38fa3a671",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-2-1-pa2d-b-release-notes-7800-mpp-11-2-1-html-23ffbf27c3",
@@ -113413,6 +113493,16 @@
       "last_seen": "2026-09-30T19:53:13.488596+00:00",
       "next_check": "2026-10-01T19:53:13.488596+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-2-1/pa2d_b_release_notes_7800_mpp_11-2-1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-2-1-pa2d-b-release-notes-7800-mpp-11-2-1-mobi-9be0673555",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:56:36.190786+00:00",
+      "last_seen": "2026-12-21T11:56:36.190795+00:00",
+      "next_check": "2026-12-22T11:56:36.190797+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-2-3/pa2d_b_11_2_3.html": {
@@ -190296,5 +190386,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-21T11:54:21.195380+00:00"
+  "updated_at": "2026-12-21T11:56:36.296713+00:00"
 }
