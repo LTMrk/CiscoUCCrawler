@@ -10,7 +10,7 @@ tags: Beta Call Settings For Me With Userhub Phase1
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.793365+00:00
+retrieved_at: 2026-12-21T11:41:27.648405+00:00
 ---
 
 # GET /telephony/config/people/me/settings/doNotDisturb

@@ -10,7 +10,7 @@ tags: Campaign Manager
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.889506+00:00
+retrieved_at: 2026-12-21T11:41:28.430052+00:00
 ---
 
 # PUT /v1/dialer/campaign/{campaignId}

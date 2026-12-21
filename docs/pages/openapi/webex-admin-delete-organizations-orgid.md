@@ -10,7 +10,7 @@ tags: Organizations
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.121866+00:00
+retrieved_at: 2026-12-21T11:41:26.580643+00:00
 ---
 
 # DELETE /organizations/{orgId}

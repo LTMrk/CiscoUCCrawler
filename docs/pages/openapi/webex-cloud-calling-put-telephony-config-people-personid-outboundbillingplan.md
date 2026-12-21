@@ -10,7 +10,7 @@ tags: User Call Settings (3/3)
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.124162+00:00
+retrieved_at: 2026-12-21T11:41:27.883813+00:00
 ---
 
 # PUT /telephony/config/people/{personId}/outboundBillingPlan

@@ -10,7 +10,7 @@ tags: Meetings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.278354+00:00
+retrieved_at: 2026-12-21T11:41:28.985974+00:00
 ---
 
 # GET /meetings/sessionTypes/{sessionTypeId}

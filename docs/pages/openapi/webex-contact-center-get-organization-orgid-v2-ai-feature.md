@@ -10,7 +10,7 @@ tags: AI Feature
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.674752+00:00
+retrieved_at: 2026-12-21T11:41:28.255981+00:00
 ---
 
 # GET /organization/{orgid}/v2/ai-feature
@@ -79,6 +79,10 @@ curl -X GET '/organization/<orgid>/v2/ai-feature' \
   - `sentimentAnalysis` (object): This is applicable/available when either AI Assistant/AI Quality Management add-on offer/license is added to the organization.
     - `enable` (boolean) (**requerido**): Used to toggle the state of the Sentiment Analysis  configuration from active to inactive and vice-versa. Mandatory for create/update operation. If the value is missing in response, the consumer should assume a value as false.
     - `queuesInclusionType` (string): Provides information whether all or specific queues are selected for Sentiment Analysis. If the value is missing in response, the consumer should assume a value as ALL. Valores: ALL, SPECIFIC.
+  - `aiAgentSentimentAnalysis` (object): Applies to the entire organization. Requires both AI Quality Management (AIQM) and Webex AI Agents (WEBEXAIAGENTS) licenses. Responses omit this setting for organizations without both licenses.
+    - `enable` (boolean) (**requerido**): Set to true to enable sentiment analysis for AI agents, or false to disable it. Defaults to false for a new configuration.
+  - `aiAgentEvaluationsAndAnalytics` (object): Applies to the entire organization. Requires both AI Quality Management (AIQM) and Webex AI Agents (WEBEXAIAGENTS) licenses. Responses omit this setting for organizations without both licenses.
+    - `enable` (boolean) (**requerido**): Set to true to enable evaluations and analytics for AI agents, or false to disable it. Defaults to false for a new configuration.
   - `predictedWaitTime` (object): AI wait time feature configuration
     - `enable` (boolean) (**requerido**): Used to toggle the state of the Predicted Wait Time  configuration from active to inactive and vice-versa. Mandatory for create/update operation.
     - `queuesInclusionType` (string): Provides information whether all or specific queues are selected for Predicted Wait Time. Valores: ALL, SPECIFIC.
@@ -91,8 +95,59 @@ curl -X GET '/organization/<orgid>/v2/ai-feature' \
 
 ### Ejemplo — respuesta 200
 ```json
-"\"{\n    \"meta\": {\n        \"orgid\": \"28bde207-a31c-49de-8e66-9b83954d6355\",\n        \"page\": 0,\n        \"pageSize\": 100,\n        \"totalPages\": 1,\n        \"totalRecords\": 1,\n        \"links\": {\n            \"self\": \"/cms/api/organization/28bde207-a31c-49de-8e66-9b83954d6355/v2/ai-feature?page=0&pageSize=100\"\n        }\n    },\n    \"data\": [\n        {\n            \"organizationId\": \"28bde207-a31c-49de-8e66-9b83954d6355\",\n            \"id\": \"d4bff13d-ae88-49d6-872f-e4b58bddc10b\",\n            \"version\": 9,\n            \"realtimeTranscripts\": {\n                \"enable\": true,\n                \"agentInclusionType\": \"ALL\",\n                \"queuesInclusionType\": \"ALL\"\n            },\n            \"suggestedResponses\": {\n                \"enable\": false\n            },\n            \"generatedSummaries\": {\n                \"callDropSummariesEnabled\": true,\n                \"virtualAgentTransferSummariesEnabled\": true,\n                \"consultTransferSummariesEnabled\": false,\n                \"wrapUpSummariesEnabled\": false,\n                \"queuesInclusionType\": \"ALL\"\n            },\n            \"agentWellbeing\": {\n                \"enable\": true,\n                \"agentInclusionType\": \"ALL\",\n                \"wellnessBreakReminders\": \"DISABLED\"\n            },\n            \"autoCSAT\": {\n                \"enable\": true,\n                \"queuesInclusionType\": \"SPECIFIC\",\n                \"su
-  ... (truncado)
+{
+  "meta": {
+    "orgid": "28bde207-a31c-49de-8e66-9b83954d6355",
+    "page": 0,
+    "pageSize": 100,
+    "totalPages": 1,
+    "totalRecords": 1,
+    "links": {
+      "self": "/cms/api/organization/28bde207-a31c-49de-8e66-9b83954d6355/v2/ai-feature?page=0&pageSize=100"
+    }
+  },
+  "data": [
+    {
+      "organizationId": "28bde207-a31c-49de-8e66-9b83954d6355",
+      "id": "d4bff13d-ae88-49d6-872f-e4b58bddc10b",
+      "version": 9,
+      "realtimeTranscripts": {
+        "enable": true,
+        "agentInclusionType": "ALL",
+        "queuesInclusionType": "ALL"
+      },
+      "suggestedResponses": {
+        "enable": false
+      },
+      "generatedSummaries": {
+        "callDropSummariesEnabled": true,
+        "virtualAgentTransferSummariesEnabled": true,
+        "consultTransferSummariesEnabled": false,
+        "wrapUpSummariesEnabled": false,
+        "queuesInclusionType": "ALL"
+      },
+      "agentWellbeing": {
+        "enable": true,
+        "agentInclusionType": "ALL",
+        "wellnessBreakReminders": "DISABLED"
+      },
+      "autoCSAT": {
+        "enable": true,
+        "queuesInclusionType": "SPECIFIC",
+        "surveyDataSource": "EXPERIENCE_MANAGEMENT"
+      },
+      "aiAgentSentimentAnalysis": {
+        "enable": true
+      },
+      "aiAgentEvaluationsAndAnalytics": {
+        "enable": true
+      },
+      "links": [],
+      "createdTime": 1770337368000,
+      "lastUpdatedTime": 1771607999000
+    }
+  ]
+}
 ```
 
 ## Respuestas de error

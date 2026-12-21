@@ -10,7 +10,7 @@ tags: Usage Reports
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.826855+00:00
+retrieved_at: 2026-12-21T11:41:28.394426+00:00
 ---
 
 # GET /v1/usage-reports/resource-types

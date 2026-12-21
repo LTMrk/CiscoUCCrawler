@@ -10,7 +10,7 @@ tags: Room Tabs
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:41:00.215215+00:00
+retrieved_at: 2026-12-21T11:41:29.255880+00:00
 ---
 
 # POST /room/tabs

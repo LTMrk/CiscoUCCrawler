@@ -10,7 +10,7 @@ tags: Location Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.017705+00:00
+retrieved_at: 2026-12-21T11:41:27.800864+00:00
 ---
 
 # POST /telephony/config/jobs/locations/deleteCallingLocation/{jobId}/actions/resume/invoke

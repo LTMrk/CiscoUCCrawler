@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/calling/src
 repo: webex/webex-js-sdk
 ruta: packages/calling/src/SDKConnector/docs/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:58.565380+00:00
+retrieved_at: 2026-12-21T11:41:35.242797+00:00
 ---
 
 # webex-js-sdk — packages/calling/src/SDKConnector/docs/README.md
@@ -147,14 +147,22 @@ summarises them and does not restate signatures. The contract index is the
 The `WebexSDK` interface in `src/SDKConnector/types.ts` is the package's declaration of the host SDK
 shape it reads (contract `webex-sdk-host`): `request`, `credentials`, `canAuthorize`, `ready`,
 `config`, `logger`, `people`, `boundedStorage`, and the `internal` plugins `mercury`, `device`,
-`services`, `encryption`, `metrics`, `support`, and `feature`. A field the package starts reading is
-added there.
+`services`, `encryption`, `metrics`, `support`, and `feature`, plus optional `dss`. A field the
+package starts reading is added there.
+
+When present, `internal.dss` provides `registered: boolean`, `register(): Promise<unknown>`, and
+`lookup({id: string, shouldBatch: boolean}): Promise<{displayName?: string} | null>`. The call queue
+client registers DSS when needed and uses this surface to resolve queue names. `SDKConnector` does
+not require or register DSS. If DSS is absent, unavailable, fails, or times out, queue settings can
+still load; queues whose names were not supplied by settings or previously resolved may have no
+name.
 
 ## Dependencies
 
 | Dependency | Why it is required | Failure behavior |
 | ---------- | ------------------ | ---------------- |
 | Host Webex SDK (`webex-sdk-host`): One Webex SDK instance with `canAuthorize === true`, `ready === true`, and `internal.mercury` | The only object the connector binds and dereferences | A failed guard throws from `setWebex` (`MOD-002`) |
+| Optional host `internal.dss` | Resolves call queue display names from queue IDs | Queue settings remain available without DSS; unresolved names may be absent |
 | The SDK's `request`, Mercury `on`, and Mercury `off` contracts (`mercury-events` for the event stream) | Request forwarding and listener bridging (`MOD-004` to `MOD-006`) | Rejections and errors propagate unchanged |
 | `WebexRequestPayload` from `src/common/types.ts` | The forwarded request type | Compile-time only |
 

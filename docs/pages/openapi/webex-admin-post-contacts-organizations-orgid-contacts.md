@@ -10,7 +10,7 @@ tags: Organization Contacts
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.119221+00:00
+retrieved_at: 2026-12-21T11:41:26.577644+00:00
 ---
 
 # POST /contacts/organizations/{orgId}/contacts

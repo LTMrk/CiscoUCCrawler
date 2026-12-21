@@ -10,7 +10,7 @@ tags: Devices
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.378118+00:00
+retrieved_at: 2026-12-21T11:41:28.703902+00:00
 ---
 
 # POST /devices

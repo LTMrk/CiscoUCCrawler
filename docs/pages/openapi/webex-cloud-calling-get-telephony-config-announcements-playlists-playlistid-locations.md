@@ -10,7 +10,7 @@ tags: Features: Announcement Playlist
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.891775+00:00
+retrieved_at: 2026-12-21T11:41:27.721678+00:00
 ---
 
 # GET /telephony/config/announcements/playlists/{playlistId}/locations
@@ -41,8 +41,8 @@ curl -X GET '/telephony/config/announcements/playlists/<playlistId>/locations' \
 **200**: OK
 - `id` (string) (**requerido**): Unique identifier of the playlist.
 - `locations` (array) (**requerido**): Array of locations with which the playlist is associated.
-  - `id` (string): The ID of the location.
-  - `name` (string): The name of the location.
+  - `id` (string) (**requerido**): Unique identifier for the location.
+  - `name` (string) (**requerido**): Name of the location.
 
 ### Ejemplo — respuesta 200
 ```json

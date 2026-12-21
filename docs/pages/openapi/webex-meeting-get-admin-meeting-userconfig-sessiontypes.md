@@ -10,7 +10,7 @@ tags: Session Types
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.265963+00:00
+retrieved_at: 2026-12-21T11:41:28.972558+00:00
 ---
 
 # GET /admin/meeting/userconfig/sessionTypes

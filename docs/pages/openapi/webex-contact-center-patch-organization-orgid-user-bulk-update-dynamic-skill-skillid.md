@@ -10,7 +10,7 @@ tags: Users
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.805886+00:00
+retrieved_at: 2026-12-21T11:41:28.374683+00:00
 ---
 
 # PATCH /organization/{orgid}/user/bulk/update-dynamic-skill/{skillId}

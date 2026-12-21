@@ -10,7 +10,7 @@ tags: Call Routing
 deprecated: true
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.711085+00:00
+retrieved_at: 2026-12-21T11:41:27.615785+00:00
 ---
 
 # POST /telephony/config/premisePstn/trunks/actions/fqdnValidation/invoke

@@ -10,7 +10,7 @@ tags: Business Hour
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.681172+00:00
+retrieved_at: 2026-12-21T11:41:28.262048+00:00
 ---
 
 # POST /organization/{orgid}/business-hours/bulk

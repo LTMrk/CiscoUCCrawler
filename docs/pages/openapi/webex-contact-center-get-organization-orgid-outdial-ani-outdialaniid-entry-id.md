@@ -10,7 +10,7 @@ tags: Outdial ANI
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.776678+00:00
+retrieved_at: 2026-12-21T11:41:28.347018+00:00
 ---
 
 # GET /organization/{orgid}/outdial-ani/{outDialAniId}/entry/{id}

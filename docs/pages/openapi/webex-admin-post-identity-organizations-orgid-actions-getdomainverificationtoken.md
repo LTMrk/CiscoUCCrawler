@@ -10,7 +10,7 @@ tags: API - Domain Management
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.109692+00:00
+retrieved_at: 2026-12-21T11:41:26.567144+00:00
 ---
 
 # POST /identity/organizations/{orgId}/actions/getDomainVerificationToken

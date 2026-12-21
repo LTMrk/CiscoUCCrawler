@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.860798+00:00
+retrieved_at: 2026-12-21T11:41:27.702075+00:00
 ---
 
 # PUT /telephony/config/devices/{deviceId}/layout
@@ -50,8 +50,8 @@ This API requires a full or location administrator auth token with a scope of `s
   - `kemKeyIndex` (number) (**requerido**): An index representing a KEM Key. The Index starts from 1 representing the first key on the left side of the phone.
   - `kemKeyType` (object) (**requerido**): The action that would be performed when the KEM Key is pressed.
   - `kemKeyLabel` (string): Applicable only when the kemKeyType is `SPEED_DIAL`.
-  - `kemKeyValue` (string): Applicable only when the `lineKeyType` is `SPEED_DIAL`. Value must be a valid telephone number, ext, or SIP URI (format: `user@host` using A-Z,a-z,0-9,-_ .+ for `user` and `host`).
-  - `sharedLineIndex` (number) (**requerido**): Shared line index is the line label number of the shared or virtual line assigned in the configured lines. Since you can add multiple appearances of the same shared or virtual line on a phone, entering the index number assigns the respective line to a line key. This is applicable only when the `lineKeyType` is SHARED_LINE. `sharedLineIndex` starts at 1 and increments by one for each shared line.
+  - `kemKeyValue` (string): Applicable only when the `kemKeyType` is `SPEED_DIAL`. Value must be a valid telephone number, ext, or SIP URI (format: `user@host` using A-Z,a-z,0-9,-_ .+ for `user` and `host`).
+  - `sharedLineIndex` (number) (**requerido**): Shared line index is the line label number of the shared or virtual line assigned in the configured lines. Since you can add multiple appearances of the same shared or virtual line on a phone, entering the index number assigns the respective line to a line key. This is applicable only when the `kemKeyType` is SHARED_LINE. `sharedLineIndex` starts at 1 and increments by one for each shared line.
 
 ### Ejemplo — petición
 ```json

@@ -10,7 +10,7 @@ tags: SCIM 2 Users
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.144516+00:00
+retrieved_at: 2026-12-21T11:41:26.605821+00:00
 ---
 
 # DELETE /identity/scim/{orgId}/v2/Users/{userId}

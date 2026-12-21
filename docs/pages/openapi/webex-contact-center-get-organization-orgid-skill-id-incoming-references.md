@@ -10,7 +10,7 @@ tags: Skill
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.788889+00:00
+retrieved_at: 2026-12-21T11:41:28.358568+00:00
 ---
 
 # GET /organization/{orgid}/skill/{id}/incoming-references

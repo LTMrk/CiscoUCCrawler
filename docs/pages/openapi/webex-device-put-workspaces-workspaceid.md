@@ -10,7 +10,7 @@ tags: Workspaces
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.388787+00:00
+retrieved_at: 2026-12-21T11:41:28.714780+00:00
 ---
 
 # PUT /workspaces/{workspaceId}
@@ -25,7 +25,7 @@ Update a Workspace
 ## Descripción
 Updates details for a workspace by ID.
 
-Specify the workspace ID in the `workspaceId` parameter in the URI. Include all details for the workspace that are present in a [GET request for the workspace details](/docs/api/v1/workspaces/get-workspace-details). Not including the optional `capacity`, `type` or `notes` fields will result in the fields no longer being defined for the workspace. A `locationId` must be provided when the `floorId` is set. The `locationId`, `workspaceLocationId`, `floorId`, `supportedDevices`, `calendar` and `calling` fields do not change when omitted from the update request.
+Specify the workspace ID in the `workspaceId` parameter in the URI. Include all details for the workspace that are present in a [GET request for the workspace details](/docs/api/v1/workspaces/get-workspace-details). Not including the optional `capacity`, `type` or `notes` fields will result in the fields no longer being defined for the workspace. A `locationId` must be provided when the `floorId` is set. The `locationId`, `workspaceLocationId`, `floorId`, `supportedDevices`, `calendar`, `calling` and `dimensions` fields do not change when omitted from the update request.
 
 * Information for Webex Calling fields may be found here: [locations](/docs/api/v1/locations/list-locations) and [available numbers](/docs/api/v1/numbers/get-phone-numbers-for-an-organization-with-given-criterias).
 
@@ -50,7 +50,7 @@ Specify the workspace ID in the `workspaceId` parameter in the URI. Include all 
 - `workspaceLocationId` (string): Legacy workspace location ID associated with the workspace. Prefer `locationId`.
 - `floorId` (string): Floor associated with the workspace.
 - `capacity` (number): How many people the workspace is suitable for. If set, must be 0 or higher.
-- `type` (string): The type that best describes the workspace.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, other.
+- `type` (string): The type that best describes the workspace.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `trainingRoom` - Classroom-style training.  * `auditorium` - Large audience presentations.  * `homeOffice` - Workspace in a private home.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, trainingRoom, auditorium, homeOffice, other.
 - `calendar` (object): An empty or null `calendar` field will not cause any changes. Provide a `type` (`microsoft`, `google`, or `none`), an `emailAddress`, and a `resourceGroupId`. To remove a calendar, set the `type` to `none`; this does not require an `emailAddress` or `resourceGroupId`.
   - `type` (string):
   - `emailAddress` (string): Workspace email address. Will not be set when the calendar type is `none`.
@@ -73,6 +73,10 @@ Specify the workspace ID in the `workspaceId` parameter in the URI. Include all 
   - `license` (string): An Enhanced AI license. Only Enhanced AI licenses are accepted. Specify a license to replace the current Enhanced AI license. If omitted when enabling, the existing license is retained, or a suitable license is selected automatically if none is applied. Not required when disabling.
 - `indoorNavigation` (object): Indoor navigation configuration.
   - `url` (string): URL of a map locating the workspace. Passing `null` will remove the configuration.
+- `dimensions` (object): Physical dimensions of the workspace, in centimeters. `width`, `length` and `height` must all be set, or all be `null` to remove the dimensions. Omitting `dimensions` leaves them unchanged.
+  - `width` (integer): Width of the camera wall, in centimeters.
+  - `length` (integer): Distance from the camera wall to the opposite wall, in centimeters.
+  - `height` (integer): Floor to ceiling height, in centimeters.
 
 ### Ejemplo — petición
 ```json
@@ -130,7 +134,7 @@ curl -X PUT '/workspaces/<workspaceId>' \
 - `floorId` (string): Floor associated with the workspace.
 - `displayName` (string): A friendly name for the workspace.
 - `capacity` (number): How many people the workspace is suitable for.
-- `type` (string): The workspace type.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, other.
+- `type` (string): The workspace type.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `trainingRoom` - Classroom-style training.  * `auditorium` - Large audience presentations.  * `homeOffice` - Workspace in a private home.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, trainingRoom, auditorium, homeOffice, other.
 - `sipAddress` (string): `SipUrl` to call all the devices associated with the workspace.
 - `created` (string): The date and time that the workspace was registered, in ISO8601 format.
 - `calling` (object): Calling type.

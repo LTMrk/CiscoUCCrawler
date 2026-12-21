@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.329080+00:00
+retrieved_at: 2026-12-21T11:41:28.650523+00:00
 ---
 
 # GET /telephony/config/devices/lineKeyTemplates/{templateId}
@@ -20,7 +20,7 @@ retrieved_at: 2026-11-16T12:36:51.329080+00:00
 **operationId:** `getDetailsOfLineKeyTemplate`
 
 ## Resumen
-Get details of a Line Key Template
+Get Details of a Line Key Template
 
 ## Descripción
 Get detailed information about a Line Key Template by template ID in an organization.

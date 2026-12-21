@@ -10,7 +10,7 @@ tags: Call Routing
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.766299+00:00
+retrieved_at: 2026-12-21T11:41:27.624425+00:00
 ---
 
 # GET /telephony/config/locations/{locationId}/callRouting/translationPatterns/{translationId}

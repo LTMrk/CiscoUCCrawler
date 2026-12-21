@@ -10,7 +10,7 @@ tags: Client Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.830285+00:00
+retrieved_at: 2026-12-21T11:41:27.678991+00:00
 ---
 
 # PUT /telephony/config/settings/msTeams

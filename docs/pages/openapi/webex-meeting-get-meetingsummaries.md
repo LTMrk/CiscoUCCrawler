@@ -10,7 +10,7 @@ tags: Summaries
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.266537+00:00
+retrieved_at: 2026-12-21T11:41:28.973160+00:00
 ---
 
 # GET /meetingSummaries

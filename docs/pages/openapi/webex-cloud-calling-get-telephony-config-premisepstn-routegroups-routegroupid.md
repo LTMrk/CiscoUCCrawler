@@ -10,7 +10,7 @@ tags: Call Routing
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.714708+00:00
+retrieved_at: 2026-12-21T11:41:27.618369+00:00
 ---
 
 # GET /telephony/config/premisePstn/routeGroups/{routeGroupId}

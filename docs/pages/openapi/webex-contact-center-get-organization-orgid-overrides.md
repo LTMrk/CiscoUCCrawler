@@ -10,7 +10,7 @@ tags: Overrides
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.687371+00:00
+retrieved_at: 2026-12-21T11:41:28.267960+00:00
 ---
 
 # GET /organization/{orgid}/overrides

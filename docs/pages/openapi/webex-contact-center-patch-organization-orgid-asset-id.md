@@ -10,7 +10,7 @@ tags: Asset
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.705964+00:00
+retrieved_at: 2026-12-21T11:41:28.283737+00:00
 ---
 
 # PATCH /organization/{orgid}/asset/{id}

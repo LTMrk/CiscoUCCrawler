@@ -4,7 +4,7 @@ source_url: https://github.com/webex/sdk-component-adapter/blob/master/AGENTS.md
 repo: webex/sdk-component-adapter
 ruta: AGENTS.md
 licencia: MIT
-retrieved_at: 2026-09-07T10:28:54.620321+00:00
+retrieved_at: 2026-12-21T11:41:40.894012+00:00
 ---
 
 # sdk-component-adapter — AGENTS.md
@@ -41,7 +41,7 @@ Descripcion del repositorio: JS SDK Adapter implementation for Webex Components 
 
 ## Tech Stack
 
-- JavaScript (ES modules + Babel), Node 20 (CI)
+- JavaScript (ES modules + Babel), Node 24 (CI)
 - Rollup build, RxJS 6 peer, Webex JS SDK peer
 - Jest (unit), Cypress (integration), ESLint (airbnb-base), semantic-release
 

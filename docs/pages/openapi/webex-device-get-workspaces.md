@@ -10,7 +10,7 @@ tags: Workspaces
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.387135+00:00
+retrieved_at: 2026-12-21T11:41:28.713093+00:00
 ---
 
 # GET /workspaces
@@ -36,7 +36,7 @@ Use query parameters to filter the response. The `orgId` parameter can only be u
 - `floorId` [query] (string): Floor associated with the workspace.
 - `displayName` [query] (string): List workspaces by display name.
 - `capacity` [query] (number): List workspaces with the given capacity. Must be -1 or higher. A value of -1 lists workspaces with no capacity set.
-- `type` [query] (string): List workspaces by type. Valores: notSet, focus, huddle, meetingRoom, open, desk, other.
+- `type` [query] (string): List workspaces by type. Valores: notSet, focus, huddle, meetingRoom, open, desk, trainingRoom, auditorium, homeOffice, other.
 - `start` [query] (number): Offset. Default is 0.
 - `max` [query] (number): Limit the maximum number of workspaces in the response.
 - `calling` [query] (string): List workspaces by calling type. Valores: freeCalling, hybridCalling, webexCalling, webexEdgeForDevices, thirdPartySipCalling, none.
@@ -66,7 +66,7 @@ curl -X GET '/workspaces' \
   - `floorId` (string): Floor associated with the workspace.
   - `displayName` (string): A friendly name for the workspace.
   - `capacity` (number): How many people the workspace is suitable for.
-  - `type` (string): The workspace type.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, other.
+  - `type` (string): The workspace type.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `trainingRoom` - Classroom-style training.  * `auditorium` - Large audience presentations.  * `homeOffice` - Workspace in a private home.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, trainingRoom, auditorium, homeOffice, other.
   - `sipAddress` (string): `SipUrl` to call all the devices associated with the workspace.
   - `created` (string): The date and time that the workspace was registered, in ISO8601 format.
   - `calling` (object): Calling type.

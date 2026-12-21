@@ -10,7 +10,7 @@ tags: Workspaces
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.198802+00:00
+retrieved_at: 2026-12-21T11:41:27.947177+00:00
 ---
 
 # DELETE /workspaces/{workspaceId}

@@ -10,7 +10,7 @@ tags: Recordings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.129880+00:00
+retrieved_at: 2026-12-21T11:41:26.590159+00:00
 ---
 
 # DELETE /recordings/{recordingId}

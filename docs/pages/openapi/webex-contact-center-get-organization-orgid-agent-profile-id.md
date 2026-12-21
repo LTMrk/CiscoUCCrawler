@@ -10,7 +10,7 @@ tags: Desktop Profile
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.740184+00:00
+retrieved_at: 2026-12-21T11:41:28.317965+00:00
 ---
 
 # GET /organization/{orgid}/agent-profile/{id}

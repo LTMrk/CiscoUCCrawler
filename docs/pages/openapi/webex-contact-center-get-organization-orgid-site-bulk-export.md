@@ -10,7 +10,7 @@ tags: Site
 deprecated: true
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.783416+00:00
+retrieved_at: 2026-12-21T11:41:28.353328+00:00
 ---
 
 # GET /organization/{orgid}/site/bulk-export

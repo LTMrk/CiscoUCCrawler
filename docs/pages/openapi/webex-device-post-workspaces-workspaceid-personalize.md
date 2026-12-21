@@ -10,7 +10,7 @@ tags: Workspace Personalization
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.386251+00:00
+retrieved_at: 2026-12-21T11:41:28.712216+00:00
 ---
 
 # POST /workspaces/{workspaceId}/personalize

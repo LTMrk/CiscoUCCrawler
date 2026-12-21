@@ -10,7 +10,7 @@ tags: Features: Hot Desking Sign-in via Voice Portal
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.955060+00:00
+retrieved_at: 2026-12-21T11:41:27.771750+00:00
 ---
 
 # GET /telephony/config/people/{personId}/features/hotDesking/guest

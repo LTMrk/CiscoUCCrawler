@@ -1,7 +1,27 @@
 {
-  "run_at": "2026-12-14T21:13:06.915918+00:00",
-  "added": [],
+  "run_at": "2026-12-21T11:41:29.648532+00:00",
+  "added": [
+    "Webex Cloud Calling: POST /hotdesk/sessions",
+    "Webex Cloud Calling: GET /hotdesk/sessions/{sessionId}",
+    "Webex Cloud Calling: GET /telephony/config/people/{personId}/voicemailAccessLines",
+    "Webex Cloud Calling: PUT /telephony/config/people/{personId}/voicemailAccessLines",
+    "Webex Cloud Calling: GET /telephony/config/workspaces/{workspaceId}/voicemailAccessLines",
+    "Webex Cloud Calling: PUT /telephony/config/workspaces/{workspaceId}/voicemailAccessLines",
+    "Webex Device: POST /hotdesk/sessions",
+    "Webex Device: GET /hotdesk/sessions/{sessionId}",
+    "Webex Meetings: POST /meetingParticipants/closeCaptionControls"
+  ],
   "removed": [],
   "deprecated": [],
-  "specs_cambiados": []
+  "specs_cambiados": [
+    "webex-admin.json",
+    "webex-broadworks.json",
+    "webex-cloud-calling.json",
+    "webex-contact-center.json",
+    "webex-device.json",
+    "webex-meeting.json",
+    "webex-messaging.json",
+    "webex-ucm.json",
+    "webex-wholesale.json"
+  ]
 }

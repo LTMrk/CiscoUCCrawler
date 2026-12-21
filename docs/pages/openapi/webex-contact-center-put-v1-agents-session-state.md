@@ -10,7 +10,7 @@ tags: Agents
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.829166+00:00
+retrieved_at: 2026-12-21T11:41:28.396414+00:00
 ---
 
 # PUT /v1/agents/session/state

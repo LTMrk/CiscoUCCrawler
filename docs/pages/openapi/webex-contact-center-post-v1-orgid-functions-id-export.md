@@ -10,7 +10,7 @@ tags: Functions
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.875488+00:00
+retrieved_at: 2026-12-21T11:41:28.417329+00:00
 ---
 
 # POST /v1/{orgId}/functions/{id}:export

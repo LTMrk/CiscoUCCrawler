@@ -10,7 +10,7 @@ tags: Video Mesh
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.303736+00:00
+retrieved_at: 2026-12-21T11:41:29.013319+00:00
 ---
 
 # GET /videoMesh/testResults/reachabilityTest

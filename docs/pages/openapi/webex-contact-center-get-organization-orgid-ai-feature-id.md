@@ -10,7 +10,7 @@ tags: AI Feature
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.673689+00:00
+retrieved_at: 2026-12-21T11:41:28.254843+00:00
 ---
 
 # GET /organization/{orgid}/ai-feature/{id}
@@ -68,6 +68,10 @@ curl -X GET '/organization/<orgid>/ai-feature/<id>' \
 - `sentimentAnalysis` (object): This is applicable/available when either AI Assistant/AI Quality Management add-on offer/license is added to the organization.
   - `enable` (boolean) (**requerido**): Used to toggle the state of the Sentiment Analysis  configuration from active to inactive and vice-versa. Mandatory for create/update operation. If the value is missing in response, the consumer should assume a value as false.
   - `queuesInclusionType` (string): Provides information whether all or specific queues are selected for Sentiment Analysis. If the value is missing in response, the consumer should assume a value as ALL. Valores: ALL, SPECIFIC.
+- `aiAgentSentimentAnalysis` (object): Applies to the entire organization. Requires both AI Quality Management (AIQM) and Webex AI Agents (WEBEXAIAGENTS) licenses. Responses omit this setting for organizations without both licenses.
+  - `enable` (boolean) (**requerido**): Set to true to enable sentiment analysis for AI agents, or false to disable it. Defaults to false for a new configuration.
+- `aiAgentEvaluationsAndAnalytics` (object): Applies to the entire organization. Requires both AI Quality Management (AIQM) and Webex AI Agents (WEBEXAIAGENTS) licenses. Responses omit this setting for organizations without both licenses.
+  - `enable` (boolean) (**requerido**): Set to true to enable evaluations and analytics for AI agents, or false to disable it. Defaults to false for a new configuration.
 - `predictedWaitTime` (object): AI wait time feature configuration
   - `enable` (boolean) (**requerido**): Used to toggle the state of the Predicted Wait Time  configuration from active to inactive and vice-versa. Mandatory for create/update operation.
   - `queuesInclusionType` (string): Provides information whether all or specific queues are selected for Predicted Wait Time. Valores: ALL, SPECIFIC.
@@ -108,6 +112,12 @@ curl -X GET '/organization/<orgid>/ai-feature/<id>' \
     "enable": true,
     "queuesInclusionType": "SPECIFIC",
     "surveyDataSource": "EXPERIENCE_MANAGEMENT"
+  },
+  "aiAgentSentimentAnalysis": {
+    "enable": true
+  },
+  "aiAgentEvaluationsAndAnalytics": {
+    "enable": true
   },
   "links": [],
   "createdTime": 1770337368000,

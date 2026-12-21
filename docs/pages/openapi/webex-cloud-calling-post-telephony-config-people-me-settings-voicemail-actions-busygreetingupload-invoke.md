@@ -10,7 +10,7 @@ tags: Call Settings For Me Phase 4
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.819359+00:00
+retrieved_at: 2026-12-21T11:41:27.669914+00:00
 ---
 
 # POST /telephony/config/people/me/settings/voicemail/actions/busyGreetingUpload/invoke

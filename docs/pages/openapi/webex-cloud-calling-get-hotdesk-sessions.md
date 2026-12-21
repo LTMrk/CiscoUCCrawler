@@ -10,7 +10,7 @@ tags: Hot Desk
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.003963+00:00
+retrieved_at: 2026-12-21T11:41:27.789912+00:00
 ---
 
 # GET /hotdesk/sessions
@@ -23,7 +23,7 @@ retrieved_at: 2026-12-14T20:40:59.003963+00:00
 List Sessions
 
 ## Descripción
-List hot desk sessions.
+List pending and active hot desk sessions.
 
 Use query parameters to filter the response.
 The `orgId` parameter is for use by partner administrators acting on a managed organization.
@@ -45,21 +45,26 @@ curl -X GET '/hotdesk/sessions' \
 **200**: OK
 - `items` (array):
   - `sessionId` (string): A unique identifier for a hot desk session.
-  - `workspaceId` (string): The workspace where the hot desk session is active.
-  - `personId` (string): The id of the person who initiated the hot desk session.
-  - `bookingStartTime` (string): The start time of the booking.
-  - `bookingEndTime` (string): The end time of the booking.
+  - `workspaceId` (string): The workspace associated with the hot desk session.
+  - `personId` (string): The person signed in to the device.
+  - `bookingEndTime` (string/date-time): The session end time in UTC. Omitted when unavailable.
+  - `createdTime` (string/date-time): The UTC session creation time, fixed for the life of the session.
+  - `bookingStartTime` (string/date-time): The device-reported session start time in UTC. Omitted until the device reports a start time.
+  - `status` (string): The current state of the hot desk session. Valores: pending, active, error.
+  - `errorDescription` (string): The error description, returned only when `status` is `error`.
 
 ### Ejemplo — respuesta 200
 ```json
 {
   "items": [
     {
-      "sessionId": "Y2lzY29...",
-      "workspaceId": "YL34EmB...",
-      "personId": "YL34EmA...",
-      "bookingStartTime": "2024-08-29T12:00:00Z",
-      "bookingEndTime": "2024-08-29T20:00:00Z"
+      "sessionId": "Y2lzY29zcGFyazovL3VybjpURUFNOnVzLWVhc3QtMV9pbnQxMy9IRFNFU1NJT04vMTExMTExMTEtMjIyMi00MzMzLTg0NDQtNTU1NTU1NTU1NTU1fDIwMjYtMTAtMzFUMTI6MDA6MDAuMTIzNDU2Wg==",
+      "workspaceId": "Y2lzY29zcGFyazovL3VybjpURUFNOnVzLWVhc3QtMV9pbnQxMy9QTEFDRS8xMTExMTExMS0yMjIyLTQzMzMtODQ0NC01NTU1NTU1NTU1NTU=",
+      "personId": "Y2lzY29zcGFyazovL3VybjpURUFNOnVzLWVhc3QtMV9pbnQxMy9QRU9QTEUvNjY2NjY2NjYtNzc3Ny00ODg4LTg5OTktYWFhYWFhYWFhYWFh",
+      "createdTime": "2026-10-31T12:00:00.123456Z",
+      "bookingStartTime": "2026-10-31T12:00:05Z",
+      "bookingEndTime": "2026-10-31T12:30:00Z",
+      "status": "active"
     }
   ]
 }

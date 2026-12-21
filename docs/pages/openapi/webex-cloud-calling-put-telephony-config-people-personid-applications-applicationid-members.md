@@ -10,7 +10,7 @@ tags: User Call Settings (2/2)
 deprecated: true
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.090987+00:00
+retrieved_at: 2026-12-21T11:41:27.860530+00:00
 ---
 
 # PUT /telephony/config/people/{personId}/applications/{applicationId}/members

@@ -10,7 +10,7 @@ tags: Features: Single Number Reach
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.996901+00:00
+retrieved_at: 2026-12-21T11:41:27.784690+00:00
 ---
 
 # POST /telephony/config/people/{personId}/singleNumberReach/numbers

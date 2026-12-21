@@ -10,7 +10,7 @@ tags: Security Audit Events
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.145097+00:00
+retrieved_at: 2026-12-21T11:41:26.606523+00:00
 ---
 
 # GET /admin/securityAudit/events

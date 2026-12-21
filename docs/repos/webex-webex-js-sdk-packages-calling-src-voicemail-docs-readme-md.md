@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/calling/src
 repo: webex/webex-js-sdk
 ruta: packages/calling/src/Voicemail/docs/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-11-23T14:21:58.969104+00:00
+retrieved_at: 2026-12-21T11:41:35.717470+00:00
 ---
 
 # webex-js-sdk — packages/calling/src/Voicemail/docs/README.md
@@ -625,6 +625,11 @@ is delivered through Mercury. Remote mailbox state remains backend-owned.
   main thread; very large mailboxes make the refresh slower.
 
 ## Protocol and wire format
+
+For BroadWorks, `getVoicemailContent`, `voicemailMarkAsRead`, `voicemailMarkAsUnread`, and
+`deleteVoicemail` validate the relative XSI message path before calling `fetch`. They accept the
+fixed path shape returned by `getVoicemailList` and reject invalid segments, query or fragment
+suffixes, and absolute URLs. Validation failures return the existing normalized 422 error response.
 
 | Message or frame | Version | Producer or serializer | Consumer or parser | Compatibility and ordering rule |
 | ---------------- | ------- | ---------------------- | ------------------ | ------------------------------- |

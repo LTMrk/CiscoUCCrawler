@@ -10,7 +10,7 @@ tags: Workspace Locations
 deprecated: true
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.383192+00:00
+retrieved_at: 2026-12-21T11:41:28.709278+00:00
 ---
 
 # POST /workspaceLocations

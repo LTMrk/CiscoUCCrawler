@@ -10,7 +10,7 @@ tags: Service Apps
 deprecated: false
 scopes: spark:applications_token
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:08.146248+00:00
+retrieved_at: 2026-12-21T11:41:26.607858+00:00
 ---
 
 # POST /applications/{applicationId}/token

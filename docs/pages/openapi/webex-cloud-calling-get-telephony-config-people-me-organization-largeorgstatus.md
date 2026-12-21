@@ -10,7 +10,7 @@ tags: Call Settings For Me
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.825683+00:00
+retrieved_at: 2026-12-21T11:41:27.675138+00:00
 ---
 
 # GET /telephony/config/people/me/organization/largeOrgStatus

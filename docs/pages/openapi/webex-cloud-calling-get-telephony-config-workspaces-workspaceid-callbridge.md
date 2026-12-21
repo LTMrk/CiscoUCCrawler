@@ -10,7 +10,7 @@ tags: Workspace Call Settings (2/2)
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.175254+00:00
+retrieved_at: 2026-12-21T11:41:27.927297+00:00
 ---
 
 # GET /telephony/config/workspaces/{workspaceId}/callBridge

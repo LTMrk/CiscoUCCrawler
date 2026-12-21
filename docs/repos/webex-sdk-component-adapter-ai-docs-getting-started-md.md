@@ -4,7 +4,7 @@ source_url: https://github.com/webex/sdk-component-adapter/blob/master/ai-docs/G
 repo: webex/sdk-component-adapter
 ruta: ai-docs/GETTING_STARTED.md
 licencia: MIT
-retrieved_at: 2026-09-07T10:28:55.561048+00:00
+retrieved_at: 2026-12-21T11:41:41.653097+00:00
 ---
 
 # sdk-component-adapter — ai-docs/GETTING_STARTED.md
@@ -27,7 +27,7 @@ Descripcion del repositorio: JS SDK Adapter implementation for Webex Components 
 
 ## Prerequisites
 
-- Node.js 20.x (matches CircleCI `cimg/node:20.13.1-browsers`)
+- Node.js 24 (matches `.nvmrc` and GitHub Actions)
 - npm
 - Peer packages: `webex`, `rxjs` (install via `npx npm-install-peers`)
 - For integration tests: Chrome (Cypress), Webex test user credentials in `.env`

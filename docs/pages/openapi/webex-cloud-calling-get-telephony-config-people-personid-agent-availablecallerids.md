@@ -10,7 +10,7 @@ tags: User Call Settings (2/2)
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.099542+00:00
+retrieved_at: 2026-12-21T11:41:27.862473+00:00
 ---
 
 # GET /telephony/config/people/{personId}/agent/availableCallerIds

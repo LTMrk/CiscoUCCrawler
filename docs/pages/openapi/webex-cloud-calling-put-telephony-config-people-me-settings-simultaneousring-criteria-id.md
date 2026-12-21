@@ -10,7 +10,7 @@ tags: Call Settings For Me Phase 4
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.821167+00:00
+retrieved_at: 2026-12-21T11:41:27.671313+00:00
 ---
 
 # PUT /telephony/config/people/me/settings/simultaneousRing/criteria/{id}

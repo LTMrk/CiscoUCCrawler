@@ -10,7 +10,7 @@ tags: BroadWorks Enterprises
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:50.251826+00:00
+retrieved_at: 2026-12-21T11:41:26.848203+00:00
 ---
 
 # GET /broadworks/enterprises

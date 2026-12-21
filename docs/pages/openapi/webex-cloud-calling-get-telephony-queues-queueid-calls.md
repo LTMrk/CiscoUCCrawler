@@ -10,7 +10,7 @@ tags: Call Controls, External Voicemail
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.664657+00:00
+retrieved_at: 2026-12-21T11:41:27.597705+00:00
 ---
 
 # GET /telephony/queues/{queueId}/calls

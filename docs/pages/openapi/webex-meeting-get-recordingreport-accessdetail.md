@@ -10,7 +10,7 @@ tags: Recording Report
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.292801+00:00
+retrieved_at: 2026-12-21T11:41:29.001258+00:00
 ---
 
 # GET /recordingReport/accessDetail

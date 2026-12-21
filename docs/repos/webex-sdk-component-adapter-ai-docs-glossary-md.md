@@ -4,7 +4,7 @@ source_url: https://github.com/webex/sdk-component-adapter/blob/master/ai-docs/G
 repo: webex/sdk-component-adapter
 ruta: ai-docs/GLOSSARY.md
 licencia: MIT
-retrieved_at: 2026-09-07T10:28:55.741435+00:00
+retrieved_at: 2026-12-21T11:41:41.870233+00:00
 ---
 
 # sdk-component-adapter — ai-docs/GLOSSARY.md
@@ -50,7 +50,7 @@ Descripcion del repositorio: JS SDK Adapter implementation for Webex Components 
 | SDK | Software Development Kit | Webex JS SDK (`webex` peer) |
 | UMD | Universal Module Definition | Browser global bundle format |
 | ESM | ECMAScript Modules | `dist/webexSDKComponentAdapter.esm.js` |
-| CI | Continuous Integration | CircleCI workflow `setup_test_release` |
+| CI | Continuous Integration | GitHub Actions workflow `npm-publish.yml` |
 | SDD | Spec-Driven Development | Canonical docs + manifest in `.sdd/` |
 | PII | Personally Identifiable Information | Activity text, display names — treat logs as sensitive |
 | RxJS | Reactive Extensions for JavaScript | Observable streams for all adapter queries |

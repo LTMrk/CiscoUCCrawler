@@ -10,7 +10,7 @@ tags: Hot Desk
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.379858+00:00
+retrieved_at: 2026-12-21T11:41:28.705780+00:00
 ---
 
 # DELETE /hotdesk/sessions/{sessionId}

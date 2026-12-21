@@ -10,7 +10,7 @@ tags: Features:  Auto Attendant
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.900643+00:00
+retrieved_at: 2026-12-21T11:41:27.728782+00:00
 ---
 
 # DELETE /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}

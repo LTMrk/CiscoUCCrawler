@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/calling/doc
 repo: webex/webex-js-sdk
 ruta: packages/calling/docs/architecture.md
 licencia: NOASSERTION
-retrieved_at: 2026-12-07T15:00:15.503457+00:00
+retrieved_at: 2026-12-21T11:41:33.615333+00:00
 ---
 
 # webex-js-sdk — packages/calling/docs/architecture.md
@@ -375,6 +375,7 @@ surfaces).
 | Webex request client and Janus call-history APIs | Consumed by `src/CallHistory/` through `janus-http` | [call-history spec](../src/CallHistory/docs/README.md) | Remote/service availability or package compatibility | Owning module retry/fallback/error behavior | `package.json` or Webex service contract |
 | Mercury real-time events | Consumed by `src/CallHistory/` through `mercury-events` | [call-history spec](../src/CallHistory/docs/README.md) | Remote/service availability or package compatibility | Owning module retry/fallback/error behavior | `package.json` or Webex service contract |
 | UCM Lines API for line enrichment | Consumed by `src/CallHistory/` through `ucm-gateway-http` | [call-history spec](../src/CallHistory/docs/README.md) | Remote/service availability or package compatibility | Owning module retry/fallback/error behavior | `package.json` or Webex service contract |
+| Webex SDK Directory Search Service | Consumed by `src/CallQueue/` to resolve names for assigned queue IDs | [call-queue spec](../src/CallQueue/docs/README.md) | The host SDK provides the DSS plugin and its service is available | Queue settings remain usable without a resolved name | Host SDK DSS plugin |
 | Webex User Hub converged recording endpoints | Consumed by `src/CallRecording/` through `userhub-recordings-http` | [call-recording spec](../src/CallRecording/docs/README.md) | Remote/service availability or package compatibility | Owning module retry/fallback/error behavior | `package.json` or Webex service contract |
 | Mercury recording lifecycle events | Consumed by `src/CallRecording/` through `mercury-events` | [call-recording spec](../src/CallRecording/docs/README.md) | Remote/service availability or package compatibility | Owning module retry/fallback/error behavior | `package.json` or Webex service contract |
 | Calling-backend resolution | Consumed by `src/CallRecording/` through shared `src/common/Utils.ts` | [call-recording spec](../src/CallRecording/docs/README.md) | Remote/service availability or package compatibility | Owning module retry/fallback/error behavior | `package.json` or Webex service contract |

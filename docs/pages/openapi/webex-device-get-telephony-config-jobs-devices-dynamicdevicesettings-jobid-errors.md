@@ -10,7 +10,7 @@ tags: Device Call Settings With Device Dynamic Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.376457+00:00
+retrieved_at: 2026-12-21T11:41:28.702289+00:00
 ---
 
 # GET /telephony/config/jobs/devices/dynamicDeviceSettings/{jobId}/errors

@@ -10,7 +10,7 @@ tags: Tracking Codes
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.289526+00:00
+retrieved_at: 2026-12-21T11:41:28.997672+00:00
 ---
 
 # DELETE /admin/meeting/config/trackingCodes/{trackingCodeId}

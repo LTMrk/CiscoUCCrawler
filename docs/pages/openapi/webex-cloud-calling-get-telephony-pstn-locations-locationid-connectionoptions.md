@@ -10,7 +10,7 @@ tags: PSTN
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.054863+00:00
+retrieved_at: 2026-12-21T11:41:27.830153+00:00
 ---
 
 # GET /telephony/pstn/locations/{locationId}/connectionOptions

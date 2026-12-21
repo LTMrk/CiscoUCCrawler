@@ -10,7 +10,7 @@ tags: Meetings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.282350+00:00
+retrieved_at: 2026-12-21T11:41:28.990156+00:00
 ---
 
 # POST /meetings/{meetingId}/registrants/cancel

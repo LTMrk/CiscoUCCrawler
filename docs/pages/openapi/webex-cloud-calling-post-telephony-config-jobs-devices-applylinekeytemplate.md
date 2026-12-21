@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.855924+00:00
+retrieved_at: 2026-12-21T11:41:27.698148+00:00
 ---
 
 # POST /telephony/config/jobs/devices/applyLineKeyTemplate
@@ -64,7 +64,8 @@ Applying a Line Key Template or resetting devices to their default Line Key conf
     "fewSharedAppearancesEnabled": true,
     "moreMonitorAppearancesEnabled": true,
     "moreCPEAppearancesEnabled": true,
-    "moreModeManagementAppearancesEnabled": true
+    "moreModeManagementAppearancesEnabled": true,
+    "moreVoicemailAccessLinesAppearancesEnabled": true
   }
 }
 ```

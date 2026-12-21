@@ -10,7 +10,7 @@ tags: Location Call Settings: Call Handling
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.020970+00:00
+retrieved_at: 2026-12-21T11:41:27.803859+00:00
 ---
 
 # PUT /telephony/config/locations/{locationId}/intercept

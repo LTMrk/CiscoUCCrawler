@@ -10,7 +10,7 @@ tags: Journey - Profile Creation & Insights API
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.880966+00:00
+retrieved_at: 2026-12-21T11:41:28.422488+00:00
 ---
 
 # GET /admin/v1/api/profile-view-template/workspace-id/{workspaceId}

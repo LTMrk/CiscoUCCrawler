@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/me
 repo: webex/webex-js-sdk
 ruta: packages/@webex/media-helpers/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-08-24T09:07:22.689462+00:00
+retrieved_at: 2026-12-21T11:41:33.162142+00:00
 ---
 
 # webex-js-sdk — packages/@webex/media-helpers/README.md
@@ -58,7 +58,6 @@ const cameraStream = createCameraStream(optionalVideoConstraints);
 
 // Create the effect.
 const effect = new VirtualBackgroundEffect({
-  authToken: '<encoded-string>',
   mode: `BLUR`,
   blurStrength: `STRONG`,
   quality: `LOW`,
@@ -88,7 +87,6 @@ const microphoneStream = createMicrophoneStream(optionalAudioConstraints);
 
 // Create the effect.
 const effect = new NoiseReductionEffect({
-  authToken: '<encoded-string>',
   mode: 'WORKLET', // or 'LEGACY'
 });
 

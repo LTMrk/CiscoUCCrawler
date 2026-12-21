@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.858066+00:00
+retrieved_at: 2026-12-21T11:41:27.699664+00:00
 ---
 
 # GET /telephony/config/devices/dectNetworks/supportedDevices
@@ -30,7 +30,7 @@ Get DECT device type list with base stations and line ports supported count. Thi
 Retrieving this list requires a full or read-only administrator auth token with a scope of `spark-admin:telephony_config_read`.
 
 ## Parámetros
-- `orgId` [query] (string):
+- `orgId` [query] (string): The ID of the organization for which to retrieve the supported DECT device type list.
 
 ## Ejemplo de invocación
 ```bash

@@ -10,7 +10,7 @@ tags: Preferences
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-07T15:00:09.261962+00:00
+retrieved_at: 2026-12-21T11:41:28.968398+00:00
 ---
 
 # PUT /meetingPreferences/video

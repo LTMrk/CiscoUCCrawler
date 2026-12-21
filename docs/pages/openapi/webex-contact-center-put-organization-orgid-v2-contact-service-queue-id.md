@@ -10,7 +10,7 @@ tags: Contact Service Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.732636+00:00
+retrieved_at: 2026-12-21T11:41:28.310890+00:00
 ---
 
 # PUT /organization/{orgid}/v2/contact-service-queue/{id}

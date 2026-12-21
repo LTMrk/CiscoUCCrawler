@@ -10,7 +10,7 @@ tags: Location Call Settings:  Schedules
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.027849+00:00
+retrieved_at: 2026-12-21T11:41:27.809444+00:00
 ---
 
 # DELETE /telephony/config/locations/{locationId}/schedules/{type}/{scheduleId}

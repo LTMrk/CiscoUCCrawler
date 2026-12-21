@@ -1,10 +1,10 @@
 {
   "_schema_version": 2,
   "webex-admin.json": {
-    "actualizado": "2026-12-07T15:00:08.154095+00:00",
+    "actualizado": "2026-12-21T11:41:26.616311+00:00",
     "api": "Webex Admin",
     "api_version": "1.0.0",
-    "content_sha": "54939198a139fdcb7231aa6c9387954ac0241bc4e13af03ba365ed6d8eab76c9",
+    "content_sha": "9def7851e69ea5b69bd133a2ea178afede012e0207299899d8066fcc88708f6f",
     "deprecadas": {
       "DELETE /workspaceLocations/{locationId}": true,
       "DELETE /workspaceLocations/{locationId}/floors/{floorId}": true,
@@ -168,13 +168,13 @@
       "PUT /workspaceLocations/{locationId}": "webex-admin-put-workspacelocations-locationid",
       "PUT /workspaceLocations/{locationId}/floors/{floorId}": "webex-admin-put-workspacelocations-locationid-floors-floorid"
     },
-    "sha": "524640de5c4d08004593bb0a6a28834c84a77b0f"
+    "sha": "dbeeb1a39f6390c73e5e9dda6b152e2cf60cf388"
   },
   "webex-broadworks.json": {
-    "actualizado": "2026-11-16T12:36:50.256726+00:00",
+    "actualizado": "2026-12-21T11:41:26.853114+00:00",
     "api": "Webex Broadworks Calling",
     "api_version": "1.0.0",
-    "content_sha": "b32fc4b2ccd7e597fb4a933b12f18edca1025fa23d73061a61dc9489193a1550",
+    "content_sha": "ba889c8f24094c0ac320d9eef4de1c7269edf969e07dc1175aca87b669f67a76",
     "deprecadas": {},
     "operaciones": {
       "DELETE /broadworks/billing/reports/{id}": "webex-broadworks-delete-broadworks-billing-reports-id",
@@ -197,13 +197,13 @@
       "PUT /broadworks/subscribers/{subscriberId}": "webex-broadworks-put-broadworks-subscribers-subscriberid",
       "PUT /broadworks/workspaces/{workspaceId}": "webex-broadworks-put-broadworks-workspaces-workspaceid"
     },
-    "sha": "ab709fcec88f9c0ac4a3299be93256b122a93d32"
+    "sha": "39613b0db5801b7d6ef68c0dca3550a387d67c6c"
   },
   "webex-cloud-calling.json": {
-    "actualizado": "2026-12-14T20:40:59.217199+00:00",
+    "actualizado": "2026-12-21T11:41:27.964495+00:00",
     "api": "Webex Cloud Calling",
     "api_version": "1.0.0",
-    "content_sha": "699b54a35e67b8feafae7898284e18f49c414babe4522b36f5c90357e87f2b18",
+    "content_sha": "e21d0818f74ba68e75935d1483ab65d5296a0ee1389b2f8d4bad2fa912c67e99",
     "deprecadas": {
       "GET /people/{personId}/features/applications": true,
       "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers": true,
@@ -326,6 +326,7 @@
       "GET /devices": "webex-cloud-calling-get-devices",
       "GET /devices/{deviceId}": "webex-cloud-calling-get-devices-deviceid",
       "GET /hotdesk/sessions": "webex-cloud-calling-get-hotdesk-sessions",
+      "GET /hotdesk/sessions/{sessionId}": "webex-cloud-calling-get-hotdesk-sessions-sessionid",
       "GET /locations": "webex-cloud-calling-get-locations",
       "GET /locations/{locationId}": "webex-cloud-calling-get-locations-locationid",
       "GET /locations/{locationId}/floors": "webex-cloud-calling-get-locations-locationid-floors",
@@ -732,6 +733,7 @@
       "GET /telephony/config/people/{personId}/simultaneousRing": "webex-cloud-calling-get-telephony-config-people-personid-simultaneousring",
       "GET /telephony/config/people/{personId}/simultaneousRing/criteria/{id}": "webex-cloud-calling-get-telephony-config-people-personid-simultaneousring-criteria-id",
       "GET /telephony/config/people/{personId}/singleNumberReach": "webex-cloud-calling-get-telephony-config-people-personid-singlenumberreach",
+      "GET /telephony/config/people/{personId}/voicemailAccessLines": "webex-cloud-calling-get-telephony-config-people-personid-voicemailaccesslines",
       "GET /telephony/config/premisePstn/dialPlans": "webex-cloud-calling-get-telephony-config-premisepstn-dialplans",
       "GET /telephony/config/premisePstn/dialPlans/{dialPlanId}": "webex-cloud-calling-get-telephony-config-premisepstn-dialplans-dialplanid",
       "GET /telephony/config/premisePstn/dialPlans/{dialPlanId}/dialPatterns": "webex-cloud-calling-get-telephony-config-premisepstn-dialplans-dialplanid-dialpatterns",
@@ -862,6 +864,7 @@
       "GET /telephony/config/workspaces/{workspaceId}/simultaneousRing": "webex-cloud-calling-get-telephony-config-workspaces-workspaceid-simultaneousring",
       "GET /telephony/config/workspaces/{workspaceId}/simultaneousRing/criteria/{id}": "webex-cloud-calling-get-telephony-config-workspaces-workspaceid-simultaneousring-criteria-id",
       "GET /telephony/config/workspaces/{workspaceId}/voicemail": "webex-cloud-calling-get-telephony-config-workspaces-workspaceid-voicemail",
+      "GET /telephony/config/workspaces/{workspaceId}/voicemailAccessLines": "webex-cloud-calling-get-telephony-config-workspaces-workspaceid-voicemailaccesslines",
       "GET /telephony/pstn/locations/{locationId}/connection": "webex-cloud-calling-get-telephony-pstn-locations-locationid-connection",
       "GET /telephony/pstn/locations/{locationId}/connectionOptions": "webex-cloud-calling-get-telephony-pstn-locations-locationid-connectionoptions",
       "GET /telephony/pstn/locations/{locationId}/numbers/availableNumbers": "webex-cloud-calling-get-telephony-pstn-locations-locationid-numbers-availablenumbers",
@@ -897,6 +900,7 @@
       "POST /convergedRecordings/softDelete": "webex-cloud-calling-post-convergedrecordings-softdelete",
       "POST /devices": "webex-cloud-calling-post-devices",
       "POST /devices/activationCode": "webex-cloud-calling-post-devices-activationcode",
+      "POST /hotdesk/sessions": "webex-cloud-calling-post-hotdesk-sessions",
       "POST /locations": "webex-cloud-calling-post-locations",
       "POST /locations/{locationId}/floors": "webex-cloud-calling-post-locations-locationid-floors",
       "POST /partner/reports": "webex-cloud-calling-post-partner-reports",
@@ -1372,6 +1376,7 @@
       "PUT /telephony/config/people/{personId}/singleNumberReach": "webex-cloud-calling-put-telephony-config-people-personid-singlenumberreach",
       "PUT /telephony/config/people/{personId}/singleNumberReach/numbers/{id}": "webex-cloud-calling-put-telephony-config-people-personid-singlenumberreach-numbers-id",
       "PUT /telephony/config/people/{personId}/voicemail/passcode": "webex-cloud-calling-put-telephony-config-people-personid-voicemail-passcode",
+      "PUT /telephony/config/people/{personId}/voicemailAccessLines": "webex-cloud-calling-put-telephony-config-people-personid-voicemailaccesslines",
       "PUT /telephony/config/premisePstn/dialPlans/{dialPlanId}": "webex-cloud-calling-put-telephony-config-premisepstn-dialplans-dialplanid",
       "PUT /telephony/config/premisePstn/dialPlans/{dialPlanId}/dialPatterns": "webex-cloud-calling-put-telephony-config-premisepstn-dialplans-dialplanid-dialpatterns",
       "PUT /telephony/config/premisePstn/routeGroups/{routeGroupId}": "webex-cloud-calling-put-telephony-config-premisepstn-routegroups-routegroupid",
@@ -1448,6 +1453,7 @@
       "PUT /telephony/config/workspaces/{workspaceId}/simultaneousRing": "webex-cloud-calling-put-telephony-config-workspaces-workspaceid-simultaneousring",
       "PUT /telephony/config/workspaces/{workspaceId}/simultaneousRing/criteria/{id}": "webex-cloud-calling-put-telephony-config-workspaces-workspaceid-simultaneousring-criteria-id",
       "PUT /telephony/config/workspaces/{workspaceId}/voicemail": "webex-cloud-calling-put-telephony-config-workspaces-workspaceid-voicemail",
+      "PUT /telephony/config/workspaces/{workspaceId}/voicemailAccessLines": "webex-cloud-calling-put-telephony-config-workspaces-workspaceid-voicemailaccesslines",
       "PUT /telephony/pstn/locations/{locationId}/connection": "webex-cloud-calling-put-telephony-pstn-locations-locationid-connection",
       "PUT /telephony/pstn/locations/{locationId}/emergencyAddresses/{addressId}": "webex-cloud-calling-put-telephony-pstn-locations-locationid-emergencyaddresses-addressid",
       "PUT /telephony/pstn/numbers/{phoneNumber}/emergencyAddress": "webex-cloud-calling-put-telephony-pstn-numbers-phonenumber-emergencyaddress",
@@ -1462,13 +1468,13 @@
       "PUT /workspaces/{workspaceId}/features/outgoingPermission/accessCodes": "webex-cloud-calling-put-workspaces-workspaceid-features-outgoingpermission-accesscodes",
       "PUT /workspaces/{workspaceId}/features/outgoingPermission/autoTransferNumbers": "webex-cloud-calling-put-workspaces-workspaceid-features-outgoingpermission-autotransfernumbers"
     },
-    "sha": "8222980bbcf28d7cb7f6725a56439b3f49c5a359"
+    "sha": "f993a3254d41dd5c768023622aacce36fefb08c8"
   },
   "webex-contact-center.json": {
-    "actualizado": "2026-12-14T20:40:59.902424+00:00",
+    "actualizado": "2026-12-21T11:41:28.442298+00:00",
     "api": "Webex Contact Center",
     "api_version": "1.0.0",
-    "content_sha": "79ab4a241586ce744fe86974041f1c9714d901f9150d5bf1d4cba855266e6bbe",
+    "content_sha": "71b2d508d28b39104434066f60397380fd863730e762e844a6107006d8b8ce61",
     "deprecadas": {
       "DELETE /organization/{orgid}/address-book/{id}": true,
       "DELETE /organization/{orgid}/agent-personal-greeting/{id}": true,
@@ -2017,13 +2023,13 @@
       "PUT /v2/agents/logout": "webex-contact-center-put-v2-agents-logout",
       "PUT /v2/agents/session/state": "webex-contact-center-put-v2-agents-session-state"
     },
-    "sha": "1fc6f0161467e844fe04a7e10b2a8ac651f4c083"
+    "sha": "79a138aff3443b3d3f167219254b14d99298aca2"
   },
   "webex-device.json": {
-    "actualizado": "2026-11-16T12:36:51.391868+00:00",
+    "actualizado": "2026-12-21T11:41:28.717791+00:00",
     "api": "Webex Device",
     "api_version": "1.0.0",
-    "content_sha": "040d9030ea94595bed4d67e9291cbb5f31b71587e6ae55e0eda0411b52f1cc22",
+    "content_sha": "3b1cce9cf0d7f7a051cecf6fe04302a087985e5e1462b15615ba620a453cec29",
     "deprecadas": {
       "DELETE /workspaceLocations/{locationId}": true,
       "DELETE /workspaceLocations/{locationId}/floors/{floorId}": true,
@@ -2050,6 +2056,7 @@
       "GET /devices": "webex-device-get-devices",
       "GET /devices/{deviceId}": "webex-device-get-devices-deviceid",
       "GET /hotdesk/sessions": "webex-device-get-hotdesk-sessions",
+      "GET /hotdesk/sessions/{sessionId}": "webex-device-get-hotdesk-sessions-sessionid",
       "GET /locations": "webex-device-get-locations",
       "GET /locations/{locationId}": "webex-device-get-locations-locationid",
       "GET /locations/{locationId}/floors": "webex-device-get-locations-locationid-floors",
@@ -2104,6 +2111,7 @@
       "PATCH /devices/{deviceId}": "webex-device-patch-devices-deviceid",
       "POST /devices": "webex-device-post-devices",
       "POST /devices/activationCode": "webex-device-post-devices-activationcode",
+      "POST /hotdesk/sessions": "webex-device-post-hotdesk-sessions",
       "POST /locations": "webex-device-post-locations",
       "POST /locations/{locationId}/floors": "webex-device-post-locations-locationid-floors",
       "POST /telephony/config/devices/actions/previewApplyLineKeyTemplate/invoke": "webex-device-post-telephony-config-devices-actions-previewapplylinekeytemplate-invoke",
@@ -2139,13 +2147,13 @@
       "PUT /workspaceLocations/{locationId}/floors/{floorId}": "webex-device-put-workspacelocations-locationid-floors-floorid",
       "PUT /workspaces/{workspaceId}": "webex-device-put-workspaces-workspaceid"
     },
-    "sha": "6cd1568d6a046fc4d576229efb1b79e8feb771be"
+    "sha": "11b71774a92e772a6e40d380bc27de45329313e9"
   },
   "webex-meeting.json": {
-    "actualizado": "2026-12-07T15:00:09.315476+00:00",
+    "actualizado": "2026-12-21T11:41:29.024956+00:00",
     "api": "Webex Meetings",
     "api_version": "1.0.0",
-    "content_sha": "c1a8bd8a1f355dd79bb95fcdeecd22d4ed1bd22c46f9cf35702396d2f504b4c7",
+    "content_sha": "1e3db24bbee59f4682b266d8c7617a0e39b9bf4feed020f65f202355b0d15880",
     "deprecadas": {},
     "operaciones": {
       "DELETE /admin/meeting/config/trackingCodes/{trackingCodeId}": "webex-meeting-delete-admin-meeting-config-trackingcodes-trackingcodeid",
@@ -2272,6 +2280,7 @@
       "POST /meetingParticipants/admit": "webex-meeting-post-meetingparticipants-admit",
       "POST /meetingParticipants/callout": "webex-meeting-post-meetingparticipants-callout",
       "POST /meetingParticipants/cancelCallout": "webex-meeting-post-meetingparticipants-cancelcallout",
+      "POST /meetingParticipants/closeCaptionControls": "webex-meeting-post-meetingparticipants-closecaptioncontrols",
       "POST /meetingParticipants/query": "webex-meeting-post-meetingparticipants-query",
       "POST /meetingPreferences/schedulingOptions/delegateEmails/delete": "webex-meeting-post-meetingpreferences-schedulingoptions-delegateemails-delete",
       "POST /meetingPreferences/schedulingOptions/delegateEmails/insert": "webex-meeting-post-meetingpreferences-schedulingoptions-delegateemails-insert",
@@ -2320,13 +2329,13 @@
       "PUT /people/{personId}": "webex-meeting-put-people-personid",
       "PUT /webhooks/{webhookId}": "webex-meeting-put-webhooks-webhookid"
     },
-    "sha": "258d733992433d480ec5b1d6a4473ff6c6b77f0c"
+    "sha": "74bac1ee31d9e4c388d45f508a62b0dad61d8de3"
   },
   "webex-messaging.json": {
-    "actualizado": "2026-12-14T20:41:00.224914+00:00",
+    "actualizado": "2026-12-21T11:41:29.264072+00:00",
     "api": "Webex Messaging",
     "api_version": "1.0.0",
-    "content_sha": "b0204f6e64e618ff1135b4eef867a8e49a372ace0697b82d24e700dae99ab2da",
+    "content_sha": "96647027c52d73dd03907052e65f025cce7007ac9230eaa228235e80942c98ed",
     "deprecadas": {
       "GET /rooms/{roomId}/meetingInfo": true
     },
@@ -2395,24 +2404,24 @@
       "PUT /teams/{teamId}": "webex-messaging-put-teams-teamid",
       "PUT /webhooks/{webhookId}": "webex-messaging-put-webhooks-webhookid"
     },
-    "sha": "ce40fbdebf304bd903912b36c98784705b1a878e"
+    "sha": "72140ddd1b78076c598e082a0ba6182daf210a7b"
   },
   "webex-ucm.json": {
-    "actualizado": "2026-11-16T12:36:51.790595+00:00",
+    "actualizado": "2026-12-21T11:41:29.459069+00:00",
     "api": "Webex for UCM",
     "api_version": "1.0.0",
-    "content_sha": "a11a6cc84ad21a7decb3d1d2072aced6902ab6cbfd081d3ae442da8b495cd377",
+    "content_sha": "4e479f1fe2e515fec64a854bf27f2c2085955736cc955df47fcb728ad50a1325",
     "deprecadas": {},
     "operaciones": {
       "GET /telephony/config/callingProfiles": "webex-ucm-get-telephony-config-callingprofiles"
     },
-    "sha": "c32cc5e8db74fa3152ff3ad190b3ce517935b75b"
+    "sha": "7718cdaeb602d6ac40d4dd590e8d42a3e6a2c47d"
   },
   "webex-wholesale.json": {
-    "actualizado": "2026-11-16T12:36:51.895532+00:00",
+    "actualizado": "2026-12-21T11:41:29.644939+00:00",
     "api": "Webex Wholesale",
     "api_version": "1.0.0",
-    "content_sha": "1015478585ee29637b288b4acdf0aacc169637f2c04e8eb83c60e38b921849a0",
+    "content_sha": "7f51ce45bfc1f14393d9548619343645f52f6e11592580298ab20743eacf496d",
     "deprecadas": {},
     "operaciones": {
       "DELETE /wholesale/billing/reports/{id}": "webex-wholesale-delete-wholesale-billing-reports-id",
@@ -2434,6 +2443,6 @@
       "PUT /wholesale/customers/{customerId}": "webex-wholesale-put-wholesale-customers-customerid",
       "PUT /wholesale/subscribers/{subscriberId}": "webex-wholesale-put-wholesale-subscribers-subscriberid"
     },
-    "sha": "bccd9f75dfe57fb28be37347d0d4f41a905d635c"
+    "sha": "ba0e3c46e325d656d2a4cb3c186a45d7521bc9e9"
   }
 }

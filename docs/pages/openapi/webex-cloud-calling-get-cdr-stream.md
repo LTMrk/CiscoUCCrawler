@@ -10,7 +10,7 @@ tags: Reports: Detailed Call History
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.062119+00:00
+retrieved_at: 2026-12-21T11:41:27.836178+00:00
 ---
 
 # GET /cdr_stream

@@ -10,7 +10,7 @@ tags: Messages
 deprecated: false
 scopes: spark:all, spark:messages_write
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:41:00.210517+00:00
+retrieved_at: 2026-12-21T11:41:29.251605+00:00
 ---
 
 # POST /messages

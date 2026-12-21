@@ -10,7 +10,7 @@ tags: Features: Hot Desking Sign-in via Voice Portal
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.954729+00:00
+retrieved_at: 2026-12-21T11:41:27.771427+00:00
 ---
 
 # PUT /telephony/config/locations/{locationId}/features/hotDesking

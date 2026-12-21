@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.370498+00:00
+retrieved_at: 2026-12-21T11:41:28.657334+00:00
 ---
 
 # GET /telephony/config/jobs/devices/rebuildPhones/{jobId}

@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-byova-gateway-python/blob/main/audio/
 repo: webex/webex-byova-gateway-python
 ruta: audio/README.md
 licencia: NOASSERTION
-retrieved_at: 2026-08-24T09:10:40.738162+00:00
+retrieved_at: 2026-12-21T11:41:45.552015+00:00
 ---
 
 # webex-byova-gateway-python — audio/README.md
@@ -81,6 +81,9 @@ audio/
 - **Language Indicators**: Add language codes for multi-language support
 
 ## Configuration
+
+The Local Audio diagnostic prompts `no-input.wav`, `lookup-found.wav`, and
+`lookup-unavailable.wav` are synthesized with Flite and shipped as 8 kHz mono PCM WAV.
 
 Audio files are configured in the main `config.yaml`:
 

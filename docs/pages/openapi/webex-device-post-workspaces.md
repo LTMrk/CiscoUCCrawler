@@ -10,7 +10,7 @@ tags: Workspaces
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.387704+00:00
+retrieved_at: 2026-12-21T11:41:28.713633+00:00
 ---
 
 # POST /workspaces
@@ -44,7 +44,7 @@ The `locationId`, `workspaceLocationId`, `floorId`, `indoorNavigation`, `capacit
 - `workspaceLocationId` (string): Legacy workspace location ID associated with the workspace. Prefer `locationId`.
 - `floorId` (string): Floor associated with the workspace.
 - `capacity` (number): How many people the workspace is suitable for. If set, must be 0 or higher.
-- `type` (string): The type that best describes the workspace.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, other.
+- `type` (string): The type that best describes the workspace.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `trainingRoom` - Classroom-style training.  * `auditorium` - Large audience presentations.  * `homeOffice` - Workspace in a private home.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, trainingRoom, auditorium, homeOffice, other.
 - `sipAddress` (string): The `sipAddress` field can only be provided when calling type is `thirdPartySipCalling`.
 - `calling` (object): Calling.
   - `type` (string): The calling type that is supported on the workspace.  * `freeCalling` - Free Calling (Default).  * `hybridCalling` - Hybrid Calling.  * `webexCalling` - Webex Calling.  * `webexEdgeForDevices` - Webex Edge For Devices.  * `thirdPartySipCalling` - Third-party SIP URI.  * `none` - No Calling. Valores: freeCalling, hybridCalling, webexCalling, webexEdgeForDevices, thirdPartySipCalling, none.
@@ -68,6 +68,10 @@ The `locationId`, `workspaceLocationId`, `floorId`, `indoorNavigation`, `capacit
 - `supportedDevices` (string): The supported devices for the workspace. Default is `collaborationDevices`.  * `collaborationDevices` - Workspace supports collaboration devices.  * `phones` - Workspace supports MPP phones. Valores: collaborationDevices, phones.
 - `indoorNavigation` (object): Indoor navigation configuration.
   - `url` (string): URL of a map locating the workspace.
+- `dimensions` (object): Physical dimensions of the workspace, in centimeters. `width`, `length` and `height` must all be set.
+  - `width` (integer): Width of the camera wall, in centimeters.
+  - `length` (integer): Distance from the camera wall to the opposite wall, in centimeters.
+  - `height` (integer): Floor to ceiling height, in centimeters.
 
 ### Ejemplo — petición
 ```json
@@ -127,7 +131,7 @@ curl -X POST '/workspaces' \
 - `floorId` (string): Floor associated with the workspace.
 - `displayName` (string): A friendly name for the workspace.
 - `capacity` (number): How many people the workspace is suitable for.
-- `type` (string): The workspace type.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, other.
+- `type` (string): The workspace type.  * `notSet` - No workspace type set.  * `focus` - High concentration.  * `huddle` - Brainstorm/collaboration.  * `meetingRoom` - Dedicated meeting space.  * `open` - Unstructured agile.  * `desk` - Individual.  * `trainingRoom` - Classroom-style training.  * `auditorium` - Large audience presentations.  * `homeOffice` - Workspace in a private home.  * `other` - Unspecified. Valores: notSet, focus, huddle, meetingRoom, open, desk, trainingRoom, auditorium, homeOffice, other.
 - `sipAddress` (string): `SipUrl` to call all the devices associated with the workspace.
 - `created` (string): The date and time that the workspace was registered, in ISO8601 format.
 - `calling` (object): Calling type.

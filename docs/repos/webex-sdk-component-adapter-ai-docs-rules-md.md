@@ -4,7 +4,7 @@ source_url: https://github.com/webex/sdk-component-adapter/blob/master/ai-docs/R
 repo: webex/sdk-component-adapter
 ruta: ai-docs/RULES.md
 licencia: MIT
-retrieved_at: 2026-09-07T10:28:56.087956+00:00
+retrieved_at: 2026-12-21T11:41:42.076735+00:00
 ---
 
 # sdk-component-adapter — ai-docs/RULES.md
@@ -85,7 +85,7 @@ Descripcion del repositorio: JS SDK Adapter implementation for Webex Components 
 
 ## Secrets
 
-- `.env*` gitignored. CI uses project env configuration for release tokens (CircleCI contexts — not documented here).
+- Keep local test credentials in the gitignored `.env` file. In GitHub Actions, pass them to the Cypress test step through repository or organization secrets.
 
 ## Maintenance
 

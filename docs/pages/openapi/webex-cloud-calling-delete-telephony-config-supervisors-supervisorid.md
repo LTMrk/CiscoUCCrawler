@@ -10,7 +10,7 @@ tags: Features:  Call Queue
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.928282+00:00
+retrieved_at: 2026-12-21T11:41:27.751592+00:00
 ---
 
 # DELETE /telephony/config/supervisors/{supervisorId}

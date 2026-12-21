@@ -10,7 +10,7 @@ tags: Features:  Call Park
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.909731+00:00
+retrieved_at: 2026-12-21T11:41:27.735808+00:00
 ---
 
 # DELETE /telephony/config/locations/{locationId}/callParks/{callParkId}

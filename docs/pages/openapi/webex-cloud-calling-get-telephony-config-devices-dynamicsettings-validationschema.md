@@ -10,7 +10,7 @@ tags: Beta Device Call Settings With Dynamic Device Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.865782+00:00
+retrieved_at: 2026-12-21T11:41:27.706049+00:00
 ---
 
 # GET /telephony/config/devices/dynamicSettings/validationSchema

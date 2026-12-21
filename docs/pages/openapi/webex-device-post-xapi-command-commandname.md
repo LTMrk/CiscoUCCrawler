@@ -10,7 +10,7 @@ tags: xAPI
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-11-16T12:36:51.390308+00:00
+retrieved_at: 2026-12-21T11:41:28.716220+00:00
 ---
 
 # POST /xapi/command/{commandName}

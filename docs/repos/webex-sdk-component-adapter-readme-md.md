@@ -4,7 +4,7 @@ source_url: https://github.com/webex/sdk-component-adapter/blob/master/README.md
 repo: webex/sdk-component-adapter
 ruta: README.md
 licencia: MIT
-retrieved_at: 2026-08-24T09:09:45.174752+00:00
+retrieved_at: 2026-12-21T11:41:41.103064+00:00
 ---
 
 # sdk-component-adapter — README.md
@@ -15,8 +15,8 @@ Descripcion del repositorio: JS SDK Adapter implementation for Webex Components 
 <h1 align='center' style='border-bottom: none;'>Webex SDK Component Adapter</h1>
 <h3 align='center'>Webex adapter to share SDK data with the <a href="https://github.com/webex/components">components</a></h3>
 <p align='center'>
-<a href='https://circleci.com/gh/webex/sdk-component-adapter'>
-    <img alt='CircleCI' src='https://circleci.com/gh/webex/sdk-component-adapter.svg?style=shield'>
+<a href='https://github.com/webex/sdk-component-adapter/actions/workflows/npm-publish.yml'>
+    <img alt='SDK Component Adapter CI' src='https://github.com/webex/sdk-component-adapter/actions/workflows/npm-publish.yml/badge.svg?branch=master'>
   </a>
   <a href='https://www.npmjs.com/package/@webex/sdk-component-adapter'>
     <img alt='npm latest version' src='https://img.shields.io/npm/v/@webex/sdk-component-adapter?label=npm%40latest'>

@@ -10,7 +10,7 @@ tags: Device Call Settings With Device Dynamic Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.866187+00:00
+retrieved_at: 2026-12-21T11:41:27.706354+00:00
 ---
 
 # GET /telephony/config/devices/dynamicSettings/settingsGroups

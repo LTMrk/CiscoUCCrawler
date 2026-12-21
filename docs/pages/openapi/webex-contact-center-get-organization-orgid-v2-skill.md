@@ -10,7 +10,7 @@ tags: Skill
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.789391+00:00
+retrieved_at: 2026-12-21T11:41:28.358950+00:00
 ---
 
 # GET /organization/{orgid}/v2/skill
@@ -34,7 +34,7 @@ Retrieve a list of Skills in a given organization.
 - `page` [query] (integer): Defines the number of displayed page. The page number starts from 0. Por defecto: 0.
 - `pageSize` [query] (integer): Defines the number of items to be displayed on a page. If the number specified is more than allowed max page size, the API will automatically adjust the page size to the max page size. Por defecto: 100.
 - `singleObjectResponse` [query] (boolean): Specify whether to include array fields in the response. This query parameter should be used only when the response contains a single record. It is not supported for responses with multiple objects and throws an exception. Por defecto: False.
-- `include` [query] (string): Fetch array fields on demand only. Supported array fields are enumSkillValues.
+- `include` [query] (string): Comma-separated array fields to include in the Get All response. Supported field: enumSkillValues.
 
 ## Ejemplo de invocación
 ```bash

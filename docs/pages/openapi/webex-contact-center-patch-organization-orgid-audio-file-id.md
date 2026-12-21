@@ -10,7 +10,7 @@ tags: Audio Files
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.708400+00:00
+retrieved_at: 2026-12-21T11:41:28.285885+00:00
 ---
 
 # PATCH /organization/{orgid}/audio-file/{id}

@@ -10,7 +10,7 @@ tags: Device Call Settings
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.858463+00:00
+retrieved_at: 2026-12-21T11:41:27.699951+00:00
 ---
 
 # POST /telephony/config/devices/actions/validateMacs/invoke

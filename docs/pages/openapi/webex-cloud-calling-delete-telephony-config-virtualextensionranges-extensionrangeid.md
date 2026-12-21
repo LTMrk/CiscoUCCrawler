@@ -10,7 +10,7 @@ tags: Features: Virtual Extensions
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.002864+00:00
+retrieved_at: 2026-12-21T11:41:27.788932+00:00
 ---
 
 # DELETE /telephony/config/virtualExtensionRanges/{extensionRangeId}

@@ -10,7 +10,7 @@ tags: Estimated Wait Time
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:59.820933+00:00
+retrieved_at: 2026-12-21T11:41:28.388962+00:00
 ---
 
 # GET /v1/ewt

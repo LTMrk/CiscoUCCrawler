@@ -10,7 +10,7 @@ tags: Features:  Auto Attendant
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.908794+00:00
+retrieved_at: 2026-12-21T11:41:27.735016+00:00
 ---
 
 # GET /telephony/config/locations/{locationId}/autoAttendants/faxMessage/availableNumbers

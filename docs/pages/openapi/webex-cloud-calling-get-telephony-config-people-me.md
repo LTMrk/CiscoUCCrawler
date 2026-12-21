@@ -10,7 +10,7 @@ tags: Call Settings For Me
 deprecated: false
 scopes: 
 license: CC-BY-4.0
-retrieved_at: 2026-12-14T20:40:58.776616+00:00
+retrieved_at: 2026-12-21T11:41:27.634781+00:00
 ---
 
 # GET /telephony/config/people/me
@@ -63,9 +63,9 @@ curl -X GET '/telephony/config/people/me' \
     - `firstName` (string) (**requerido**): Last name of device owner.
     - `type` (string) (**requerido**): * `PEOPLE` - Indicates the associated member is a person.  * `PLACE` - Indicates the associated member is a workspace. Valores: PEOPLE, PLACE.
   - `activationState` (string) (**requerido**): * `ACTIVATING` - Device is activating using an activation code.  * `ACTIVATED` - Device has been activated using an activation code.  * `DEACTIVATED` - Device has not been activated using an activation code. Valores: ACTIVATING, ACTIVATED, DEACTIVATED.
-- `location` (object) (**requerido**):
-  - `id` (string): The ID of the location.
-  - `name` (string): The name of the location.
+- `location` (object) (**requerido**): Location details of the feature.
+  - `id` (string) (**requerido**): Unique identifier for the location.
+  - `name` (string) (**requerido**): Name of the location.
 - `receptionistUrl` (string) (**requerido**): URL for the receptionist console.
 - `callingHostUrl` (string) (**requerido**): URL for the calling host.
 - `attendantConsoleUrl` (string) (**requerido**): URL for the attendant console.
