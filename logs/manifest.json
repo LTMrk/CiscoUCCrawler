@@ -113861,6 +113861,16 @@
       "status": "failed",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-3-6/p780_b_7800mpp-rn-1136.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-3-6-p780-b-7800mpp-rn-1136-epub-40341492a3",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:06.476138+00:00",
+      "last_seen": "2026-12-21T12:03:06.476150+00:00",
+      "next_check": "2026-12-22T12:03:06.476153+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-3-6/p780_b_7800mpp-rn-1136.html": {
       "content_sha": "505be3b3c89f169ae5ee2c0a1d5fa911ecf04266ca26ff7f3dbbf061abcd844b",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-3-6-p780-b-7800mpp-rn-1136-html-6a459a20d3",
@@ -113872,6 +113882,26 @@
       "last_seen": "2026-09-30T19:54:07.645527+00:00",
       "next_check": "2026-10-01T19:54:07.645527+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-3-6/p780_b_7800mpp-rn-1136.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-3-6-p780-b-7800mpp-rn-1136-mobi-1eafc30679",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:10.318823+00:00",
+      "last_seen": "2026-12-21T12:03:10.318842+00:00",
+      "next_check": "2026-12-22T12:03:10.318847+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-3-7/p780_b_cisco-ip-phone-7800-series.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-3-7-p780-b-cisco-ip-phone-7800-series-epub-ddd96ab200",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:14.675150+00:00",
+      "last_seen": "2026-12-21T12:03:14.675162+00:00",
+      "next_check": "2026-12-22T12:03:14.675166+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-3-7/p780_b_cisco-ip-phone-7800-series.html": {
@@ -113887,6 +113917,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/11-3-7/p780_b_cisco-ip-phone-7800-series.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-11-3-7-p780-b-cisco-ip-phone-7800-series-mobi-52fa9d99c1",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:19.076804+00:00",
+      "last_seen": "2026-12-21T12:03:19.076816+00:00",
+      "next_check": "2026-12-22T12:03:19.076820+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-1/p780_b_7800mpp-rn-1201.html": {
       "content_sha": "074fc0dc7a668d3bc9afed8fa4d1245ca5088b2a439af961a87eaea8652b71c5",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-1-p780-b-7800mpp-rn-1201-html-0108a276ca",
@@ -113898,6 +113938,16 @@
       "last_seen": "2026-09-30T19:54:16.226007+00:00",
       "next_check": "2026-10-01T19:54:16.226007+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-2/p780_b_7800mpp-rn-1202.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-2-p780-b-7800mpp-rn-1202-epub-50b8890460",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:23.261351+00:00",
+      "last_seen": "2026-12-21T12:03:23.261366+00:00",
+      "next_check": "2026-12-22T12:03:23.261371+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-2/p780_b_7800mpp-rn-1202.html": {
@@ -113913,6 +113963,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-2/p780_b_7800mpp-rn-1202.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-2-p780-b-7800mpp-rn-1202-mobi-8d3122883e",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:27.486875+00:00",
+      "last_seen": "2026-12-21T12:03:27.486886+00:00",
+      "next_check": "2026-12-22T12:03:27.486889+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-3/p780_b_7800mpp-rn-1203.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-3-p780-b-7800mpp-rn-1203-epub-72cdb9acf0",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:31.982473+00:00",
+      "last_seen": "2026-12-21T12:03:31.982488+00:00",
+      "next_check": "2026-12-22T12:03:31.982493+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-3/p780_b_7800mpp-rn-1203.html": {
       "content_sha": "27b15d0c796114b473d93231bbdd6864c439e7f4d4da9239b11aa0e545d982f4",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-3-p780-b-7800mpp-rn-1203-html-97f344f268",
@@ -113926,6 +113996,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-3/p780_b_7800mpp-rn-1203.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-3-p780-b-7800mpp-rn-1203-mobi-beea48c849",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:36.143568+00:00",
+      "last_seen": "2026-12-21T12:03:36.143582+00:00",
+      "next_check": "2026-12-22T12:03:36.143587+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-4/pa2d_b_7800mpp-rn-1204.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-4-pa2d-b-7800mpp-rn-1204-epub-81aa8f07b0",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:40.439817+00:00",
+      "last_seen": "2026-12-21T12:03:40.439830+00:00",
+      "next_check": "2026-12-22T12:03:40.439835+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-4/pa2d_b_7800mpp-rn-1204.html": {
       "content_sha": "68eb91ab6cc7d29676e53c7e306d69eacb7e0a063e8b720b0d6b46560673ca21",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-4-pa2d-b-7800mpp-rn-1204-html-377633471f",
@@ -113937,6 +114027,16 @@
       "last_seen": "2026-09-30T19:54:29.215290+00:00",
       "next_check": "2026-10-01T19:54:29.215290+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-4/pa2d_b_7800mpp-rn-1204.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-4-pa2d-b-7800mpp-rn-1204-mobi-594ce9077b",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:03:44.735891+00:00",
+      "last_seen": "2026-12-21T12:03:44.735902+00:00",
+      "next_check": "2026-12-22T12:03:44.735905+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-4sr1/pa2d_b_7800mpp-rn-1204sr1.html": {
@@ -190586,5 +190686,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-21T12:01:26.698193+00:00"
+  "updated_at": "2026-12-21T12:03:44.813553+00:00"
 }
