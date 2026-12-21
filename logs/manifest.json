@@ -114039,6 +114039,16 @@
       "status": "failed",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-4sr1/pa2d_b_7800mpp-rn-1204sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-4sr1-pa2d-b-7800mpp-rn-1204sr1-epub-184ecd98e3",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:05:35.584686+00:00",
+      "last_seen": "2026-12-21T12:05:35.584699+00:00",
+      "next_check": "2026-12-22T12:05:35.584702+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-4sr1/pa2d_b_7800mpp-rn-1204sr1.html": {
       "content_sha": "af35be2eeab369786d17251ad7b25ab9ce1f91e38376e8fd7e0e6e77b12c7542",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-4sr1-pa2d-b-7800mpp-rn-1204sr1-html-705dcb44ee",
@@ -114052,6 +114062,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-4sr1/pa2d_b_7800mpp-rn-1204sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-4sr1-pa2d-b-7800mpp-rn-1204sr1-mobi-59989bdb69",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:05:39.540241+00:00",
+      "last_seen": "2026-12-21T12:05:39.540260+00:00",
+      "next_check": "2026-12-22T12:05:39.540264+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-5/pa2d_b_7800mpp-rn-1205.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-5-pa2d-b-7800mpp-rn-1205-epub-155f6e22b5",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:05:43.638656+00:00",
+      "last_seen": "2026-12-21T12:05:43.638669+00:00",
+      "next_check": "2026-12-22T12:05:43.638672+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-5/pa2d_b_7800mpp-rn-1205.html": {
       "content_sha": "131f8291d1d60e62247fb75500797e69cfe2b45f74c913fca064cd236d603564",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-5-pa2d-b-7800mpp-rn-1205-html-85a8a8ef68",
@@ -114063,6 +114093,16 @@
       "last_seen": "2026-09-30T19:54:37.007149+00:00",
       "next_check": "2026-10-01T19:54:37.007149+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-5/pa2d_b_7800mpp-rn-1205.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7800-firmware-12-0-5-pa2d-b-7800mpp-rn-1205-mobi-a0c965c5c0",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:05:47.926421+00:00",
+      "last_seen": "2026-12-21T12:05:47.926435+00:00",
+      "next_check": "2026-12-22T12:05:47.926438+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/firmware/12-0-5sr1/pa2d_b_7800mpp-rn-1205sr1.html": {
@@ -114187,10 +114227,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-english-ag-cs78-b-7832-mpp-ag-new-html-9a7c322252",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:57:29.565241+00:00",
-      "last_seen": "2026-09-27T10:57:29.565241+00:00",
-      "next_check": "2026-09-29T10:57:29.565241+00:00",
+      "last_seen": "2026-12-21T12:05:55.390233+00:00",
+      "next_check": "2026-12-25T12:05:55.390233+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/english/AG/cs78_b_7832-mpp-ag_new/cs78_b_7832-mpp-adminguide_appendix_010011.html": {
       "content_sha": "32cafeb23c5e783d199ea6baf10c221ee45cc08bc88190ec51d4a7261a53ed56",
@@ -114465,6 +114505,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/english/userguide/cs78_b_conference_7832-mpp-ug.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-english-userguide-cs78-b-conference-7832-mpp-ug-epub-e1ce4b9de7",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:05:56.616837+00:00",
+      "last_seen": "2026-12-21T12:05:56.616856+00:00",
+      "next_check": "2026-12-22T12:05:56.616860+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/english/userguide/cs78_b_conference_7832-mpp-ug.html": {
       "content_sha": "012ac6625a0ba0e1dd87e60ffbdea47f62e9a4d300c058884d11469c9c205399",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-english-userguide-cs78-b-conference-7832-mpp-ug-html-c772cf3791",
@@ -114477,6 +114527,16 @@
       "next_check": "2026-10-01T13:32:21.821578+00:00",
       "status": "active",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/english/userguide/cs78_b_conference_7832-mpp-ug.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-english-userguide-cs78-b-conference-7832-mpp-ug-mobi-b66c824d65",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:06:00.815132+00:00",
+      "last_seen": "2026-12-21T12:06:00.815149+00:00",
+      "next_check": "2026-12-22T12:06:00.815153+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/english/userguide/cs78_b_conference_7832-mpp-ug/cs78_b_conference_7832-mpp-ug_chapter_00.html": {
       "content_sha": "25b6fd28995b11021a69e228813506b6e1737cbda7e6317a1a1776759a970a9c",
@@ -114569,6 +114629,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/11-1-1/cs78_b_mpp-rns-7832-11_1_1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-11-1-1-cs78-b-mpp-rns-7832-11-1-1-epub-47e4f91ee5",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:06:04.939813+00:00",
+      "last_seen": "2026-12-21T12:06:04.939829+00:00",
+      "next_check": "2026-12-22T12:06:04.939833+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/11-1-1/cs78_b_mpp-rns-7832-11_1_1.html": {
       "content_sha": "8555ed03fe1fadc44b12d5091a395b183fa66ca1a98f44b35411b0b9cc011c96",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-11-1-1-cs78-b-mpp-rns-7832-11-1-1-html-4ebe59a887",
@@ -114580,6 +114650,26 @@
       "last_seen": "2026-09-30T19:56:48.807640+00:00",
       "next_check": "2026-10-01T19:56:48.807640+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/11-1-1/cs78_b_mpp-rns-7832-11_1_1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-11-1-1-cs78-b-mpp-rns-7832-11-1-1-mobi-129d6c50bd",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:06:08.980107+00:00",
+      "last_seen": "2026-12-21T12:06:08.980124+00:00",
+      "next_check": "2026-12-22T12:06:08.980129+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/11-1-1sr1/cs78_b_release_notes_for_7832mpp_110101sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-11-1-1sr1-cs78-b-release-notes-for-7832mpp-110101sr-ef4496855b",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T12:06:13.153138+00:00",
+      "last_seen": "2026-12-21T12:06:13.153151+00:00",
+      "next_check": "2026-12-22T12:06:13.153153+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/11-1-1sr1/cs78_b_release_notes_for_7832mpp_110101sr1.html": {
@@ -190686,5 +190776,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-21T12:03:44.813553+00:00"
+  "updated_at": "2026-12-21T12:06:13.225351+00:00"
 }
