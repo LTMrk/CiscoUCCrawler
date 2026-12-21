@@ -111845,6 +111845,16 @@
       "status": "failed",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-2-3sr1/p680_b_6800-mpp-rn-1123sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-2-3sr1-p680-b-6800-mpp-rn-1123sr1-epub-f56f1da5d5",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:45:51.725649+00:00",
+      "last_seen": "2026-12-21T11:45:51.725660+00:00",
+      "next_check": "2026-12-22T11:45:51.725663+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-2-3sr1/p680_b_6800-mpp-rn-1123sr1.html": {
       "content_sha": "b28c6e828c17380b2d48aaa92a397d1846e08662365c5cd9f1dd85582b9d8e65",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-2-3sr1-p680-b-6800-mpp-rn-1123sr1-html-a5cf1142a7",
@@ -111856,6 +111866,26 @@
       "last_seen": "2026-09-30T19:45:48.149037+00:00",
       "next_check": "2026-10-01T19:45:48.149037+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-2-3sr1/p680_b_6800-mpp-rn-1123sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-2-3sr1-p680-b-6800-mpp-rn-1123sr1-mobi-a93e1262bc",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:45:55.787712+00:00",
+      "last_seen": "2026-12-21T11:45:55.787729+00:00",
+      "next_check": "2026-12-22T11:45:55.787735+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-2-4/ip66_b_release-notes-6861mpp-1124.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-2-4-ip66-b-release-notes-6861mpp-1124-epub-f40934c38d",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:45:59.956255+00:00",
+      "last_seen": "2026-12-21T11:45:59.956268+00:00",
+      "next_check": "2026-12-22T11:45:59.956274+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-2-4/ip66_b_release-notes-6861mpp-1124.html": {
@@ -111871,6 +111901,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-2-4/ip66_b_release-notes-6861mpp-1124.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-2-4-ip66-b-release-notes-6861mpp-1124-mobi-26456c81a3",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:46:04.318935+00:00",
+      "last_seen": "2026-12-21T11:46:04.318948+00:00",
+      "next_check": "2026-12-22T11:46:04.318951+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1/p680_b_6800mpp_rn-1131.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1-p680-b-6800mpp-rn-1131-epub-6e2ea4532a",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:46:08.729819+00:00",
+      "last_seen": "2026-12-21T11:46:08.729832+00:00",
+      "next_check": "2026-12-22T11:46:08.729836+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1/p680_b_6800mpp_rn-1131.html": {
       "content_sha": "516b4de7196240e509a086ec53293865c3076517fe220659463b2a6f985631f3",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1-p680-b-6800mpp-rn-1131-html-22fb9b4d24",
@@ -111882,6 +111932,26 @@
       "last_seen": "2026-09-30T19:45:57.199842+00:00",
       "next_check": "2026-10-01T19:45:57.199842+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1/p680_b_6800mpp_rn-1131.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1-p680-b-6800mpp-rn-1131-mobi-0824786255",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:46:12.837090+00:00",
+      "last_seen": "2026-12-21T11:46:12.837106+00:00",
+      "next_check": "2026-12-22T11:46:12.837110+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1_6871/ip67_b_6871-rn-1131.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1-6871-ip67-b-6871-rn-1131-epub-d1e04b7ca8",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:46:17.085897+00:00",
+      "last_seen": "2026-12-21T11:46:17.085909+00:00",
+      "next_check": "2026-12-22T11:46:17.085911+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1_6871/ip67_b_6871-rn-1131.html": {
@@ -111897,6 +111967,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1_6871/ip67_b_6871-rn-1131.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1-6871-ip67-b-6871-rn-1131-mobi-81541d829c",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:46:21.399475+00:00",
+      "last_seen": "2026-12-21T11:46:21.399488+00:00",
+      "next_check": "2026-12-22T11:46:21.399491+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1sr1/p680_b_6800mpp-rn-1131sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1sr1-p680-b-6800mpp-rn-1131sr1-epub-381f7a9942",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:46:25.641692+00:00",
+      "last_seen": "2026-12-21T11:46:25.641704+00:00",
+      "next_check": "2026-12-22T11:46:25.641707+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1sr1/p680_b_6800mpp-rn-1131sr1.html": {
       "content_sha": "fc59e024f6caee288be05b8c528fa2ed47496c7bdb1f4b7d9d1571eba8e8fe25",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1sr1-p680-b-6800mpp-rn-1131sr1-html-2c352bb27d",
@@ -111908,6 +111998,16 @@
       "last_seen": "2026-09-30T19:46:05.806257+00:00",
       "next_check": "2026-10-01T19:46:05.806257+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1sr1/p680_b_6800mpp-rn-1131sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-6800-firmware-11-3-1sr1-p680-b-6800mpp-rn-1131sr1-mobi-dd0015dfaf",
+      "fail_count": 1,
+      "first_seen": "2026-12-21T11:46:29.684364+00:00",
+      "last_seen": "2026-12-21T11:46:29.684379+00:00",
+      "next_check": "2026-12-22T11:46:29.684383+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/6800/firmware/11-3-1sr2/p680_b_6800mpp-rn-1131sr2.html": {
@@ -189906,5 +190006,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-21T11:43:59.856497+00:00"
+  "updated_at": "2026-12-21T11:46:29.760249+00:00"
 }
