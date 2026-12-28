@@ -117606,6 +117606,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-2/cs88_b_8832mpp-rn-1132.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-2-cs88-b-8832mpp-rn-1132-mobi-cdbc8b379e",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:22:42.538425+00:00",
+      "last_seen": "2026-12-28T13:22:42.538437+00:00",
+      "next_check": "2026-12-29T13:22:42.538440+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-3/cs88_b_8832mpp-rn-1133.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-3-cs88-b-8832mpp-rn-1133-epub-8e9336908e",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:22:46.236662+00:00",
+      "last_seen": "2026-12-28T13:22:46.238400+00:00",
+      "next_check": "2026-12-29T13:22:46.238412+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-3/cs88_b_8832mpp-rn-1133.html": {
       "content_sha": "8bba910411394e4eaae54966c50f71b2982607ed0ab33e7c008af2019d6a0062",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-3-cs88-b-8832mpp-rn-1133-html-6363e33a61",
@@ -117617,6 +117637,26 @@
       "last_seen": "2026-09-30T20:07:41.647655+00:00",
       "next_check": "2026-10-01T20:07:41.647655+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-3/cs88_b_8832mpp-rn-1133.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-3-cs88-b-8832mpp-rn-1133-mobi-2a0dd48dfa",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:22:50.587295+00:00",
+      "last_seen": "2026-12-28T13:22:50.587307+00:00",
+      "next_check": "2026-12-29T13:22:50.587312+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-4/cs88_b_8832mpp-rn-1134.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-4-cs88-b-8832mpp-rn-1134-epub-2c6f0e8560",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:22:54.696562+00:00",
+      "last_seen": "2026-12-28T13:22:54.696572+00:00",
+      "next_check": "2026-12-29T13:22:54.696576+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-4/cs88_b_8832mpp-rn-1134.html": {
@@ -117632,6 +117672,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-4/cs88_b_8832mpp-rn-1134.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-4-cs88-b-8832mpp-rn-1134-mobi-aca42788f4",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:22:58.691300+00:00",
+      "last_seen": "2026-12-28T13:22:58.691312+00:00",
+      "next_check": "2026-12-29T13:22:58.691315+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-5/cs88_b_8832mpp-rn-1135.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-5-cs88-b-8832mpp-rn-1135-epub-84e50ec8ab",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:23:03.080027+00:00",
+      "last_seen": "2026-12-28T13:23:03.080040+00:00",
+      "next_check": "2026-12-29T13:23:03.080045+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-5/cs88_b_8832mpp-rn-1135.html": {
       "content_sha": "6ccf4b9d15aa4c791bca601e22bab68a4e7f05e22ae81c447550cd567dfa5788",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-5-cs88-b-8832mpp-rn-1135-html-39646661a4",
@@ -117645,6 +117705,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-5/cs88_b_8832mpp-rn-1135.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-5-cs88-b-8832mpp-rn-1135-mobi-f84f5743e5",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:23:07.411517+00:00",
+      "last_seen": "2026-12-28T13:23:07.411529+00:00",
+      "next_check": "2026-12-29T13:23:07.411532+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-6/cs88_b_8832mpp-rn-1136.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-6-cs88-b-8832mpp-rn-1136-epub-20c256bc1e",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:23:11.719433+00:00",
+      "last_seen": "2026-12-28T13:23:11.719444+00:00",
+      "next_check": "2026-12-29T13:23:11.719448+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-6/cs88_b_8832mpp-rn-1136.html": {
       "content_sha": "280f85f8c89cadb2e2cb9c563a6ec0fe85cf7e49b7e706fb327a749d24c1bcc2",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-6-cs88-b-8832mpp-rn-1136-html-ad3ae4d82d",
@@ -117656,6 +117736,26 @@
       "last_seen": "2026-09-30T20:07:54.374566+00:00",
       "next_check": "2026-10-01T20:07:54.374566+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-6/cs88_b_8832mpp-rn-1136.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-6-cs88-b-8832mpp-rn-1136-mobi-26171c3ccf",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:23:16.124326+00:00",
+      "last_seen": "2026-12-28T13:23:16.124339+00:00",
+      "next_check": "2026-12-29T13:23:16.124344+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-7/cs88_b_8832mpp-rn-1137.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8832-firmware-11-3-7-cs88-b-8832mpp-rn-1137-epub-1ca0c61c19",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:23:20.243384+00:00",
+      "last_seen": "2026-12-28T13:23:20.243397+00:00",
+      "next_check": "2026-12-29T13:23:20.243401+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8832/firmware/11-3-7/cs88_b_8832mpp-rn-1137.html": {
@@ -191846,5 +191946,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-28T13:20:46.597390+00:00"
+  "updated_at": "2026-12-28T13:23:20.322192+00:00"
 }
