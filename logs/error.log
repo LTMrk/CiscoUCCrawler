@@ -1,13 +1,3 @@
-[2026-09-20T08:57:04.649603] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/12_5_1SU2/cucm_b_security-guide-1251SU2.html
-[2026-09-20T08:57:08.801485] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/security/12_5_1_SU1/cucm_b_security-guide-125SU1.html
-[2026-09-20T08:57:12.838574] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/im_presence/configAdminGuide/12_5_1_su2/cup0_b_config-and-admin-guide-1251su2.html
-[2026-09-20T08:57:17.233787] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/im_presence/configAdminGuide/12_5_1_su1/cup0_b_config-and-admin-guide-1251su1.html
-[2026-09-20T08:57:29.680956] Omitida: excluida por robots.txt | https://community.cisco.com/t5/collaboration-knowledge-base/looking-for-info-on-cisco-collab-solutions/ta-p/3649062
-[2026-09-20T09:07:15.477630] HTTP 599 o DOM vacío. | https://learninglabs.cisco.com:8867/modules/cisco-meeting-server
-[2026-09-20T09:07:30.069369] Markdown insuficiente tras sanitizar (0 chars). | https://devnetsandbox.cisco.com/RM/Diagram/Index/b0547ab9-20cd-4a2d-a817-5c3b76258c83
-[2026-09-20T09:07:34.456651] Omitida: excluida por robots.txt | https://meeting-infohub.cisco.com/faq/category/55/lync_skype-for-business_office-365-integration.html
-[2026-09-20T09:07:34.456761] Omitida: excluida por robots.txt | https://meeting-infohub.cisco.com/faq/category/25/cisco-meeting-server.html
-[2026-09-20T09:07:46.370706] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cust_contact/contact_center/icm_enterprise/icm_enterprise_15_0_1/configuration/guide/ucce_b_1501_configuration-guide-for-cisco-unified-icm-enterprise-release.html
 [2026-09-20T09:07:50.711821] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cust_contact/contact_center/icm_enterprise/icm_enterprise_15_0_1/configuration/guide/ucce_b_1501_port-utilization.html
 [2026-09-20T09:07:54.776255] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cust_contact/contact_center/icm_enterprise/icm_enterprise_15_0_1/configuration/guide/ucce_b_security-guide-for-cisco-unified-icm-contact-center-enterprise-release-15-0.html
 [2026-09-20T09:07:59.340260] Markdown insuficiente tras sanitizar (0 chars). | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cust_contact/contact_center/icm_enterprise/icm_enterprise_15_0_1/configuration/guide/ucce_b_serviceability-guide-for-cisco-unified-icm-contact-center-enterprise-release-15-0.html
@@ -19998,3 +19988,13 @@
 [2026-12-28T13:04:56.484248] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-5sr1/cs78_b_7832mpp-rn-1205sr1.mobi
 [2026-12-28T13:05:08.902820] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/provisioning/p881_b_mpp-8800-provisioning-guide.epub
 [2026-12-28T13:05:13.047898] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/provisioning/p881_b_mpp-8800-provisioning-guide.mobi
+[2026-12-28T13:07:01.242806] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/userguide/p881_b_8800-3pcc-user-guide.epub
+[2026-12-28T13:07:05.024802] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/userguide/p881_b_8800-3pcc-user-guide.mobi
+[2026-12-28T13:07:09.441152] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1/releasenotes/p881_b_release-notes-for-mpp-1111.epub
+[2026-12-28T13:07:13.722269] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1/releasenotes/p881_b_release-notes-for-mpp-1111.mobi
+[2026-12-28T13:07:17.862587] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr1/p881_b_release_notes2_8800mpp_110101sr1.epub
+[2026-12-28T13:07:22.244264] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr1/p881_b_release_notes2_8800mpp_110101sr1.mobi
+[2026-12-28T13:07:26.442663] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr2/p881_b_rn_11-1-1-sr2.epub
+[2026-12-28T13:07:31.025975] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr2/p881_b_rn_11-1-1-sr2.mobi
+[2026-12-28T13:07:34.927639] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-2/p881_b_release_notes_for_8800mpp_110102.epub
+[2026-12-28T13:07:39.225775] HTTP 599 o DOM vacío. | https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-2/p881_b_release_notes_for_8800mpp_110102.mobi

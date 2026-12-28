@@ -116007,6 +116007,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/userguide/p881_b_8800-3pcc-user-guide.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-english-userguide-p881-b-8800-3pcc-user-guide-epub-4b67e89688",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:01.242732+00:00",
+      "last_seen": "2026-12-28T13:07:01.242753+00:00",
+      "next_check": "2026-12-29T13:07:01.242756+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/userguide/p881_b_8800-3pcc-user-guide.html": {
       "content_sha": "182942a8448944e173d94820cc3f3d8953f55d909870c1461705442c1206daa4",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-english-userguide-p881-b-8800-3pcc-user-guide-html-c76d08836b",
@@ -116019,6 +116029,16 @@
       "next_check": "2026-10-01T13:33:55.530546+00:00",
       "status": "active",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/userguide/p881_b_8800-3pcc-user-guide.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-english-userguide-p881-b-8800-3pcc-user-guide-mobi-479fb8fc3c",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:05.024743+00:00",
+      "last_seen": "2026-12-28T13:07:05.024754+00:00",
+      "next_check": "2026-12-29T13:07:05.024757+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/userguide/p881_b_8800-3pcc-user-guide/p881_b_8800-3pcc-user-guide-110_chapter_00.html": {
       "content_sha": "a1a0c6b43f6a38e55dc115dffbb837606123b184e58554fd4344de69387ea97f",
@@ -116124,6 +116144,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1/releasenotes/p881_b_release-notes-for-mpp-1111.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1-releasenotes-p881-b-release-notes-for-mpp-11-99928ebcad",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:09.441091+00:00",
+      "last_seen": "2026-12-28T13:07:09.441102+00:00",
+      "next_check": "2026-12-29T13:07:09.441106+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1/releasenotes/p881_b_release-notes-for-mpp-1111.html": {
       "content_sha": "58b391aeb3cbc24688c1a09f4fc2be91348c44a1e58eb6ce9b2512ef1793f6fe",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1-releasenotes-p881-b-release-notes-for-mpp-11-ebc12721dd",
@@ -116135,6 +116165,26 @@
       "last_seen": "2026-09-30T20:03:24.795679+00:00",
       "next_check": "2026-10-01T20:03:24.795679+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1/releasenotes/p881_b_release-notes-for-mpp-1111.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1-releasenotes-p881-b-release-notes-for-mpp-11-834a091b09",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:13.722197+00:00",
+      "last_seen": "2026-12-28T13:07:13.722210+00:00",
+      "next_check": "2026-12-29T13:07:13.722214+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr1/p881_b_release_notes2_8800mpp_110101sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1sr1-p881-b-release-notes2-8800mpp-110101sr1-e-50bd31e348",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:17.862524+00:00",
+      "last_seen": "2026-12-28T13:07:17.862535+00:00",
+      "next_check": "2026-12-29T13:07:17.862539+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr1/p881_b_release_notes2_8800mpp_110101sr1.html": {
@@ -116150,6 +116200,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr1/p881_b_release_notes2_8800mpp_110101sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1sr1-p881-b-release-notes2-8800mpp-110101sr1-m-bbb9f170c4",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:22.244203+00:00",
+      "last_seen": "2026-12-28T13:07:22.244214+00:00",
+      "next_check": "2026-12-29T13:07:22.244217+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr2/p881_b_rn_11-1-1-sr2.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1sr2-p881-b-rn-11-1-1-sr2-epub-77482fd717",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:26.442601+00:00",
+      "last_seen": "2026-12-28T13:07:26.442613+00:00",
+      "next_check": "2026-12-29T13:07:26.442616+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr2/p881_b_rn_11-1-1-sr2.html": {
       "content_sha": "ae486c81bdd17cbd6a5fdc2fcef3a927c69b7a3fe4126a492db0a10a3267b8ea",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1sr2-p881-b-rn-11-1-1-sr2-html-36c4210a97",
@@ -116163,6 +116233,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-1sr2/p881_b_rn_11-1-1-sr2.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-1sr2-p881-b-rn-11-1-1-sr2-mobi-c5d75a0505",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:31.025911+00:00",
+      "last_seen": "2026-12-28T13:07:31.025922+00:00",
+      "next_check": "2026-12-29T13:07:31.025926+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-2/p881_b_release_notes_for_8800mpp_110102.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-2-p881-b-release-notes-for-8800mpp-110102-epub-65fda36025",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:34.927573+00:00",
+      "last_seen": "2026-12-28T13:07:34.927586+00:00",
+      "next_check": "2026-12-29T13:07:34.927589+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-2/p881_b_release_notes_for_8800mpp_110102.html": {
       "content_sha": "a2e826561c82d07f8c4e4a020265c42cedc1492ad9528c23bdc2b1600d9d02ef",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-2-p881-b-release-notes-for-8800mpp-110102-html-0666427bae",
@@ -116174,6 +116264,16 @@
       "last_seen": "2026-09-30T20:03:37.763211+00:00",
       "next_check": "2026-10-01T20:03:37.763211+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-2/p881_b_release_notes_for_8800mpp_110102.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-firmware-11-1-2-p881-b-release-notes-for-8800mpp-110102-mobi-0417836f06",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:07:39.225705+00:00",
+      "last_seen": "2026-12-28T13:07:39.225717+00:00",
+      "next_check": "2026-12-29T13:07:39.225722+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/firmware/11-1-2sr1/p881_b_rn_11-1-2-sr1.html": {
@@ -191256,5 +191356,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-28T13:05:20.354947+00:00"
+  "updated_at": "2026-12-28T13:07:39.305071+00:00"
 }
