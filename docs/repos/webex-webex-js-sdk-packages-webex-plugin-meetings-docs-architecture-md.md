@@ -4,7 +4,7 @@ source_url: https://github.com/webex/webex-js-sdk/blob/next/packages/%40webex/pl
 repo: webex/webex-js-sdk
 ruta: packages/@webex/plugin-meetings/docs/architecture.md
 licencia: NOASSERTION
-retrieved_at: 2026-12-14T20:41:04.762920+00:00
+retrieved_at: 2026-12-28T12:57:14.221594+00:00
 ---
 
 # webex-js-sdk — packages/@webex/plugin-meetings/docs/architecture.md
@@ -437,7 +437,7 @@ Registration lifecycle events, emitted on `webex.meetings`:
 | `meeting:media:local:start` / `meeting:media:remote:start` | local bytes began sending or remote bytes began arriving |
 | `meeting:ringing` / `meeting:ringingStop` | ringing starts/stops; payload identifies meeting `id` and `type`, and on stop the remote answer/decline state |
 | `meeting:startedSharingLocal` / `meeting:stoppedSharingLocal` | local share lifecycle; no payload |
-| `meeting:startedSharingRemote` / `meeting:stoppedSharingRemote` | remote share lifecycle |
+| `meeting:startedSharingRemote` / `meeting:stoppedSharingRemote` | remote share lifecycle; a former local share is unpublished when Locus ends local sharing, before subsequent sharing notifications, including a split release/grant handoff ([floor cleanup](../src/meeting/docs/README.md#relinquishing-a-screen-share-floor)) |
 | `meeting:self:lobbyWaiting` / `meeting:self:guestAdmitted` | self lobby/admission transition; payload carries the self projection |
 | `meeting:self:mutedByOthers` | self was remotely muted; payload carries the self projection |
 | `meeting:reconnectionStarting` | reconnection began; no payload |
