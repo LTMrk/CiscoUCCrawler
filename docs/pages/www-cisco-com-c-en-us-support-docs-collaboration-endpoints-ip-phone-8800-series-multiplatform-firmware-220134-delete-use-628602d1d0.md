@@ -1,7 +1,7 @@
 ---
 doc_id: www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-8800-series-multiplatform-firmware-220134-delete-use-628602d1d0
 source_url: https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series-multiplatform-firmware/220134-delete-user-password-saved-in-mpp-device.html
-retrieved_at: 2026-08-17T01:12:54.543900+00:00
+retrieved_at: 2026-12-28T13:05:20.277870+00:00
 ---
 
 Delete User Password Saved in MPP Devices
@@ -68,10 +68,6 @@ Enrique Martinez
 
 Technical Consulting Engineer
 
-### Customers Also Viewed
-
-- Place a Call on Hold with Call Park on a Cisco IP Phone 8800 Series Multiplatform Phone
-
 ### This Document Applies to These Products
 
 - IP Phone 8800 Series
@@ -82,3 +78,15 @@ Technical Consulting Engineer
 |---|---|---|
 | 2.0 | 24-Nov-2023 | Initial Release |
 | 1.0 | 11-Jan-2023 | Initial Release |
+
+## Figuras
+
+![Local Password enabled](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series-multiplatform-firmware/220134-delete-user-password-saved-in-mpp-device-00.png)
+
+![Show User Password Menu](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series-multiplatform-firmware/220134-delete-user-password-saved-in-mpp-device-01.png)
+
+![Apply Changes](https://www.cisco.com/c/dam/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series-multiplatform-firmware/220134-delete-user-password-saved-in-mpp-device-02.png)
+
+![TAC Authored](https://www.cisco.com/etc/designs/cdc/fw/i/TAC_lg-icon.png)
+
+![login required](https://www.cisco.com/etc/designs/cdc/fw/i/icon_lock_small.png)

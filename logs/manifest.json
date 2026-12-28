@@ -8329,6 +8329,16 @@
       "status": "redirect",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/support/collaboration-endpoints/ip-phone-8800-series-multiplatform-firmware/products-programming-reference-guides-list.html": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-ip-phone-8800-series-multiplatform-firmware-products-programming-r-abf53d0a76",
+      "fail_count": 0,
+      "first_seen": "2026-12-28T13:05:07.830907+00:00",
+      "last_seen": "2026-12-28T13:05:07.830907+00:00",
+      "next_check": "2026-12-30T13:05:07.830907+00:00",
+      "status": "discovery",
+      "unchanged_runs": 1
+    },
     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/ip-phone-8800-series-multiplatform-firmware/products-release-notes-list.html": {
       "content_sha": null,
       "doc_id": "www-cisco-com-c-en-us-support-collaboration-endpoints-ip-phone-8800-series-multiplatform-firmware-products-release-notes-d3c5f6f3ea",
@@ -10428,17 +10438,17 @@
       "unchanged_runs": 4
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series-multiplatform-firmware/220134-delete-user-password-saved-in-mpp-device.html": {
-      "content_sha": "16ce9013a89fe439e713e8b24fe98b25677342a798a5ca0be94a0e9778ed9213",
+      "content_sha": "da4db70fb51c19f4cb76c76890aab2b67d8f9943ddbfd8168a477c8c0d1ebea7",
       "doc_id": "www-cisco-com-c-en-us-support-docs-collaboration-endpoints-ip-phone-8800-series-multiplatform-firmware-220134-delete-use-628602d1d0",
       "etag": null,
       "fail_count": 0,
       "first_seen": "2026-08-17T01:12:54.543810+00:00",
-      "last_changed": "2026-08-17T01:12:54.543810+00:00",
+      "last_changed": "2026-12-28T13:05:20.277782+00:00",
       "last_modified": null,
-      "last_seen": "2026-09-14T19:06:21.936851+00:00",
-      "next_check": "2026-09-30T19:06:21.936851+00:00",
+      "last_seen": "2026-12-28T13:05:20.277782+00:00",
+      "next_check": "2026-12-29T13:05:20.277782+00:00",
       "status": "active",
-      "unchanged_runs": 4
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/ip-phone-8800-series/200770-How-to-Collect-a-Collaboration-Endpoint.html": {
       "content_sha": "5afc37418aefb7e13892759de30c98689877f984533975a6e26f0d88a2980bd6",
@@ -115371,6 +115381,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-4sr1/cs78_b_7832mpp-rn-1204sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-12-0-4sr1-cs78-b-7832mpp-rn-1204sr1-mobi-96c5a9bc52",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:04:39.966377+00:00",
+      "last_seen": "2026-12-28T13:04:39.966390+00:00",
+      "next_check": "2026-12-29T13:04:39.966393+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-5/cs78_b_7832mpp-rn-1205.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-12-0-5-cs78-b-7832mpp-rn-1205-epub-9fff953e20",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:04:43.824711+00:00",
+      "last_seen": "2026-12-28T13:04:43.824728+00:00",
+      "next_check": "2026-12-29T13:04:43.824732+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-5/cs78_b_7832mpp-rn-1205.html": {
       "content_sha": "d7742a07d8b7aeb653a36c0f8b50f4a40682ab4e4699980fa8213eed40dd978d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-12-0-5-cs78-b-7832mpp-rn-1205-html-85cdaf1866",
@@ -115384,6 +115414,26 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-5/cs78_b_7832mpp-rn-1205.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-12-0-5-cs78-b-7832mpp-rn-1205-mobi-06cb9e3406",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:04:47.971693+00:00",
+      "last_seen": "2026-12-28T13:04:47.971708+00:00",
+      "next_check": "2026-12-29T13:04:47.971710+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-5sr1/cs78_b_7832mpp-rn-1205sr1.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-12-0-5sr1-cs78-b-7832mpp-rn-1205sr1-epub-3217b7dfbe",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:04:52.154432+00:00",
+      "last_seen": "2026-12-28T13:04:52.154449+00:00",
+      "next_check": "2026-12-29T13:04:52.154453+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-5sr1/cs78_b_7832mpp-rn-1205sr1.html": {
       "content_sha": "7cade39007b146146fc15725068dddf1ed65d34aa04c6fc126ddc9c4ba3ed406",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-12-0-5sr1-cs78-b-7832mpp-rn-1205sr1-html-4021b27fdd",
@@ -115395,6 +115445,16 @@
       "last_seen": "2026-09-30T20:00:27.827610+00:00",
       "next_check": "2026-10-01T20:00:27.827610+00:00",
       "status": "active",
+      "unchanged_runs": 0
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-5sr1/cs78_b_7832mpp-rn-1205sr1.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-7832-firmware-12-0-5sr1-cs78-b-7832mpp-rn-1205sr1-mobi-b3d0a149c3",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:04:56.484170+00:00",
+      "last_seen": "2026-12-28T13:04:56.484188+00:00",
+      "next_check": "2026-12-29T13:04:56.484192+00:00",
+      "status": "failed",
       "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7832/firmware/12-0-6/cs78_b_7832mpp-rn-1206.html": {
@@ -115493,10 +115553,10 @@
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-english-ag-p881-b-8800-mpp-ag-new-html-84897bf6f7",
       "fail_count": 0,
       "first_seen": "2026-09-27T10:58:19.321095+00:00",
-      "last_seen": "2026-09-27T10:58:19.321095+00:00",
-      "next_check": "2026-09-29T10:58:19.321095+00:00",
+      "last_seen": "2026-12-28T13:05:04.017627+00:00",
+      "next_check": "2027-01-01T13:05:04.017627+00:00",
       "status": "discovery",
-      "unchanged_runs": 1
+      "unchanged_runs": 2
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/AG/p881_b_8800-mpp-ag_new/p881_b_8800-mpp-ag_appendix_01000.html": {
       "content_sha": "1450177c9886b9d75992d411832374d70afa32fcb369038493b941a15f2711d4",
@@ -115810,6 +115870,16 @@
       "status": "active",
       "unchanged_runs": 0
     },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/provisioning/p881_b_mpp-8800-provisioning-guide.epub": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-english-provisioning-p881-b-mpp-8800-provisioning-guide-epub-1541b5c35b",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:05:08.902744+00:00",
+      "last_seen": "2026-12-28T13:05:08.902762+00:00",
+      "next_check": "2026-12-29T13:05:08.902766+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
+    },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/provisioning/p881_b_mpp-8800-provisioning-guide.html": {
       "content_sha": "604b4fb5f7b53257b5d878663ac38388d93e83aa10376272155cb75e4db7e66d",
       "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-english-provisioning-p881-b-mpp-8800-provisioning-guide-html-39fe717603",
@@ -115822,6 +115892,16 @@
       "next_check": "2026-10-01T13:33:47.215861+00:00",
       "status": "active",
       "unchanged_runs": 4
+    },
+    "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/provisioning/p881_b_mpp-8800-provisioning-guide.mobi": {
+      "content_sha": null,
+      "doc_id": "www-cisco-com-c-en-us-td-docs-voice-ip-comm-cuipph-mpp-8800-english-provisioning-p881-b-mpp-8800-provisioning-guide-mobi-23be40efa9",
+      "fail_count": 1,
+      "first_seen": "2026-12-28T13:05:13.047845+00:00",
+      "last_seen": "2026-12-28T13:05:13.047857+00:00",
+      "next_check": "2026-12-29T13:05:13.047860+00:00",
+      "status": "failed",
+      "unchanged_runs": 0
     },
     "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/8800/english/provisioning/p881_b_mpp-8800-provisioning-guide/p881_b_mpp-8800-provisioning-guide_appendix_0101.html": {
       "content_sha": "1580f45d2c51c2bfc40f51ad5771802447ba6acda98095e453b4dd25330f150d",
@@ -191176,5 +191256,5 @@
     }
   },
   "schema_version": 2,
-  "updated_at": "2026-12-28T13:02:54.176610+00:00"
+  "updated_at": "2026-12-28T13:05:20.354947+00:00"
 }
